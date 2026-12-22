@@ -1,0 +1,18 @@
+# Copyright and materials
+
+Copyright © 2026 Bin Wu. VERA-DATA is developed by the **VERA AI** team. Nexus is the name of the governance engine. We thank **goya4140** for contributions to the runtime and integration work.
+
+The [MIT + NO CLAUDE License 1.0](LICENSE) applies to the original VERA-DATA software and associated documentation. It contains restrictions, including an excluded-party clause. Read the full terms before use or redistribution. The SPDX expression used by this distribution is `LicenseRef-MITNC-1.0`. No rights in third-party material are granted by this notice.
+
+## Included material
+
+- **Apache ECharts 6.0.0**, © The Apache Software Foundation, is distributed unmodified in the web client under the Apache License 2.0. The original [license](src/nexus/web/vendor/LICENSE.echarts), [notice](src/nexus/web/vendor/NOTICE.echarts) and [package provenance and file hashes](src/nexus/web/vendor/echarts-origin.json) accompany it.
+- The numerical trees in `nexus/algorithms/discovery_trees.json` are VERA AI's learned column rankers for discovery. The study used the LakeBench OpenData Join training split. The runtime substitutes local features when benchmark embeddings are absent. The file contains numerical model parameters, not the corpus or third-party embeddings.
+- The desk inventory, visit records, table examples used for tests and generated workspaces are synthetic. They have no clinical or operational authority. The cover is a generated illustration. The diagrams document computations and aggregate measurements.
+- The technical report and evaluation files present our analysis and cite the underlying studies and benchmark owners. They do not grant rights to upstream papers, datasets, prompts, model weights, scoring software or services. Obtain those items separately under their respective terms. The New York taxi example reports aggregates from NYC TLC public data. Download the input files directly from TLC. No trip records are bundled.
+
+## Dependencies
+
+The source and Python wheel declare dependencies, which are distributed by their respective maintainers. The Windows package also carries a Python runtime, packages and their own notices. Those components retain their original terms. The project license does not add restrictions to them. Consult the dependency inventory in the Windows archive for their versions, origins and license locations.
+
+Names and marks belong to their respective owners. Comparisons describe specific experiments and imply no endorsement.

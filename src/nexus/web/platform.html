@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Nexus · 组织数据平台</title>
+  <link rel="stylesheet" href="/workspace/assets/platform.css">
+  <script type="module" src="/workspace/assets/platform.js"></script>
+</head>
+<body>
+  <header class="app-header">
+    <div class="bar">
+      <div class="org-context">
+        <a class="brand" href="/platform"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Nexus</span></a>
+        <span id="org" title="当前组织">组织空间</span>
+        <span id="example" class="badge warning" hidden>合成示例数据</span>
+      </div>
+      <button type="button" id="open-search" class="command" disabled>
+        <span class="search-icon" aria-hidden="true"></span><span>搜索资产、字段或版本</span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="bar-actions">
+        <select id="purpose" aria-label="数据用途" title="数据用途" disabled></select>
+        <select id="global-mode" aria-label="运行模式" title="新治理及数据集任务的运行模式" disabled></select>
+        <button class="button theme-control" id="theme" type="button" aria-label="切换亮色主题">☼</button>
+        <button class="button" id="open-auth" type="button">连接账号</button>
+      </div>
+    </div>
+    <nav class="navigation" aria-label="平台视图">
+      <button type="button" data-view="map">组织数据地图</button>
+      <button type="button" data-view="semantic">统一语义模型</button>
+      <button type="button" data-view="graph">关系图</button>
+      <button type="button" data-view="lineage">治理与血缘</button>
+      <button type="button" data-view="builder">数据集工作台</button>
+      <a class="legacy" id="legacy-workspace" href="/workspace">专家工作台 <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="page-header">
+      <div><h1 id="title"></h1><p id="subtitle"></p></div>
+      <button class="button primary" type="button" id="new-dataset" hidden><span aria-hidden="true">＋</span> 新建数据集</button>
+    </div>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <section id="content" aria-labelledby="title"></section>
+  </main>
+  <dialog id="identity">
+    <form id="sign-in">
+      <div class="row"><h2>连接 Nexus</h2><button type="button" class="button" id="close-auth">关闭</button></div>
+      <p class="muted">使用部署方发放的访问令牌。</p>
+      <label for="token">访问令牌</label>
+      <input id="token" type="password" required autocomplete="off">
+      <button class="button primary" type="submit">连接</button>
+      <div id="example-roles" class="role-options"></div>
+    </form>
+  </dialog>
+  <dialog id="search-dialog" aria-labelledby="search-title">
+    <div class="dialog-body">
+      <div class="row"><h2 id="search-title">搜索数据资产</h2><button type="button" class="button" id="close-search">关闭</button></div>
+      <input id="asset-query" type="search" placeholder="表名、字段、业务术语或版本" aria-label="搜索数据资产">
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </dialog>
+  <dialog id="govern-dialog" aria-labelledby="govern-title">
+    <form id="govern-form">
+      <div class="row"><h2 id="govern-title">发起语义治理</h2><button type="button" class="button" id="close-govern">关闭</button></div>
+      <p id="govern-scope" class="muted"></p>
+      <label for="govern-requirement">理解或治理需求</label>
+      <textarea id="govern-requirement" required minlength="3" maxlength="2000"></textarea>
+      <button type="submit" class="button primary">开始治理</button>
+    </form>
+  </dialog>
+</body>
+</html>

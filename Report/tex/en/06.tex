@@ -1,0 +1,25 @@
+\Npage
+\section{Preparing data for reuse}
+\subsection{LakeBench: finding a useful source in the first ten results}\hypertarget{study-LakeBench}{}
+An analyst with a column of organization IDs needs tables containing attributes of those organizations. OpenData Join\refn{3} provides 500 query tables and 218,349 columns across 13,232 candidate tables. We count a candidate table at most once per query, exclude the source table and keep the 68 queries with no remaining positive labels in the denominator of 3,171.
+
+We port DeepJoin\refn{15} using WebTable MPNet and a 96-dimensional projection. The enhanced port adds the same header filter and candidate verifier used by Nexus. Nexus retrieves by header, type and sample values, then reranks the first 20 using rules trained on 53,160 author-provided pairs. Each side checks 56,672 pairs from its own list. The original OpenData weights and historical candidate snapshot were unavailable.
+\U{8}
+\plot{fig:lake}{lake}{\textbf{Quality at fixed recommendation depths.} Precision reserves $K$ slots per column. Macro recall gives each query equal weight. The vertical line marks ten slots. Counts below compare hits per query at that depth. Additional slots increase recall and the number of irrelevant candidates to inspect.}
+\U{7}
+\begin{exhibit}{tab:lake}{\textbf{Pooled retrieval by query origin.} Pairs report Nexus / enhanced DeepJoin.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Origin & Queries & P@10 (\%) & R@10 (\%) & Hits & Net\\\midrule
+United States & 1,476 & 48.69 / 44.73 & 48.82 / 45.45 & 7,187 / 6,602 & +585\\
+Canada & 1,174 & 35.95 / 35.66 & 33.66 / 33.33 & 4,221 / 4,186 & +35\\
+United Kingdom & 333 & 47.12 / 45.05 & 42.31 / 40.90 & 1,569 / 1,500 & +69\\
+Singapore & 188 & 55.53 / 54.36 & 42.39 / 40.91 & 1,044 / 1,022 & +22\\\midrule
+All & 3,171 & 44.22 / 41.97 & 42.14 / 40.21 & 14,021 / 13,310 & \gn{+711}\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{6}
+\noindent A paired bootstrap over 257 groups defined by source family or shared headers gives a 2.24 percentage point gain in P@10 (4,000 draws, 95\% interval $[0.45,4.83]$). US queries account for 82\% of the net gain. The number of hits falls for 457 columns.
+
+With variable list lengths and a shared ranking policy chosen using 742 historical queries, the two precisions are 80.0234\% and 80.0107\%. Each method returns 35,214 items and the difference shrinks to 13 hits. What a user sees depends on both ranking and list length.

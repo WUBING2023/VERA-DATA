@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1219" viewBox="0 0 390 1219" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">From sources to a checked result</title><desc id="d">Synthetic East campus. 282 visits, 91 with both types of detail, 50 with neither. Release requires a separate decision.</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#52687A" d="M0,0 L8,4 L0,8 L1.7,4Z"/></marker></defs>
+<rect x="0" y="0" width="390" height="1219" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<g transform="translate(21 14) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">a</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Register the source fields</text>
+<path d="M0,30 L326,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="0" y="53" font-size="14" fill="#425C72" font-weight="700" text-anchor="start">Approved inputs</text>
+<text x="326" y="53" font-size="14" fill="#425C72" font-weight="700" text-anchor="end">Physical keys</text>
+<rect x="1" y="65" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="65" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="65" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="73" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="73" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="73" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="81" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="81" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="81" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="89" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="89" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="89" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<text x="48" y="78" font-size="16.5" fill="#102435" font-weight="700" text-anchor="start">Campus list</text>
+<text x="48" y="95" font-size="13.4" fill="#425C72" font-weight="400" text-anchor="start">CSV  ·  3 sites</text>
+<text x="311" y="85" font-size="14.3" fill="#008879" font-weight="700" text-anchor="end">campus_key</text>
+<circle cx="322" cy="80" r="3.8" fill="#008879" stroke="none" stroke-width="1"/>
+<path d="M0,105 L310,105" stroke="#CADAE4" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1,120 v19 c0,7 33,7 33,0 v-19" stroke="#304C89" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="#e0e4ed" />
+<path d="M1,126 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M1,133 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<ellipse cx="17.5" cy="119" rx="16.5" ry="5" fill="#FFFFFF" stroke="#304C89" stroke-width="1.4"/>
+<text x="48" y="127" font-size="16.5" fill="#102435" font-weight="700" text-anchor="start">Visits</text>
+<text x="48" y="144" font-size="13.4" fill="#425C72" font-weight="400" text-anchor="start">SQLite  ·  720 visits</text>
+<text x="311" y="134" font-size="14.3" fill="#304C89" font-weight="700" text-anchor="end">visit_id</text>
+<circle cx="322" cy="129" r="3.8" fill="#304C89" stroke="none" stroke-width="1"/>
+<path d="M0,154 L310,154" stroke="#CADAE4" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="1" y="163" width="10.7" height="6.8" fill="#006C78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="163" width="10.7" height="6.8" fill="#006C78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="163" width="10.7" height="6.8" fill="#006C78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="171" width="10.7" height="6.8" fill="#99c4c9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="171" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="171" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="179" width="10.7" height="6.8" fill="#99c4c9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="179" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="179" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="1" y="187" width="10.7" height="6.8" fill="#99c4c9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="187" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="25" y="187" width="10.7" height="6.8" fill="#d6e7e9" rx="0" stroke="none" stroke-width="1"/>
+<text x="48" y="176" font-size="16.5" fill="#102435" font-weight="700" text-anchor="start">Lab records</text>
+<text x="48" y="193" font-size="13.4" fill="#425C72" font-weight="400" text-anchor="start">CSV  ·  676 rows</text>
+<text x="311" y="183" font-size="14.3" fill="#006C78" font-weight="700" text-anchor="end">ref</text>
+<circle cx="322" cy="178" r="3.8" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M0,203 L310,203" stroke="#CADAE4" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="1" y="212" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="18" y="220" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<rect x="1" y="223" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="18" y="231" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<rect x="1" y="234" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="18" y="242" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<text x="48" y="225" font-size="16.5" fill="#102435" font-weight="700" text-anchor="start">Follow-ups</text>
+<text x="48" y="242" font-size="13.4" fill="#425C72" font-weight="400" text-anchor="start">NDJSON  ·  457 rows</text>
+<text x="311" y="232" font-size="14.3" fill="#B3311F" font-weight="700" text-anchor="end">encounter</text>
+<circle cx="322" cy="227" r="3.8" fill="#B3311F" stroke="none" stroke-width="1"/>
+<rect x="0" y="265" width="326" height="31" fill="#E8EEFB" rx="3" stroke="none" stroke-width="1"/>
+<text x="163" y="286" font-size="15" fill="#304C89" font-weight="700" text-anchor="middle">East campus  ·  C01  ·  282 visits</text>
+</g>
+<path d="M186,318 L186,338" stroke="#425C72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g transform="translate(21 348) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">b</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Match details to each visit</text>
+<path d="M0,30 L326,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="0" y="53" font-size="14.4" fill="#425C72" font-weight="400" text-anchor="start">First eight visits at East campus</text>
+<rect x="0" y="66" width="83" height="24" fill="#E2F6F3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="116" y="66" width="94" height="24" fill="#E8EEFB" rx="2" stroke="none" stroke-width="1"/>
+<rect x="237" y="66" width="89" height="24" fill="#FCEFE8" rx="2" stroke="none" stroke-width="1"/>
+<text x="41.5" y="83" font-size="15" fill="#006C78" font-weight="700" text-anchor="middle">Lab</text>
+<text x="163" y="83" font-size="15" fill="#304C89" font-weight="700" text-anchor="middle">Visit ID</text>
+<text x="281.5" y="83" font-size="15" fill="#B3311F" font-weight="700" text-anchor="middle">Follow-up</text>
+<rect x="0" y="95" width="326" height="20" fill="#F6F9FB" rx="0" stroke="none" stroke-width="1"/>
+<path d="M116,105.0 C83,105.0 74.0,105.0 41.0,105.0" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="41" cy="105" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,105 L271,105" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<circle cx="281" cy="105" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.3"/>
+<rect x="116" y="95.5" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="109.8" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000003</text>
+<path d="M116,126.8 C83,126.8 74.0,126.8 41.0,126.8" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="41" cy="126.8" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,126.8 L271,126.8" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<circle cx="281" cy="126.8" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.3"/>
+<rect x="116" y="117.3" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="131.6" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000005</text>
+<rect x="0" y="138.6" width="326" height="20" fill="#F6F9FB" rx="0" stroke="none" stroke-width="1"/>
+<path d="M116,148.6 L51,148.6" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<circle cx="41" cy="148.6" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.3"/>
+<path d="M210,148.6 C243,148.6 248.0,148.6 281.0,148.6" stroke="#ee8f7e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="281" cy="148.6" r="3.05" fill="#E55239" stroke="none" stroke-width="1"/>
+<rect x="116" y="139.1" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="153.4" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000011</text>
+<path d="M116,170.4 C83,170.4 72.02799999999999,167.0 39.028,167.0" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="167" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M116,170.4 C83,170.4 72.02799999999999,173.8 39.028,173.8" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="173.8" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,170.4 C243,170.4 248.0,170.4 281.0,170.4" stroke="#ee8f7e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="281" cy="170.4" r="3.05" fill="#E55239" stroke="none" stroke-width="1"/>
+<rect x="116" y="160.9" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="175.2" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000014</text>
+<rect x="0" y="182.2" width="326" height="20" fill="#F6F9FB" rx="0" stroke="none" stroke-width="1"/>
+<path d="M116,192.2 C83,192.2 74.0,192.2 41.0,192.2" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="41" cy="192.2" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,192.2 C243,192.2 248.0,192.2 281.0,192.2" stroke="#ee8f7e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="281" cy="192.2" r="3.05" fill="#E55239" stroke="none" stroke-width="1"/>
+<rect x="116" y="182.7" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="197" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000015</text>
+<path d="M116,214.0 C83,214.0 72.02799999999999,210.6 39.028,210.6" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="210.6" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M116,214.0 C83,214.0 72.02799999999999,217.4 39.028,217.4" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="217.4" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,214.0 C243,214.0 249.97199999999998,210.6 282.972,210.6" stroke="#ee8f7e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="282.972" cy="210.6" r="3.05" fill="#E55239" stroke="none" stroke-width="1"/>
+<path d="M210,214.0 C243,214.0 249.97199999999998,217.4 282.972,217.4" stroke="#ee8f7e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="282.972" cy="217.4" r="3.05" fill="#E55239" stroke="none" stroke-width="1"/>
+<rect x="116" y="204.5" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="218.8" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000016</text>
+<rect x="0" y="225.8" width="326" height="20" fill="#F6F9FB" rx="0" stroke="none" stroke-width="1"/>
+<path d="M116,235.8 C83,235.8 70.056,229.0 37.056,229.0" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="37.056" cy="229" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M116,235.8 C83,235.8 74.0,235.8 41.0,235.8" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="41" cy="235.8" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M116,235.8 C83,235.8 70.056,242.60000000000002 37.056,242.60000000000002" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="37.056" cy="242.6" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,235.8 L271,235.8" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<circle cx="281" cy="235.8" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.3"/>
+<rect x="116" y="226.3" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="240.6" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000017</text>
+<path d="M116,257.6 C83,257.6 72.02799999999999,254.20000000000002 39.028,254.20000000000002" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="254.2" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M116,257.6 C83,257.6 72.02799999999999,261.0 39.028,261.0" stroke="#599fa7" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="39.028" cy="261" r="3.05" fill="#006C78" stroke="none" stroke-width="1"/>
+<path d="M210,257.6 L271,257.6" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<circle cx="281" cy="257.6" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.3"/>
+<rect x="116" y="248.1" width="94" height="19" fill="#FFFFFF" rx="3" stroke="#CBD9F2" stroke-width="0.9"/>
+<text x="163" y="262.4" font-size="13.5" fill="#304C89" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">V000018</text>
+<circle cx="10" cy="285" r="3.9" fill="#006C78" stroke="none" stroke-width="1"/>
+<circle cx="20" cy="285" r="3.9" fill="#E55239" stroke="none" stroke-width="1"/>
+<text x="30" y="290" font-size="13.6" fill="#425C72" font-weight="400" text-anchor="start">One detail row</text>
+<circle cx="171" cy="285" r="4" fill="#FFFFFF" stroke="#9BAFBC" stroke-width="1.35"/>
+<text x="183" y="290" font-size="13.6" fill="#425C72" font-weight="400" text-anchor="start">No matching row</text>
+</g>
+<path d="M186,653 L186,673" stroke="#425C72" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g transform="translate(21 683) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">c</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Count each visit once</text>
+<path d="M0,30 L314,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="0" y="53" font-size="14.4" fill="#425C72" font-weight="400" text-anchor="start">All visits at East campus</text>
+<text x="127" y="87" font-size="14" fill="#B3311F" font-weight="700" text-anchor="middle">Follow-up</text>
+<text x="223" y="87" font-size="14" fill="#425C72" font-weight="700" text-anchor="middle">None</text>
+<text x="314" y="87" font-size="14" fill="#425C72" font-weight="700" text-anchor="end">All</text>
+<text x="0" y="130" font-size="15" fill="#006C78" font-weight="700" text-anchor="start">Lab</text>
+<rect x="81" y="99" width="92" height="53" fill="#006C78" rx="3" stroke="none" stroke-width="1"/>
+<text x="127" y="134" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">91</text>
+<rect x="177" y="99" width="92" height="53" fill="#D8EEEE" rx="3" stroke="none" stroke-width="1"/>
+<text x="223" y="134" font-size="25" fill="#102435" font-weight="700" text-anchor="middle">85</text>
+<text x="314" y="132" font-size="16" fill="#425C72" font-weight="700" text-anchor="end">176</text>
+<text x="0" y="187" font-size="15" fill="#425C72" font-weight="700" text-anchor="start">No lab</text>
+<rect x="81" y="156" width="92" height="53" fill="#FBE3DA" rx="3" stroke="none" stroke-width="1"/>
+<text x="127" y="191" font-size="25" fill="#102435" font-weight="700" text-anchor="middle">56</text>
+<rect x="177" y="156" width="92" height="53" fill="#304C89" rx="3" stroke="none" stroke-width="1"/>
+<text x="223" y="191" font-size="25" fill="#FFFFFF" font-weight="700" text-anchor="middle">50</text>
+<text x="314" y="189" font-size="16" fill="#425C72" font-weight="700" text-anchor="end">106</text>
+<path d="M0,215 L314,215" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="0" y="237" font-size="14" fill="#425C72" font-weight="700" text-anchor="start">All</text>
+<text x="127" y="237" font-size="16" fill="#102435" font-weight="700" text-anchor="middle">147</text>
+<text x="223" y="237" font-size="16" fill="#102435" font-weight="700" text-anchor="middle">135</text>
+<text x="314" y="237" font-size="16" fill="#102435" font-weight="700" text-anchor="end">282</text>
+<rect x="0" y="265" width="314" height="31" fill="#E2F6F3" rx="3" stroke="none" stroke-width="1"/>
+<text x="157" y="286" font-size="15" fill="#006C78" font-weight="700" text-anchor="middle">91 with both   ·   50 with neither</text>
+</g>
+<path d="M18,1007 L366,1007" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="20" y="1034" font-size="22" fill="#102435" font-weight="700" text-anchor="start">d</text>
+<text x="46" y="1034" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">From preview to release</text>
+<path d="M30,1069 L30,1087" stroke="#CADAE4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="30" cy="1065" r="4.5" fill="#304C89" stroke="none" stroke-width="1"/>
+<text x="49" y="1070" font-size="15" fill="#102435" font-weight="700" text-anchor="start">Plan</text>
+<text x="147" y="1070" font-size="14.5" fill="#425C72" font-weight="400" text-anchor="start">Scope &amp; grain</text>
+<path d="M30,1100 L30,1118" stroke="#CADAE4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="30" cy="1096" r="4.5" fill="#304C89" stroke="none" stroke-width="1"/>
+<text x="49" y="1101" font-size="15" fill="#102435" font-weight="700" text-anchor="start">Verify</text>
+<text x="147" y="1101" font-size="14.5" fill="#425C72" font-weight="400" text-anchor="start">Keys &amp; values</text>
+<path d="M30,1131 L30,1149" stroke="#CADAE4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="30" cy="1127" r="4.5" fill="#006C78" stroke="none" stroke-width="1"/>
+<text x="49" y="1132" font-size="15" fill="#102435" font-weight="700" text-anchor="start">Preview</text>
+<text x="147" y="1132" font-size="14.5" fill="#425C72" font-weight="400" text-anchor="start">Read only</text>
+<path d="M30,1162 L30,1180" stroke="#CADAE4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="30" cy="1158" r="4.5" fill="#E55239" stroke="none" stroke-width="1"/>
+<text x="49" y="1163" font-size="15" fill="#102435" font-weight="700" text-anchor="start">Approve</text>
+<text x="147" y="1163" font-size="14.5" fill="#425C72" font-weight="400" text-anchor="start">Purpose &amp; recipient</text>
+<circle cx="30" cy="1189" r="4.5" fill="#006C78" stroke="none" stroke-width="1"/>
+<text x="49" y="1194" font-size="15" fill="#102435" font-weight="700" text-anchor="start">Release</text>
+<text x="147" y="1194" font-size="14.5" fill="#425C72" font-weight="400" text-anchor="start">Version &amp; lineage</text>
+</svg>

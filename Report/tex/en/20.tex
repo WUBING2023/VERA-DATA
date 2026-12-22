@@ -1,0 +1,34 @@
+\Npage
+\section{Comparison conditions and verification}
+\subsection{Results under different inference budgets}
+\begin{exhibit}{tab:meter}{\textbf{Scored requests to the DeepSeek Flash service.} Input and output counts are tokens. Ledger charges in Chinese yuan are rounded to the nearest cent. Each row covers its own run and excludes development and local computation.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Benchmark & Configuration & Calls & Input & Output & CNY\\
+\midrule
+KGI-Bench & RDF\_llm port & 3 & 60,205 & 2,116 & 0.28\\
+ & Nexus & 3 & 60,478 & 1,882 & 0.28\\
+\midrule
+BIRD & CHESS, two templates & 3,068 & 5,536,083 & 1,006,501 & 42.02\\
+ & Nexus, two candidates & 3,068 & 3,097,003 & 597,768 & 25.87\\
+\midrule
+DAB & Phoenix query tools & 270 & 676,891 & 31,556 & 3.48\\
+ & Nexus, one call & 270 & 729,553 & 37,042 & 3.78\\
+ & Nexus, early workspace & 705 & 2,030,391 & 174,131 & 11.61\\
+ & Nexus, code review build & 520 & 1,025,253 & 40,127 & 5.26\\
+ & Nexus, later local build & 518 & 1,030,932 & 39,947 & 5.28\\
+\midrule
+ELT-Bench & Nexus, local tables & 402 & 2,207,102 & 163,146 & 11.84\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{8}
+\noindent The early workspace passed 99/270 attempts (37.04\% stratified) with 60 missing outputs. On the same 54 DAB questions, the code review and later local builds passed 267/270 and 270/270 attempts respectively, or 98.33\% and 100\% with equal dataset weights. Each also ran one paraphrase per question on the same databases, passing 53/54 and 54/54. The code review build passed all 76 fixed business tests. The local build passed 74, missing an average and a registration count. A separate historical program scored 100\% and then 99.87\%. Its dependence on the original questions excludes it from the general-method comparison. The early workspace, code review and local builds used official hints. Internal code review and local runs on public tasks do not confer leaderboard status.
+\subsection{Recomputing the contrasts}
+Let $x_{dj\ell}$ indicate whether attempt $\ell$ on question $j$ of DAB dataset $d$ passed, with $n_d$ questions in that dataset. A single success among five attempts contributes 0.2 to the question average.
+\begin{equation}
+ S=\frac{1}{12}\sum_{d=1}^{12}\frac{1}{n_d}\sum_{j=1}^{n_d}\frac{1}{5}\sum_{\ell=1}^{5} x_{dj\ell}.
+\end{equation}
+\noindent Repeats measure stability on 54 distinct questions. We group LakeBench resampling by related sources and ELT-Bench resampling by pipeline. MaDI exchanges method labels for a whole domain at once. All differences use unrounded values under the observed candidate and task populations.
+
+\lead{Verification scope.} Run \texttt{python -m vera\_data scores} from the \href{https://github.com/WUBING2023/VERA-DATA/tree/v0.10.0}{public source release}. It recomputes the eight primary comparisons from counts, task summaries and published values. These measurements span several research builds. The command does not repeat trials or reproduce all figures. Raw traces and restricted data stay outside the release.

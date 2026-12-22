@@ -1,0 +1,6 @@
+\cover{VERA-DATA: Data Governance and\\Verifiable Dataset Construction}{Bin Wu \enspace$\cdot$\enspace VERA AI \qquad Technical report}
+Nexus, the engine behind VERA-DATA, translates requests into plans that find, clean and link heterogeneous data. It checks which records belong together, seeks clarification when business rules remain ambiguous and verifies affected outputs when sources change.
+
+Across eight specialist benchmarks, Nexus selected 854 more correct values than the published MaDI pipeline and gained 711 top-ten hits over an enhanced DeepJoin port. With DeepSeek Flash, graph fact F1 increased from 90.18\% to 93.92\%. Eleven more correct tables yielded no additional complete pipelines. Across six new synthetic settings, the workspace passed 20 of 38 first attempts across builds. We also ran 12 requests three times each with scripted business facts. Of these, 30 of 36 runs reached approval. Every released value matched the reference.
+\U{8}
+\plot{fig:overview}{overview}{\textbf{Nexus and a named comparator per benchmark.} Benchmark names link to the experiments. Seven show percentages, the last Pearson's $r$. The gray bars include rescored outputs, literature values, local ports and an internal control (\ct{tab:protocol}). Section 8 covers Spider 2.0, data-eng-bench, TPC-DI and DataGovBench.}

@@ -1,0 +1,27 @@
+\Npage
+\section{另外四项基准测到了哪一步}
+给定干净输入和固定的输出结构，生成一个查询已经有明确的判分办法。真实工程还要求代理定位项目文件、处理上游变化、修改依赖，再让下游管道和审计同时通过。以下四项保留各自实际完成的范围。
+\U{7}
+\begin{exhibit}{tab:other}{\textbf{工程任务与治理任务的验证范围。} 分母分别是可配对题目、计分试次和检查项。最后一行缺测，未按零分处理。}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrl@{}}
+\toprule
+基准 & 已核验范围 & Nexus & 外部参照\\\midrule
+Spider 2.0 DBT\refn{12} & 68 题中配对 59 题 & 16/59 & SignalPilot 扫描组件 12/59\\
+data-eng-bench\refn{13} & 103 题中选 15 题 & 3/15 & Jitto Build 32/45\\
+ & 同上，每题重复数不同 & & data-agent 29/45\\
+TPC-DI\refn{14} & 规模因子 5，本地审计 & 128/130 & DuckRun 迁移 129/130\\
+DataGovBench\refn{11} & 100 道算子与 50 道流程 & 缺测 & DataGovAgent，仅论文值\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{8}
+\subsection{从仓库里找出需要改动的代码}
+Spider 2.0 DBT 要求代理阅读已有项目。我们把 SignalPilot 的项目扫描方法迁入本地流程，用同一路由的 DeepSeek Flash 比较。59 题中有 5 题仅 Nexus 通过、1 题仅对照通过，另 53 题结果相同。有一道 Nexus 通过的任务在固定文件上重复六次，仅通过三次。其余九题有四题缺少输入、一题输入无效、三题存在别名问题、一题超时。若把这九题都记作 Nexus 失败，实际通过数是 68 题中的 16 题。
+
+\subsection{构建通过以后还要看结果}
+在 Snowflake Labs 的 data-eng-bench 中，代理要根据工单修改 dbt 工程。使用 Harbor、DuckDB 和 DeepSeek Flash 时，15 题中有 11 题构建成功，但最终仅三题通过，五道验证题均未通过。相同 15 题的公开记录中，Jitto Build 使用 Claude Opus 5.5，data-agent 使用 DeepSeek Flash，均为每题三次。Nexus 每题只跑一次。现有结果已暴露出执行检查与业务验收之间的差距。
+
+\subsection{仓库审计与正式治理工作流}
+TPC-DI 的三个批次重建 14 张表，产生约 583 万行业务记录。两个失败项涉及客户等级告警计数和交易日期所属批次。缺少同版资格核验、参考文件和合规计时，不能把检查项通过率折算为 TPC-DI 的吞吐成绩。
+
+DataGovBench 论文第二版中，DataGovAgent 配合 GPT-5 的平均任务分为算子 55.47、流程 54.91。项目未取得与该版本匹配的完整题包、参考输出和裁判。另做的 14 道 ProfiliTable 算子诊断不能填补这 150 题。

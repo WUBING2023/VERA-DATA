@@ -1,0 +1,37 @@
+\Npage
+\subsection{ELT-Bench：多做对十一张表，为什么没有多交付一条管道}\hypertarget{study-ELT-Bench}{}
+设一条管道 $j$ 需要交付目标表集合 $T_j$，表 $i$ 通过内容检查时记 $s_i=1$，否则为零。整条管道的得分为 $\prod_{i\in T_j}s_i$。例如商品明细正确、付款汇总错误，仍算整条失败。
+
+Nexus 从目标定义构造查询，核对列顺序、分组和执行结果。OpenHands SDK 对照也能调用同一组查询、校验和候选选择工具。我们在本地核对 835 张源表的行数，用作者第二阶段程序对每张目标表判分。202 张目标表中，Nexus 生成 188 张，105 张未通过判分，另 14 张没有结果。
+\U{6}
+\begin{exhibit}{tab:elt}{\textbf{每张表和每条管道的配对结果。} 同一行前四列互斥。末两列分别合计本系统和对照的正确数。}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+范围 & 均正确 & 仅 Nexus & 仅对照 & 均失败 & Nexus & OpenHands\\\midrule
+目标表（202） & 54 & 29 & 18 & 101 & 83 & 72\\
+完整管道（100） & 13 & 9 & 9 & 69 & 22 & 22\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{6}
+\noindent 两组在不同类型的工程上表现相反。50 条单表管道中，Nexus 和对照分别通过 12 条和 16 条。另 50 条多表管道中，双方分别通过 10 条和 6 条，恰好抵消。Nexus 只欠一张表的 52 条管道中，有 38 条原本就只有一张表。
+\U{7}
+\plot{fig:github}{github}{\textbf{同一条管道可以多做对四张表，仍交付失败。} 在 GitHub 项目中，Nexus 完成了六张表中的五张，缺少能通过检查的季度指标。两种系统均未通过整条管道的验收。}
+\U{6}
+\noindent 以管道为单位配对重采样，整表通过率差为 5.45 个百分点，95\% 区间为 $[-2.40,13.45]$。本轮对新生成的 Nexus 答卷和早期 SDK 答卷只核对源表行数。与\cf{fig:trade}相比，分差不能全归于检查条件。本地 DuckDB 未验证云仓内容指纹，原论文有 203 张目标表\refn{9}。
+
+\subsection{DataPrep-Bench：哪些材料值得用来训练模型}\hypertarget{study-DataPrep-Bench}{}
+我们从各来源的问答中提取主题、推理关系和结论标记，数学材料另考虑题型与运算。预测的材料得分能否反映模型训练后的表现？DataPrep-Bench\refn{10}发布了不同来源对应的下游实绩，允许我们按领域和模型分别计算有符号的 Pearson 相关系数 $r$。DAS 内部对照复用本地特征。医学对照仅用主题，两组参考样本构成不同。未全量复现原作者的 8B 嵌入模型。
+\U{6}
+\begin{exhibit}{tab:prep}{\textbf{材料预测分与下游实绩的相关系数。} 每格为 Nexus / 同特征 DAS，各领域内三个模型等权。}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+领域 & 来源 & Llama 3.1 8B & Mistral 7B v0.3 & Qwen2.5 7B & 平均 $r$\\\midrule
+医学 & 8 & .7927 / .7957 & .8950 / .8919 & .8442 / .8474 & .8439 / \gn{.8450}\\
+科学 & 9 & .8547 / .8438 & .8279 / .8572 & .6751 / .6061 & \gn{.7859} / .7690\\
+数学 & 10 & .8528 / .8434 & .7912 / .7888 & .6330 / .6407 & \gn{.7590} / .7577\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{6}
+\noindent 三个领域等权平均为 0.7963 对 0.7906。差异主要来自科学领域。逐一去掉九个科学来源，去掉 OpenHermes 或 SmolTalk 时对照更高。另在 12 个构造医学数据集、两个基座上，Nexus 与主题 DAS 的 $r$ 仅为 .0684 和 .0679。

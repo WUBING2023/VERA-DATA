@@ -1,0 +1,15 @@
+\Npage
+\section{Introduction}
+A procurement manager needs the receiving slip and supplying plant for each inspection. The inspection system retains both a current document and a previous one. Purchase order numbers are unique only within a buyer, and a shipment may undergo reinspection. Linking on the old document assigns checks to the wrong receipt. Joining on order number alone can cross buyers. Keeping one check per receipt discards genuine events.
+
+\cf{fig:owners} shows all seven inspections in three synthetic databases. Both candidate joins match every inspection. Both cover the same five receipts and give the same overall failure rate, 3/7. They disagree on which plant to investigate.
+\U{8}
+\plot{fig:owners}{owners}{\textbf{Identical coverage, different ownership.} Lines link inspections to receipts. Exclamation marks identify failed inspections. The last column checks each link against an independent query. Each square below represents a check at that plant, with failures in orange. Reinspections count separately.}
+\U{6}
+\noindent The historical identifier assigns two failures in three checks to the West plant. With the current identifier, all three failures belong to East. Nexus held the historical plan for review. Once the source declaration resolved the role of the identifier, all seven rows and five columns agreed with an independent query.
+
+Value overlap is useful for retrieving a table. Joining it requires the scope of its identifiers and the meaning of a row. Publishing the result requires an explanation of which records a decision affects and which facts will remain valid next month.
+
+LOTUS exposes language operations as composable operators\refn{1}. CHESS retrieves schema evidence and tests candidate queries\refn{2}. Nexus connects decisions before execution to the evidence required after it. A definition carries its source and purpose, and dependent datasets retain the decisions that produced them.
+
+\lead{Contributions.} We describe a system for building and checking reusable plans. We evaluate eight operations in specialist benchmarks and the ordinary workspace, then test whether releases survive corrections and new data. Four further studies characterize incomplete engineering coverage.

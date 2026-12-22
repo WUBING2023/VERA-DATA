@@ -1,0 +1,37 @@
+\Npage
+\subsection{ELT-Bench: eleven more tables, no additional pipeline}\hypertarget{study-ELT-Bench}{}
+Pipeline $j$ requires target tables $T_j$. Let $s_i=1$ if table $i$ passes and zero otherwise. The pipeline score is $\prod_{i\in T_j}s_i$. Correct product details cannot compensate for a failed payment summary.
+
+Both methods used the same DuckDB inspection and validation tools. We checked 835 source row counts and ran the authors' stage-two judge. Of 202 targets, Nexus passed 83, failed grading on 105 and produced nothing for 14.
+\U{6}
+\begin{exhibit}{tab:elt}{\textbf{Paired outcomes for tables and pipelines.} The first four numeric columns partition each row. The last two columns give totals by system.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Unit & Both & Nexus only & SDK only & Neither & Nexus & SDK\\\midrule
+Tables (202) & 54 & 29 & 18 & 101 & 83 & 72\\
+Pipelines (100) & 13 & 9 & 9 & 69 & 22 & 22\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{6}
+\noindent Nexus and the control passed 12 and 16 of the 50 single-table pipelines, respectively. The remaining 50 multi-table pipelines reversed the gap at 10 vs.\ 6. Of 52 Nexus pipelines one table short, 38 required just one table to begin with.
+\U{7}
+\plot{fig:github}{github}{\textbf{Four extra tables still leave a pipeline incomplete.} On the GitHub project Nexus passed five of six targets. Neither system delivered the quarterly metric required to complete the pipeline.}
+\U{6}
+\noindent A paired bootstrap by pipeline puts the table gap at 5.45 points (95\% interval $[-2.40,13.45]$). These new Nexus outputs use an earlier SDK run as the control. They differ from \cf{fig:trade} in both generation and source checks. Local row counts do not establish cloud content identity. The paper lists 203 targets\refn{9}.
+
+\subsection{DataPrep-Bench: selecting training material}\hypertarget{study-DataPrep-Bench}{}
+We extract topics, reasoning patterns and conclusions from question--answer pairs, plus problem types and operations for mathematics. DataPrep-Bench\refn{10} provides downstream performance by source. We compute signed Pearson $r$ by domain and model. The internal DAS control uses local features. For medicine it uses topics alone and a different reference mix. We did not reproduce the authors' full 8B embedding run.
+\U{6}
+\begin{exhibit}{tab:prep}{\textbf{Correlation with training outcomes.} Cells show Nexus / local DAS. Models receive equal weight within each domain.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Domain & Sources & Llama 3.1 8B & Mistral 7B v0.3 & Qwen2.5 7B & Mean $r$\\\midrule
+Medicine & 8 & .7927 / .7957 & .8950 / .8919 & .8442 / .8474 & .8439 / \gn{.8450}\\
+Science & 9 & .8547 / .8438 & .8279 / .8572 & .6751 / .6061 & \gn{.7859} / .7690\\
+Math & 10 & .8528 / .8434 & .7912 / .7888 & .6330 / .6407 & \gn{.7590} / .7577\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{6}
+\noindent The domain means are 0.7963 and 0.7906. Omitting OpenHermes or SmolTalk reverses the science ranking in two of nine checks. On 12 constructed medical datasets across two models, Nexus and topic-based DAS score just .0684 and .0679.

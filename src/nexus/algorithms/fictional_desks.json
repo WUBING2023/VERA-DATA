@@ -1,0 +1,1926 @@
+{
+ "origin": "Synthetic press exercises. No source records, queries, identifiers or original labels. See research/synthetic_desks.py.",
+ "source_sha256": "80e75487b73a937793b355c161051a1cb691a07392c3eea6ca33c45a7a41e71f",
+ "train": [
+  [
+   "Dollar slips as central bank hints at rate pause",
+   "The U.S. currency fell against a basket of rivals after policymakers signaled they might hold borrowing costs steady at their next meeting.",
+   "Business"
+  ],
+  [
+   "German bond auction draws strong demand",
+   "Investors submitted bids worth 1.8 times the amount on offer, with the average yield falling to a record low for the maturity.",
+   "Business"
+  ],
+  [
+   "Copper climbs on strike at Chilean mine",
+   "Workers at the Escondida Norte operation walked off the job, stoking concerns about supply from the world's largest producer.",
+   "Business"
+  ],
+  [
+   "Yen weakens after trade surplus shrinks",
+   "Japan's merchandise surplus narrowed more than expected in July, giving traders a reason to sell the currency against the dollar.",
+   "Business"
+  ],
+  [
+   "Brazilian real firms on intervention talk",
+   "The central bank president said authorities were ready to act to curb volatility, lifting the currency from a two-week low.",
+   "Business"
+  ],
+  [
+   "Italian debt sale meets solid appetite",
+   "Rome placed 6.5 billion euros of bonds due in 2019 and 2024, with domestic banks absorbing the bulk of the paper.",
+   "Business"
+  ],
+  [
+   "Wheat futures jump on drought worries",
+   "Dry weather across the U.S. Plains and parts of the Black Sea region threatened crop yields, pushing benchmark contracts higher.",
+   "Business"
+  ],
+  [
+   "Sterling steady ahead of inflation report",
+   "Traders held their positions before the release of consumer price data that could shape expectations for the Bank of England's next move.",
+   "Business"
+  ],
+  [
+   "Swiss franc pinned near euro peg",
+   "The currency traded just above the floor set by the central bank, with dealers reporting little appetite to test the limit.",
+   "Business"
+  ],
+  [
+   "Spanish bond yields fall at auction",
+   "Madrid sold 4 billion euros of debt at lower borrowing costs, helped by demand from domestic banks and foreign funds.",
+   "Business"
+  ],
+  [
+   "Gold retreats as equity markets rally",
+   "Bullion slipped as investors shifted money into stocks, though losses were limited by continued buying from exchange-traded funds.",
+   "Business"
+  ],
+  [
+   "Korean won gains on exporter demand",
+   "Month-end dollar selling by local shipbuilders and electronics firms lifted the currency to its strongest level in a month.",
+   "Business"
+  ],
+  [
+   "Australian dollar rises after jobs data",
+   "Employment jumped by 25,000 in July, far exceeding forecasts, and the jobless rate held steady at 5.2 percent.",
+   "Business"
+  ],
+  [
+   "French bond auction sees ample bids",
+   "The Agence France Trésor sold 7 billion euros of medium-term debt, with the average yield on the 2017 line edging lower.",
+   "Business"
+  ],
+  [
+   "Cocoa prices surge on Ivory Coast supply fears",
+   "Political tension in the world's top grower raised concerns about port disruptions, sending futures to a three-month high.",
+   "Business"
+  ],
+  [
+   "Turkish lira weakens despite central bank move",
+   "The currency fell after the central bank cut its overnight lending rate, surprising investors who had expected no change.",
+   "Business"
+  ],
+  [
+   "Dutch bond sale attracts foreign buyers",
+   "The State Treasury Agency placed 3 billion euros of 10-year debt, with non-domestic investors taking more than half the issue.",
+   "Business"
+  ],
+  [
+   "Oil prices slip as inventories build",
+   "Crude stockpiles rose for a second week in the United States, outweighing concerns about supply disruptions in the Middle East.",
+   "Business"
+  ],
+  [
+   "Indian rupee recovers after RBI intervention",
+   "The central bank sold dollars through state-run banks, helping the currency rebound from a near-record low against the dollar.",
+   "Business"
+  ],
+  [
+   "Belgian bond auction sees mixed demand",
+   "The debt agency sold 3.5 billion euros of bonds, with the longest maturity drawing weaker bids than shorter-dated paper.",
+   "Business"
+  ],
+  [
+   "Soybean futures climb on export sales",
+   "Weekly export data showed strong demand from China, lifting nearby contracts and supporting the entire soybean complex.",
+   "Business"
+  ],
+  [
+   "Polish zloty firms as rate cut bets fade",
+   "Stronger-than-expected industrial output reduced expectations of an imminent interest rate cut, supporting the currency.",
+   "Business"
+  ],
+  [
+   "Portuguese bond sale draws solid interest",
+   "Lisbon raised 2.5 billion euros, with the 10-year yield falling below 6 percent for the first time in two months.",
+   "Business"
+  ],
+  [
+   "Canadian dollar rises on merger speculation",
+   "Talk of a large cross-border acquisition boosted demand for the currency, though traders cautioned that flows could reverse.",
+   "Business"
+  ],
+  [
+   "Talks Resume in Geneva on Border Water Rights",
+   "Delegations from Kestria and Valdoria returned to the table after a six-week pause, with mediators pressing for a draft on shared river flows.",
+   "World"
+  ],
+  [
+   "Kestria Moves Armored Units Near Northern Frontier",
+   "The defense ministry said three brigades would begin exercises within forty kilometers of the Valdorian border, citing unspecified security concerns.",
+   "World"
+  ],
+  [
+   "Valdoria Accuses Kestria of Violating 1987 Treaty",
+   "Foreign Minister Ilona Brecht told reporters that recent troop movements breached a clause barring large-scale maneuvers near the frontier zone.",
+   "World"
+  ],
+  [
+   "Ceasefire Holds in Eastern Ostrava for Third Day",
+   "Monitors reported no exchanges of fire overnight, though both sides remain dug in along the rail corridor outside the provincial capital.",
+   "World"
+  ],
+  [
+   "Rebel Forces Seize Port Town in Southern Marovia",
+   "Insurgents claiming allegiance to the Free Marovian Front entered the harbor district at dawn, prompting government forces to withdraw toward the hills.",
+   "World"
+  ],
+  [
+   "Marovia Requests Emergency Security Council Session",
+   "The ambassador cited 'a grave threat to regional stability' and urged members to condemn the seizure of the port and adjacent fuel depots.",
+   "World"
+  ],
+  [
+   "Peace Envoy Arrives in Tarsk to Revive Stalled Talks",
+   "Veteran mediator Henrik Solvang said he would meet both government and opposition leaders separately before convening a joint session.",
+   "World"
+  ],
+  [
+   "Tarsk Opposition Demands International Observers",
+   "A coalition of civic groups said any settlement must include outside monitors, citing past elections marred by intimidation and ballot irregularities.",
+   "World"
+  ],
+  [
+   "Border Incident Kills Two Soldiers in Kestria",
+   "The army blamed a Valdorian patrol for crossing a disputed fence line, while Valdoria called the account 'provocative and unsubstantiated.'",
+   "World"
+  ],
+  [
+   "Valdoria Denies Firing on Kestrian Positions",
+   "A defense spokesman said its troops acted only in self-defense after coming under small-arms fire near a contested checkpoint.",
+   "World"
+  ],
+  [
+   "Aid Convoys Blocked at Marovian Checkpoint",
+   "Relief agencies said trucks carrying medicine and flour have been held for four days, warning of shortages in the besieged eastern districts.",
+   "World"
+  ],
+  [
+   "Ostrava Government Offers Limited Autonomy Plan",
+   "The proposal would grant the eastern region control over policing and local taxes, but opposition leaders called it 'too little, too late.'",
+   "World"
+  ],
+  [
+   "Kestria Signs Arms Deal with Nordvik Consortium",
+   "The agreement covers coastal radar systems and patrol vessels, according to a joint statement that gave no value for the contract.",
+   "World"
+  ],
+  [
+   "Valdoria Warns Against Foreign Military Presence",
+   "A foreign ministry note said any deployment of third-country forces near the border would be treated as a hostile act.",
+   "World"
+  ],
+  [
+   "Marovia Peace Conference Postponed Indefinitely",
+   "Organizers blamed 'irreconcilable preconditions' after the government refused to meet rebels unless they first vacated the port.",
+   "World"
+  ],
+  [
+   "Tarsk Security Forces Break Up Protest Camp",
+   "Police cleared tents from the central square before dawn, detaining at least thirty activists, according to a local rights group.",
+   "World"
+  ],
+  [
+   "Kestria and Valdoria Agree to Hotline Mechanism",
+   "The two sides said military commanders would be able to reach each other directly to defuse border incidents before they escalate.",
+   "World"
+  ],
+  [
+   "Ostrava Rebels Release Three Captured Monitors",
+   "The unarmed observers were handed to Red Crescent officials at a roadside checkpoint after eleven days in detention.",
+   "World"
+  ],
+  [
+   "Marovia Announces Partial Troop Withdrawal from North",
+   "The defense ministry said two battalions would return to barracks, but did not specify a timeline or confirm the move was linked to talks.",
+   "World"
+  ],
+  [
+   "Nordvik Consortium Denies Arming Marovian Rebels",
+   "The company said its only regional contracts involve civilian infrastructure and that it has no knowledge of weapons reaching insurgent groups.",
+   "World"
+  ],
+  [
+   "Tarsk Court Sentences Opposition Editor to Five Years",
+   "The journalist was convicted of 'inciting public disorder' over articles critical of the government's handling of the border crisis.",
+   "World"
+  ],
+  [
+   "Kestria Proposes Joint Border Patrol with Valdoria",
+   "The plan would pair officers from both countries at six crossing points, though Valdoria said it needed time to study the details.",
+   "World"
+  ],
+  [
+   "Marovia Rebels Declare 'Provisional Authority' in Port",
+   "The group named a five-member council to run the harbor and said it would resume fuel shipments once government forces pull back.",
+   "World"
+  ],
+  [
+   "Ostrava Ceasefire Monitors Report Fresh Shelling",
+   "Observers said mortar rounds landed near a school in the eastern district, the first serious violation since the truce took effect.",
+   "World"
+  ],
+  [
+   "Kestrel Rovers Hold On For Narrow Continental Win",
+   "A late clearance from defender Tomas Vrba preserved a one-goal lead as the visitors survived six minutes of stoppage time in Lisbon.",
+   "Sports"
+  ],
+  [
+   "Harbour City Sign Veteran Striker On Free Transfer",
+   "The 34-year-old forward joins the struggling coastal club until the end of the season after his release from a rival side.",
+   "Sports"
+  ],
+  [
+   "Late Header Sends Alverton Into Cup Semi-Finals",
+   "Substitute Callum Reeve nodded in from a corner in the 88th minute to settle a scrappy tie played in driving rain.",
+   "Sports"
+  ],
+  [
+   "Goalkeeper Sent Off As Rivermouth Collapse At Home",
+   "The hosts led at the interval but conceded three times after their captain was dismissed for handling outside the area.",
+   "Sports"
+  ],
+  [
+   "Northern Union Name Squad For Autumn Test Series",
+   "Selectors have handed debuts to two uncapped forwards ahead of matches against the touring islanders next month.",
+   "Sports"
+  ],
+  [
+   "Coastal Rugby Club Fined Over Crowd Trouble",
+   "Officials imposed a suspended ground closure after missiles were thrown toward the touchline during Saturday's derby.",
+   "Sports"
+  ],
+  [
+   "Injury Forces Captain To Miss Decider",
+   "The flanker will undergo surgery on a shoulder problem and is expected to be sidelined for at least eight weeks.",
+   "Sports"
+  ],
+  [
+   "Second-Half Surge Lifts Highlanders Past Visitors",
+   "Three tries in twelve minutes turned a narrow deficit into a comfortable win for the hosts in front of a sellout crowd.",
+   "Sports"
+  ],
+  [
+   "Spinners Dominate As Valley XI Skittle Rivals For 94",
+   "Two slow bowlers shared eight wickets on a dry pitch, leaving the hosts needing just 95 for victory before lunch.",
+   "Sports"
+  ],
+  [
+   "Rain Washes Out Opening Day Of Island Test",
+   "Umpires called play off shortly after the scheduled start and the forecast suggests little improvement over the coming days.",
+   "Sports"
+  ],
+  [
+   "Debutant Century Rescues Struggling Province",
+   "The 21-year-old opener batted through the afternoon to steer his side from 40 for four to a respectable total.",
+   "Sports"
+  ],
+  [
+   "Board Suspends Two Players Over Conduct Breach",
+   "An investigation found the pair had breached disciplinary rules during a domestic match last weekend, officials said.",
+   "Sports"
+  ],
+  [
+   "Pitcher Throws Seven Shutout Innings On Return",
+   "The right-hander struck out nine and allowed only three hits in his first start since recovering from elbow surgery.",
+   "Sports"
+  ],
+  [
+   "Trade Deadline Deal Sends Catcher To Playoff Contender",
+   "The 28-year-old backstop moves east in exchange for two minor-league prospects and a player to be named later.",
+   "Sports"
+  ],
+  [
+   "Extra-Inning Homer Ends Marathon At Harbour Park",
+   "A two-run shot in the fourteenth inning finally settled a game that stretched past midnight before a dwindling crowd.",
+   "Sports"
+  ],
+  [
+   "Manager Dismissed After Fourth Straight Defeat",
+   "The club announced the decision hours after the loss, saying results had fallen short of expectations for the season.",
+   "Sports"
+  ],
+  [
+   "Young Outfielder Promoted To Major League Roster",
+   "The 22-year-old has hit .312 with fourteen home runs at the triple-A level and will join the club on Tuesday.",
+   "Sports"
+  ],
+  [
+   "Federation Opens Inquiry Into Match-Fixing Claims",
+   "Investigators will examine betting patterns around two lower-division fixtures played in the same week, officials confirmed.",
+   "Sports"
+  ],
+  [
+   "Veteran Midfielder Announces Retirement At Season's End",
+   "The 36-year-old, who won three league titles, said his body could no longer meet the demands of top-flight football.",
+   "Sports"
+  ],
+  [
+   "Referee Appointments Revised After Travel Disruption",
+   "Governing body moved three officials to alternative fixtures following a storm that closed regional airports overnight.",
+   "Sports"
+  ],
+  [
+   "Club Unveils Plans For New Stand At Eastern Ground",
+   "The 8,000-seat structure is due to open in two years and will replace a terrace that has stood since the 1960s.",
+   "Sports"
+  ],
+  [
+   "Under-21 Side Held To Draw In Qualifier",
+   "A missed penalty in first-half stoppage time cost the young squad two points in a match they largely controlled.",
+   "Sports"
+  ],
+  [
+   "Rugby League Club Confirms Stadium Lease Extension",
+   "The agreement keeps the side at its current home for a further decade, ending months of speculation about a move.",
+   "Sports"
+  ],
+  [
+   "Cricket Board Approves Expansion Of Domestic Twenty-Over League",
+   "Two additional franchises will join the competition next season, with a revised fixture list expected within weeks.",
+   "Sports"
+  ],
+  [
+   "Fungal Network Found Linking Forest Soils Across Valleys",
+   "Researchers in Chile say underground filaments transfer nutrients between tree stands separated by more than a kilometer.",
+   "Science/Technology"
+  ],
+  [
+   "Trial Reports Modest Gains From New Malaria Tablet",
+   "A three-country study of 1,400 children found the compound cut fever episodes by a fifth over one season.",
+   "Science/Technology"
+  ],
+  [
+   "Deep-Sea Vent Yields Microbes That Eat Methane",
+   "Samples lifted from a Pacific ridge suggest a bacterial strain can break down the gas at near-freezing temperatures.",
+   "Science/Technology"
+  ],
+  [
+   "Orbital Telescope Spots Dust Ring Around Young Star",
+   "Astronomers in Australia describe a gap in the disk that may mark a planet still gathering mass.",
+   "Science/Technology"
+  ],
+  [
+   "Vaccine Patch Clears Early Safety Hurdle in Kenya",
+   "A skin-applied dose produced antibody responses in 60 volunteers with fewer sore arms than injections.",
+   "Science/Technology"
+  ],
+  [
+   "Glacier Survey Maps Rapid Thinning in Southern Andes",
+   "Airborne radar flights over two winters show ice loss concentrated along valley floors, a Chilean team reports.",
+   "Science/Technology"
+  ],
+  [
+   "Lab-Grown Cartilage Repairs Knee Damage in Sheep",
+   "A scaffold seeded with the animals' own cells restored smooth joint surfaces within four months, Dutch researchers say.",
+   "Science/Technology"
+  ],
+  [
+   "Probe Sends First Close Images of Comet Nucleus",
+   "The spacecraft passed within 500 kilometers, revealing a pitted surface and several jets of vapor.",
+   "Science/Technology"
+  ],
+  [
+   "Soil Bacteria Strain Breaks Down Industrial Dye Waste",
+   "A bacterium isolated near a textile plant in Bangladesh degraded most of the color in test water within days.",
+   "Science/Technology"
+  ],
+  [
+   "Heart Drug Fails to Beat Placebo in Large Trial",
+   "More than 9,000 patients across Europe showed no difference in hospital admissions over two years.",
+   "Science/Technology"
+  ],
+  [
+   "Seismic Array Detects Slow Slip Beneath Japan",
+   "Instruments recorded weeks of quiet fault movement that released energy equal to a moderate quake.",
+   "Science/Technology"
+  ],
+  [
+   "New Antenna Design Boosts Radio Astronomy Sensitivity",
+   "Engineers in South Africa say a cheap array of dipoles picked up faint signals from distant galaxies.",
+   "Science/Technology"
+  ],
+  [
+   "Gene Variant Tied to Resistance Against Sleeping Sickness",
+   "A study of 2,000 people in Uganda links a common mutation to lower parasite levels in the blood.",
+   "Science/Technology"
+  ],
+  [
+   "Weather Balloon Campaign Tracks Ozone Over Antarctica",
+   "Forty launches from a research station measured a thinner layer than expected for the season.",
+   "Science/Technology"
+  ],
+  [
+   "Robot Submersible Maps Under-Ice Lake in Greenland",
+   "The craft spent six hours beneath the ice sheet, returning sonar images of a sediment-covered floor.",
+   "Science/Technology"
+  ],
+  [
+   "Stem Cell Therapy Shows Promise for Corneal Burns",
+   "Doctors in India treated 18 patients with cells grown from a healthy eye, with most regaining clearer vision.",
+   "Science/Technology"
+  ],
+  [
+   "Satellite Data Reveals Shrinking Wetlands in Central Asia",
+   "A decade of imagery shows two major lakes losing surface area as irrigation diversions increase.",
+   "Science/Technology"
+  ],
+  [
+   "Experimental Dengue Test Detects Infection Earlier",
+   "A strip-based assay identified the virus in blood samples a day sooner than standard methods, a Thai team reports.",
+   "Science/Technology"
+  ],
+  [
+   "Meteorite Fragment Holds Traces of Ancient Water",
+   "Analysis of a stone found in Morocco points to fluid that flowed through its parent body billions of years ago.",
+   "Science/Technology"
+  ],
+  [
+   "Coastal Radar Network Tracks Tsunami Waves in Real Time",
+   "A trial off Indonesia detected a small wave within minutes, giving officials more warning time.",
+   "Science/Technology"
+  ],
+  [
+   "Antibiotic Combination Clears Resistant Infections in Mice",
+   "A pair of older drugs worked together against a stubborn strain, researchers in Canada report.",
+   "Science/Technology"
+  ],
+  [
+   "Space Agency Approves Mission to Study Lunar Dust",
+   "The lander will measure how fine particles cling to surfaces and affect equipment on the surface.",
+   "Science/Technology"
+  ],
+  [
+   "Coral Nurseries Show Mixed Results After Bleaching",
+   "Restored reefs in the Philippines recovered faster where water flow was stronger, marine biologists found.",
+   "Science/Technology"
+  ],
+  [
+   "Brain Scan Study Links Sleep Loss to Memory Gaps",
+   "Volunteers kept awake for a night showed weaker activity in a region tied to forming new recollections.",
+   "Science/Technology"
+  ],
+  [
+   "Harborline Stores Trims Holiday Hiring Plans",
+   "The regional department chain will add 1,200 seasonal workers, down from 2,000 last year, as managers expect thinner December traffic.",
+   "Business"
+  ],
+  [
+   "Bramwell Foods Posts Wider Third-Quarter Loss",
+   "Rising freight bills and a costly recall pushed the grocery wholesaler deeper into the red, though sales edged up 3 percent.",
+   "Business"
+  ],
+  [
+   "Central Bank Holds Key Rate at 4.75 Percent",
+   "Policymakers in Valdoria left borrowing costs unchanged for a fourth meeting, citing steady inflation and soft factory orders.",
+   "Business"
+  ],
+  [
+   "Kestrel Air to Buy Regional Rival for $410 Million",
+   "The carrier said the deal for Sunhaven Airways would add 14 routes and strengthen its grip on short-haul business travel.",
+   "Business"
+  ],
+  [
+   "Marlow & Finch Reports Flat Quarterly Profit",
+   "The hardware retailer earned $61 million, matching last year, as new store openings offset weaker sales of garden equipment.",
+   "Business"
+  ],
+  [
+   "Consumer Confidence Slips in Coastal Provinces",
+   "A monthly survey found households more worried about job security, with the index falling to 94.2 from 97.8.",
+   "Business"
+  ],
+  [
+   "Trelawney Bank Raises Prime Lending Rate",
+   "The lender lifted its benchmark by a quarter point, following the central bank's move to cool a fast-expanding credit market.",
+   "Business"
+  ],
+  [
+   "Aldergate Retail Group Names New Chief Executive",
+   "Former operations director Priya Nandakumar will take the top job in March, succeeding the retiring Owen Hartley.",
+   "Business"
+  ],
+  [
+   "Nordvik Furniture Sees Sales Climb 8 Percent",
+   "Strong demand for flat-pack wardrobes and beds lifted quarterly revenue, but the company warned margins would stay tight.",
+   "Business"
+  ],
+  [
+   "Two Grocery Chains Agree to Merge in Ostmark",
+   "Freshway and Corner Basket said the combination would create the country's second-largest supermarket operator with 340 stores.",
+   "Business"
+  ],
+  [
+   "Ferrocast Industries Cuts 600 Jobs at Two Plants",
+   "The auto-parts maker blamed falling orders from European carmakers and said the reductions would begin next month.",
+   "Business"
+  ],
+  [
+   "Household Spending Stalls in the Third Quarter",
+   "Official figures showed retail volumes unchanged, with consumers shifting money toward utilities and away from clothing.",
+   "Business"
+  ],
+  [
+   "Linden Savings Bank Lowers Mortgage Rates",
+   "The lender cut its standard variable rate by 0.3 points, aiming to revive a housing market that has cooled since spring.",
+   "Business"
+  ],
+  [
+   "Pemberton Pharma Beats Forecasts on Strong Drug Sales",
+   "Quarterly earnings rose 14 percent as its new cholesterol treatment outsold expectations, sending shares up in early trading.",
+   "Business"
+  ],
+  [
+   "Portside Logistics Agrees to Buy Rival Freight Firm",
+   "The $275 million deal for Cargomark would expand Portside's rail links and give it a larger share of inland shipping.",
+   "Business"
+  ],
+  [
+   "Retail Sales Fall for Second Straight Month",
+   "Shoppers spent less on electronics and furniture, according to trade figures that point to a cautious start to the season.",
+   "Business"
+  ],
+  [
+   "Aurelia Telecom Posts First Annual Profit",
+   "The mobile operator reported net income of $88 million, reversing a loss, as subscriber numbers topped 4 million.",
+   "Business"
+  ],
+  [
+   "Central Bank Signals Possible Rate Cut in Spring",
+   "Officials in Marovia said inflation was easing faster than expected, opening the door to lower borrowing costs.",
+   "Business"
+  ],
+  [
+   "Bayside Mart Opens 12 New Stores in Interior",
+   "The discount chain is pushing beyond its coastal base, targeting smaller towns where rivals have closed outlets.",
+   "Business"
+  ],
+  [
+   "Crestline Motors Warns on Full-Year Earnings",
+   "The automaker said weaker exports and higher steel costs would push profit below its earlier forecast of $1.1 billion.",
+   "Business"
+  ],
+  [
+   "Insurance Group Halcyon to Acquire Pension Manager",
+   "The $620 million purchase of Meridian Life would add 300,000 policyholders and broaden Halcyon's reach into retirement products.",
+   "Business"
+  ],
+  [
+   "Wholesale Prices Edge Up 0.4 Percent",
+   "Food and fuel costs drove the increase, though economists said the reading remained consistent with modest inflation.",
+   "Business"
+  ],
+  [
+   "Bookmaker Ladbroke & Vale Reports Record Quarter",
+   "Online betting revenue jumped 22 percent, helping the company offset a decline at its high-street shops.",
+   "Business"
+  ],
+  [
+   "Rate Rise Weighs on Small Business Borrowing",
+   "Lenders reported fewer loan applications after the central bank's latest move, with owners delaying equipment purchases.",
+   "Business"
+  ],
+  [
+   "Opposition Wins Narrow Majority in Coastal Assembly",
+   "Turnout fell below half as rural districts reported late, leaving the governing coalition two seats short of a blocking minority.",
+   "World"
+  ],
+  [
+   "Farmers Block Highway Over Grain Price Collapse",
+   "Several hundred tractors halted traffic outside the provincial capital after buyers cut contract rates for the third season running.",
+   "World"
+  ],
+  [
+   "Court Clears Editor in Long-Running Defamation Suit",
+   "Judges ruled the 1998 article relied on documents the plaintiff's own ministry had released to a parliamentary committee.",
+   "World"
+  ],
+  [
+   "Students Occupy Ministry Over Tuition Increases",
+   "Protesters vowed to stay until the education board publishes the formula behind a 40 percent rise in fees.",
+   "World"
+  ],
+  [
+   "Ex-Minister Jailed for Diverting Road Funds",
+   "The former transport official was sentenced to six years after auditors traced payments to a construction firm owned by his brother.",
+   "World"
+  ],
+  [
+   "Union Calls Strike at State Railway Network",
+   "Locomotive crews will walk out for three days next week, threatening commuter services across four northern provinces.",
+   "World"
+  ],
+  [
+   "Referendum on Water Privatisation Set for Autumn",
+   "Voters will decide whether to lease the municipal utility to a consortium that has pledged new pipelines within five years.",
+   "World"
+  ],
+  [
+   "Tribunal Upholds Ban on Opposition Rally",
+   "The interior ministry argued the planned march would disrupt a trade summit, a position the panel accepted by two votes to one.",
+   "World"
+  ],
+  [
+   "Mayor Resigns After Procurement Inquiry Widens",
+   "Investigators are examining contracts awarded to a firm registered at an address that also houses the mayor's campaign office.",
+   "World"
+  ],
+  [
+   "Border Towns Protest New Customs Fees",
+   "Merchants say the charges have cut cross-border trade by a third since they took effect at the start of the month.",
+   "World"
+  ],
+  [
+   "Election Commission Rejects Recount Plea",
+   "The losing candidate had alleged irregularities in nine districts, but monitors found no evidence of tampering with ballot boxes.",
+   "World"
+  ],
+  [
+   "Hospital Staff Strike Over Unpaid Overtime",
+   "Nurses and technicians walked out at dawn, leaving emergency wards staffed by volunteers and visiting doctors.",
+   "World"
+  ],
+  [
+   "Court Orders Release of Detained Journalist",
+   "The reporter, held for two weeks without charge, must be freed immediately, the judge said, citing procedural failures.",
+   "World"
+  ],
+  [
+   "Coalition Talks Collapse Over Energy Portfolio",
+   "Negotiators failed to agree on who would control the power ministry, leaving the president to appoint a caretaker cabinet.",
+   "World"
+  ],
+  [
+   "Fishermen Sue Dredging Company Over Catch Losses",
+   "The suit claims silt from a harbour expansion has wiped out shellfish beds relied on by 200 families along the coast.",
+   "World"
+  ],
+  [
+   "Pension Reform Bill Passes After Marathon Debate",
+   "Lawmakers approved the measure at dawn, raising the retirement age gradually over twelve years despite street demonstrations.",
+   "World"
+  ],
+  [
+   "Opposition Leader Charged With Tax Evasion",
+   "Prosecutors allege the businessman understated income from two holding companies; he calls the case politically motivated.",
+   "World"
+  ],
+  [
+   "Floods Displace Thousands in River Delta",
+   "Army engineers are reinforcing levees near three towns after days of rain swelled the main channel beyond its banks.",
+   "World"
+  ],
+  [
+   "Electoral Body Fines Ruling Party Over Campaign Ads",
+   "The party must pay for broadcasts that aired before the official campaign period, a violation the commission called serious.",
+   "World"
+  ],
+  [
+   "Teachers End Month-Long Boycott of Examinations",
+   "The union accepted a pay review panel's offer, clearing the way for delayed school-leaving tests to begin next week.",
+   "World"
+  ],
+  [
+   "Court Blocks Mining Permit Near Protected Wetland",
+   "The company said it would appeal, arguing the site lies outside the boundary drawn by the environment ministry.",
+   "World"
+  ],
+  [
+   "Anti-Corruption March Draws Tens of Thousands",
+   "Demonstrators demanded the resignation of three officials named in an audit of state contracts for road maintenance.",
+   "World"
+  ],
+  [
+   "By-Election Upset Hands Seat to Independent",
+   "The independent candidate, a former school principal, beat the ruling party's nominee by fewer than 400 votes.",
+   "World"
+  ],
+  [
+   "Magistrates Strike Over Court Staffing Shortages",
+   "Judges in six provinces suspended hearings, saying caseloads have doubled since the government froze new appointments.",
+   "World"
+  ],
+  [
+   "Harrowgate teenager takes county tennis crown",
+   "A fearless baseline game carried 17-year-old Nell Braddock past three seeded opponents at the Fenmoor Open, her first senior title.",
+   "Sports"
+  ],
+  [
+   "Veteran sprinter rolls back the years in Lisbon",
+   "Forty-one-year-old Idris Mbeki held off a field half his age to win the Atlantic Grand Prix 100 metres in 10.14 seconds.",
+   "Sports"
+  ],
+  [
+   "Vault specialist lands first national gold",
+   "After two seasons of near misses, Corinne Vasseur nailed a double-twisting vault to top the French apparatus final in Lyon.",
+   "Sports"
+  ],
+  [
+   "Relay quartet smash regional record in Gdansk",
+   "Anchor leg Tomasz Wierzbicki brought the Baltic club home in 3:01.88, shaving almost a second off a mark set nine years earlier.",
+   "Sports"
+  ],
+  [
+   "Mountain biker survives mud to claim series",
+   "Kirsten Aalborg fought through a rain-lashed final descent at Veldhoven to seal the Low Countries Cup with a round to spare.",
+   "Sports"
+  ],
+  [
+   "Teenage swimmer breaks 200m backstroke mark",
+   "Sixteen-year-old Priya Raghunathan lowered the national junior record twice in one day at the Coimbatore championships.",
+   "Sports"
+  ],
+  [
+   "Club stalwart bows out after twenty seasons",
+   "Midfielder-turned-coach Dermot Fahey was given a standing ovation as Kildare Rovers unveiled a plaque at his final home fixture.",
+   "Sports"
+  ],
+  [
+   "Gymnast returns from injury with beam bronze",
+   "Eight months after shoulder surgery, Marta Kovalenko steadied a nervous routine to reach the podium at the Danube Cup.",
+   "Sports"
+  ],
+  [
+   "Track cyclist clinches sprint title in Adelaide",
+   "A late surge around the final banking gave Lachlan Petrie the Australian sprint crown ahead of two seasoned campaigners.",
+   "Sports"
+  ],
+  [
+   "Marathon debutant stuns field in Nairobi",
+   "Running her first race over the distance, Beatrice Wanjiru broke clear at 35 kilometres and won by more than a minute.",
+   "Sports"
+  ],
+  [
+   "Doubles pair end five-year drought",
+   "Brothers Owen and Callum Strachan claimed their first tour title since 2003 with a straight-sets win in Dunedin.",
+   "Sports"
+  ],
+  [
+   "Pole vaulter clears four metres for first time",
+   "A third-attempt clearance at the Midland trials sent 19-year-old Hannah Okafor into the national squad for the summer.",
+   "Sports"
+  ],
+  [
+   "Swim club celebrates historic league promotion",
+   "Barrowfield Seals edged a tense final gala by two points to reach the top division for the first time in their history.",
+   "Sports"
+  ],
+  [
+   "Road race decided by photo finish in Ghent",
+   "Judges needed several minutes to separate two riders after a bunch sprint along the canal, awarding the win to Bram Vercruysse.",
+   "Sports"
+  ],
+  [
+   "Junior hurdler earns surprise call-up",
+   "A personal best of 13.71 seconds in the heats persuaded selectors to hand Devon Clarke a place at the world junior meet.",
+   "Sports"
+  ],
+  [
+   "Gymnastics club opens doors after flood repairs",
+   "Six months of fundraising paid for new flooring and apparatus at the Riverside club, which reopens with a free open day.",
+   "Sports"
+  ],
+  [
+   "Triathlete wins after puncture scare",
+   "A quick wheel change on the bike leg kept Aoife Lenihan in contention before she ran clear on the final lap at Cork.",
+   "Sports"
+  ],
+  [
+   "Tennis ace reaches first clay final",
+   "Wildcard entry Sofia Marchetti dropped just one set all week before booking a place in the Palermo showpiece.",
+   "Sports"
+  ],
+  [
+   "Discus thrower adds two metres to best",
+   "Winter weight work paid off for Grant Molyneux, whose 64.20-metre effort at the provincial meet earned him a national ranking.",
+   "Sports"
+  ],
+  [
+   "Cycling team folds after sponsor withdrawal",
+   "Thirty riders and staff at the Continental squad will seek new contracts following the collapse of its main backer.",
+   "Sports"
+  ],
+  [
+   "Swimmer anchors club to medley relay gold",
+   "A storming freestyle leg from 15-year-old Leo Tanaka lifted his team from third to first in the closing metres.",
+   "Sports"
+  ],
+  [
+   "Steeplechaser survives fall to take bronze",
+   "Despite clipping a barrier with two laps left, Fiona Dunleavy regrouped to claim third at the European club final in Turin.",
+   "Sports"
+  ],
+  [
+   "Badminton pair seal mixed doubles crown",
+   "A composed third game gave Ruth and Samuel Adeyemi the national title in a final lasting 71 minutes.",
+   "Sports"
+  ],
+  [
+   "Veteran cyclist wins hill climb by seconds",
+   "Climbing specialist Pavel Dvorak, 38, edged a rising junior on the steep finish at the Bohemian championships.",
+   "Sports"
+  ],
+  [
+   "Kestrel Software Ships Version 4 of Its Desktop Suite",
+   "The Calgary firm said the update adds shared calendars and a rebuilt file index, and will reach retail shelves next month.",
+   "Science/Technology"
+  ],
+  [
+   "Larkspur Systems Releases Open-Source Backup Tool",
+   "Engineers in Wellington built the utility for small offices that cannot afford tape libraries or dedicated administrators.",
+   "Science/Technology"
+  ],
+  [
+   "Harborline Launches Search Engine for Maritime Records",
+   "The Antwerp service indexes port logs, shipping manifests and insurance filings going back to the nineteenth century.",
+   "Science/Technology"
+  ],
+  [
+   "New Operating System Targets Aging School Computers",
+   "A consortium in Nairobi says its lightweight system runs on machines with 64 megabytes of memory and no hard disk.",
+   "Science/Technology"
+  ],
+  [
+   "Bramble OS Update Fixes Crashes on Older Laptops",
+   "Developers in Cork traced the faults to a power-management routine that misread battery levels on several models.",
+   "Science/Technology"
+  ],
+  [
+   "Security Firm Reports Flaw in Popular Mail Client",
+   "Analysts in Tel Aviv say a malformed attachment can execute code without warning, and a patch is expected Friday.",
+   "Science/Technology"
+  ],
+  [
+   "Cedarpoint Browser Adds Tabbed Browsing, Pop-Up Blocker",
+   "The Toronto team behind the browser says the changes answer complaints from users who open many pages at once.",
+   "Science/Technology"
+  ],
+  [
+   "Online Bank Halts Transfers After Password Theft",
+   "Customers of Meridian Savings in Dublin were told to change credentials after a phishing site mimicked its login page.",
+   "Science/Technology"
+  ],
+  [
+   "Search Startup Promises Results Without Tracking Users",
+   "The Berlin company says it discards IP addresses within hours and sells no advertising tied to individual queries.",
+   "Science/Technology"
+  ],
+  [
+   "Ridgeway Releases Database Engine for Small Clinics",
+   "The Bristol vendor says the software handles patient records for practices with up to six doctors and one server.",
+   "Science/Technology"
+  ],
+  [
+   "Worm Spreads Through Unpatched Office Networks",
+   "Administrators in Singapore reported slowed mail servers as the program copied itself to shared drives overnight.",
+   "Science/Technology"
+  ],
+  [
+   "Linux Distribution Gains Support for Wireless Cards",
+   "The volunteer team behind the Gothenburg release says it now recognizes chips from three major manufacturers.",
+   "Science/Technology"
+  ],
+  [
+   "Antivirus Vendor Admits False Alarm Quarantined Files",
+   "The Helsinki company said a faulty signature update flagged ordinary spreadsheets and deleted them on some machines.",
+   "Science/Technology"
+  ],
+  [
+   "Government Portal Switches to Encrypted Connections",
+   "Officials in Ottawa said the change covers tax filings and benefit applications, though older browsers may fail.",
+   "Science/Technology"
+  ],
+  [
+   "Instant Messaging Network Opens to Outside Developers",
+   "The Amsterdam operator will publish an interface letting other programs send and receive messages on its system.",
+   "Science/Technology"
+  ],
+  [
+   "Firm Patches Router Flaw That Exposed Admin Passwords",
+   "The Taipei manufacturer said the bug affected two home models and urged owners to install the update immediately.",
+   "Science/Technology"
+  ],
+  [
+   "University Lab Builds Search Tool for Old Newspapers",
+   "Researchers in Uppsala scanned 40,000 pages and trained software to read faded type and broken columns.",
+   "Science/Technology"
+  ],
+  [
+   "Mobile Operating System Enters Beta With Voice Dialing",
+   "The Espoo developer says the test version runs on four handsets and will ship to carriers later this year.",
+   "Science/Technology"
+  ],
+  [
+   "Spam Volume Doubles After Botnet Expansion",
+   "Filtering companies in Frankfurt reported a surge in junk mail after thousands of home computers were recruited.",
+   "Science/Technology"
+  ],
+  [
+   "Open-Source Office Suite Reaches Version 2.0",
+   "The Lyon project said the release improves spreadsheet formulas and adds support for documents from commercial rivals.",
+   "Science/Technology"
+  ],
+  [
+   "Password Manager Adds Fingerprint Login on Laptops",
+   "The Austin developer said the feature stores credentials in a protected chip rather than on the main drive.",
+   "Science/Technology"
+  ],
+  [
+   "Registry Cleaner Draws Complaints Over Bundled Toolbar",
+   "Users in Manchester said the utility installed a browser add-on without asking, and the vendor has promised a fix.",
+   "Science/Technology"
+  ],
+  [
+   "Search Engine Adds Map Layer for Public Transit",
+   "The Seoul company said riders can now see bus routes and train times alongside street addresses in twelve cities.",
+   "Science/Technology"
+  ],
+  [
+   "Firewall Appliance Recalled Over Faulty Power Supplies",
+   "The Munich maker said units sold since March may shut down under load, and replacements will be sent free.",
+   "Science/Technology"
+  ],
+  [
+   "Diesel crack spreads widen as refinery outages bite",
+   "Two Gulf Coast plants remain offline after storm damage, pushing wholesale fuel margins to their widest in three years and squeezing independent truckers.",
+   "Business"
+  ],
+  [
+   "Halvorsen Air grounds six turboprops over spar checks",
+   "The Nordic regional carrier pulled the aircraft after inspectors found fatigue cracks, cancelling 40 daily services and warning of a first-quarter charge.",
+   "Business"
+  ],
+  [
+   "Kestrel Steel idles Port Talbot line until spring",
+   "Weak construction demand and cheap imports have forced the Welsh mill to mothball a hot strip line, putting 900 jobs under review.",
+   "Business"
+  ],
+  [
+   "Meridian Power wins tariff reprieve in Ontario",
+   "Regulators granted the generator a two-year rate adjustment worth C$140 million, easing pressure from a coal-conversion overrun.",
+   "Business"
+  ],
+  [
+   "Bramwell Foods sells frozen unit to cut debt",
+   "The Australian group agreed to divest its vegetable business for A$310 million, redirecting proceeds toward its leveraged dairy operations.",
+   "Business"
+  ],
+  [
+   "Jet fuel surcharges return on transatlantic routes",
+   "Rising crude prices have prompted three European carriers to reinstate per-ticket levies, testing whether business travellers will absorb the cost.",
+   "Business"
+  ],
+  [
+   "Andean Copper delays Antofagasta expansion",
+   "The Chilean miner pushed back a US$600 million concentrator project by 18 months, citing permitting delays and softer Chinese demand.",
+   "Business"
+  ],
+  [
+   "Trelleborg Marine axes 300 jobs in Singapore",
+   "The Swedish equipment maker is consolidating rig-parts production into Norway after a slump in offshore orders.",
+   "Business"
+  ],
+  [
+   "Gas storage injections lag in northern Germany",
+   "Mild weather and maintenance at two salt-cavern sites have left inventories 12 percent below the five-year average ahead of winter.",
+   "Business"
+  ],
+  [
+   "Larkspur Airlines posts first profit in four years",
+   "Cost cuts and fuller planes lifted the Irish budget carrier to a €19 million annual surplus, though fuel hedges expire next quarter.",
+   "Business"
+  ],
+  [
+   "Sanyo-style battery venture collapses in Osaka",
+   "A joint lithium-cell plant backed by two trading houses has filed for protection, blaming a price war with Korean suppliers.",
+   "Business"
+  ],
+  [
+   "Brazilian ethanol margins narrow on cane shortfall",
+   "Dry weather cut the centre-south harvest, forcing mills to buy cane at record prices and squeezing returns on anhydrous sales.",
+   "Business"
+  ],
+  [
+   "Pemberton Chemicals spins off coatings arm",
+   "The US group will list its industrial paints business separately, retaining specialty resins and a US$400 million pension liability.",
+   "Business"
+  ],
+  [
+   "Coal freight rates jump on Australian port congestion",
+   "Queues at Dalrymple Bay have pushed capesize charter costs up 22 percent this month, delaying shipments to Asian steelmakers.",
+   "Business"
+  ],
+  [
+   "Nordwind Energy seeks partner for Baltic wind farm",
+   "The German developer is courting infrastructure funds to fund a 400-megawatt project after its original backer withdrew.",
+   "Business"
+  ],
+  [
+   "Mexican airline Vuelo Azul cuts routes to Texas",
+   "The carrier will drop four US destinations and lease out two jets, citing weak peso demand and a dispute over landing slots.",
+   "Business"
+  ],
+  [
+   "Paper maker Stora Viken warns on pulp prices",
+   "Softwood pulp contracts have fallen 15 percent since June, the Finnish producer said, forcing it to trim output at two mills.",
+   "Business"
+  ],
+  [
+   "Retail power switching hits record in Victoria",
+   "Households changed suppliers at the fastest pace on record last quarter as the state's full tariff deregulation took effect.",
+   "Business"
+  ],
+  [
+   "Aerospace supplier Halloway wins Airbus contract",
+   "The UK firm will make composite wing ribs for the A350 programme, adding 250 jobs at its Bristol plant.",
+   "Business"
+  ],
+  [
+   "Indian cement makers agree price discipline",
+   "Six producers in the south have informally capped discounts after a price war eroded margins, according to dealers.",
+   "Business"
+  ],
+  [
+   "Tanker rates slide as OPEC cuts shipments",
+   "Middle East crude loadings fell for a third month, leaving very large crude carriers chasing cargoes and spot earnings down 30 percent.",
+   "Business"
+  ],
+  [
+   "Dutch rail freight operator buys German rival",
+   "The acquisition of a 1,200-wagon fleet gives the Rotterdam-based group direct access to Ruhr steel customers.",
+   "Business"
+  ],
+  [
+   "Zambian copper smelter restarts after repairs",
+   "Konkola's Nchanga facility resumed output following a six-week furnace reline, though full capacity is not expected until December.",
+   "Business"
+  ],
+  [
+   "French utility EDF-style group faces strike over pay",
+   "Unions at the state-controlled generator called a 48-hour walkout, threatening maintenance schedules at three nuclear units.",
+   "Business"
+  ],
+  [
+   "Cyclone Halvorsen Strikes Northern Coastline",
+   "Evacuation orders covered 40,000 residents as the storm made landfall before dawn, flattening warehouses and cutting power to three provinces.",
+   "World"
+  ],
+  [
+   "Quake Rattles Central Valley Towns",
+   "Masonry fell from older buildings in Kestrel Falls; officials reported 14 injuries and closed two bridges pending inspection.",
+   "World"
+  ],
+  [
+   "Floodwaters Breach River Dike Near Ostend",
+   "Emergency crews pumped water from 600 homes after the embankment gave way, with the mayor urging residents to stay on upper floors.",
+   "World"
+  ],
+  [
+   "Wildfire Forces Evacuation of Hillcrest Estates",
+   "Wind-driven flames crossed a firebreak overnight, prompting 2,300 people to leave as tanker aircraft worked the ridgeline.",
+   "World"
+  ],
+  [
+   "Tanker Spills Fuel Off Cape Meridian",
+   "Coast guard vessels deployed booms around the grounded ship while fishing cooperatives reported oil on beaches north of the harbor.",
+   "World"
+  ],
+  [
+   "Landslide Buries Road to San Rafaelito",
+   "Rescue teams dug through mud for six hours to reach a stranded bus; all 31 passengers were accounted for by evening.",
+   "World"
+  ],
+  [
+   "Heat Wave Strains Grid in Marisol Province",
+   "Demand set a record for the third day, and utility crews restored service to 18,000 customers after substation failures.",
+   "World"
+  ],
+  [
+   "Dam Gate Failure Floods Lower Kestrel District",
+   "Water surged through farmland after a control mechanism jammed, and engineers scrambled to lower the reservoir before nightfall.",
+   "World"
+  ],
+  [
+   "Aftershocks Keep Coastal Residents Outdoors",
+   "Seismologists logged 60 tremors following Tuesday's magnitude 6.4 event, and shelters in Port Alverez remained at capacity.",
+   "World"
+  ],
+  [
+   "Chemical Fire Prompts Shelter Order in Dunmore",
+   "A warehouse blaze released chlorine fumes, and officials told 9,000 residents to seal windows until monitors showed safe levels.",
+   "World"
+  ],
+  [
+   "Bridge Collapse Injures Seven in Tarnwick",
+   "A span under repair gave way over the canal, dropping two cars; investigators are examining corrosion in the support cables.",
+   "World"
+  ],
+  [
+   "Monsoon Rains Swamp Eastern Delta",
+   "More than 200 villages reported standing water, and relief agencies airlifted supplies to families cut off by washed-out roads.",
+   "World"
+  ],
+  [
+   "Volcano Ash Disrupts Flights Across Nordland",
+   "Airlines canceled 140 services as the plume drifted south, and health officials advised residents to wear masks outdoors.",
+   "World"
+  ],
+  [
+   "Gas Main Rupture Forces Street Evacuation",
+   "Utility crews shut off supply to 1,200 buildings after a contractor struck the line; no injuries were reported.",
+   "World"
+  ],
+  [
+   "Tsunami Warning Lifted for Andean Coast",
+   "Waves of 1.2 meters reached fishing ports after the offshore quake, and authorities allowed residents to return by midday.",
+   "World"
+  ],
+  [
+   "Blizzard Strands Motorists on Route 9",
+   "Snowplows cleared 40 kilometers of highway overnight, and emergency shelters housed 300 drivers who could not proceed.",
+   "World"
+  ],
+  [
+   "Factory Explosion Kills Three in Vellore District",
+   "The blast collapsed a storage bay at a plastics plant, and inspectors are reviewing safety records at the site.",
+   "World"
+  ],
+  [
+   "Drought Emergency Declared in Southern Basin",
+   "Reservoirs fell to 22 percent capacity, and the government ordered restrictions on irrigation and industrial use.",
+   "World"
+  ],
+  [
+   "Train Derailment Spills Grain Near Ashford",
+   "Twelve cars left the track on a curve, and investigators are checking whether a wheel defect caused the accident.",
+   "World"
+  ],
+  [
+   "Tornado Damages School in Prairie Crossing",
+   "The twister tore off part of the roof during afternoon classes; 200 students sheltered in the gymnasium without injury.",
+   "World"
+  ],
+  [
+   "Mine Collapse Traps Nine in Kestrel Ridge",
+   "Rescuers drilled an access shaft to reach the workers, and officials said air quality in the chamber remained adequate.",
+   "World"
+  ],
+  [
+   "Coastal Storm Surge Floods Harbor District",
+   "Seawater pushed two blocks inland at high tide, and shopkeepers spent the morning clearing debris from storefronts.",
+   "World"
+  ],
+  [
+   "Avalanche Closes Alpine Pass",
+   "Ski patrols triggered controlled slides after a natural release buried a service road; no vehicles were caught.",
+   "World"
+  ],
+  [
+   "Water Contamination Alert Issued in Dunmore",
+   "Tests found bacteria in the municipal supply, and tankers delivered drinking water to 15,000 households.",
+   "World"
+  ],
+  [
+   "Kestrel Bay Hold Off Harbourmen In Cup Final",
+   "A late penalty save from substitute keeper Marek Vondra secured the trophy after 120 goalless minutes in Dunmore.",
+   "Sports"
+  ],
+  [
+   "Ravensmoor Part With Coach After Nine Winless",
+   "The board acted before the winter break, naming youth director Ines Carvalho as interim until a permanent appointment is made.",
+   "Sports"
+  ],
+  [
+   "Trelawney Signs Veteran Striker From Ostmark",
+   "The 33-year-old arrives on an eighteen-month deal, with the fee reported at 400,000 and a clause tied to appearances.",
+   "Sports"
+  ],
+  [
+   "Sable Coast Sweep Relay Titles In Valparaiso",
+   "Two national records fell on the final night as the visiting squad took four of six medals on offer.",
+   "Sports"
+  ],
+  [
+   "Northgate Trade Captain To Brackenford",
+   "The midfielder moves for a draft pick and cash, ending a seven-season spell that included two promotion campaigns.",
+   "Sports"
+  ],
+  [
+   "Harrowgate Appoint Former International As Head Coach",
+   "The 41-year-old returns to the club where she began, signing a three-year contract with an option for a fourth.",
+   "Sports"
+  ],
+  [
+   "Lakeside Open Postponed As Storm Hits Coast",
+   "Organisers rescheduled the final round to Monday after winds tore through the grandstand overnight.",
+   "Sports"
+  ],
+  [
+   "Bramwell Resigns From Federation Post",
+   "The technical director cited family reasons in a brief statement, leaving the national programme without a permanent head.",
+   "Sports"
+  ],
+  [
+   "Cinderhill Complete Double Over Rivals",
+   "A stoppage-time header settled a bruising derby and lifted the visitors to second in the table.",
+   "Sports"
+  ],
+  [
+   "Ostmark Name New Captain For Qualifying Campaign",
+   "The 28-year-old defender takes the armband from the retiring incumbent ahead of next month's opener.",
+   "Sports"
+  ],
+  [
+   "Fenwick Rowing Club Break Eight-Year Drought",
+   "The coxed four edged a photo finish at the regional regatta, their first senior title since the club's centenary season.",
+   "Sports"
+  ],
+  [
+   "Marlow United Release Three Senior Players",
+   "The clearout follows relegation and frees wage space for a rebuild, the club said in a short statement.",
+   "Sports"
+  ],
+  [
+   "Kestrel Bay Sign Brazilian Winger On Loan",
+   "The 21-year-old joins until the end of the season with an option to buy, subject to a medical.",
+   "Sports"
+  ],
+  [
+   "Dunmore Marathon Draws Record Field",
+   "More than 14,000 entrants have registered, organisers said, with the course rerouted to avoid roadworks.",
+   "Sports"
+  ],
+  [
+   "Brackenford Dismiss Assistant Coach",
+   "The move came after a review of training methods, with the head coach retaining his position for now.",
+   "Sports"
+  ],
+  [
+   "Sable Coast Federation Backs Bid For Continental Games",
+   "The proposal would bring the event to the region for the first time, with a decision expected in spring.",
+   "Sports"
+  ],
+  [
+   "Trelawney Juniors Promoted After Playoff Win",
+   "A 2-1 victory in extra time sealed the club's return to the top flight after a four-year absence.",
+   "Sports"
+  ],
+  [
+   "Harrowgate Swap Goalkeepers With Lakeside",
+   "The deal sends a 24-year-old the other way plus an undisclosed sum, both clubs confirmed.",
+   "Sports"
+  ],
+  [
+   "Valparaiso Open Ends In Five-Set Thriller",
+   "The unseeded qualifier saved two match points before taking the title in just under four hours.",
+   "Sports"
+  ],
+  [
+   "Northgate Appoint Sporting Director",
+   "The former defender will oversee recruitment and the academy, reporting directly to the chief executive.",
+   "Sports"
+  ],
+  [
+   "Cinderhill Rowers Qualify For World Championships",
+   "A second-place finish in the repechage secured the crew's place at the summer regatta.",
+   "Sports"
+  ],
+  [
+   "Bramwell Sign Two Defenders Before Deadline",
+   "Both arrive on free transfers, with the club still seeking a striker before the window shuts.",
+   "Sports"
+  ],
+  [
+   "Fenwick Coach Extends Contract To 2014",
+   "The 52-year-old has overseen two promotions and a cup semi-final since taking charge five years ago.",
+   "Sports"
+  ],
+  [
+   "Lakeside Withdraw From Regional Cup",
+   "A fixture pile-up and injuries forced the decision, the club said, with a fine expected from organisers.",
+   "Sports"
+  ],
+  [
+   "Handheld Console Maker Bets on Cartridge Revival",
+   "Kestrel Interactive says its 32-bit pocket unit will ship with removable media, defying the industry's shift toward optical discs.",
+   "Science/Technology"
+  ],
+  [
+   "Fibre Consortium Extends Rural Backbone to Three Provinces",
+   "The Norvale group has laid 1,400km of trunk cable, promising 155Mbps links to 60 townships by next autumn.",
+   "Science/Technology"
+  ],
+  [
+   "Chip Designer Licenses RISC Core to Set-Top Vendors",
+   "Halcyon Microsystems will supply its 16-bit processor to four decoder makers, targeting pay-TV markets in Southeast Asia.",
+   "Science/Technology"
+  ],
+  [
+   "Digital Radio Trial Begins in Two Coastal Cities",
+   "Regulator grants a six-month licence to a consortium testing in-band digital audio broadcasting on FM frequencies.",
+   "Science/Technology"
+  ],
+  [
+   "Memory Maker Reports Yield Gains on 0.35-Micron Line",
+   "Trellis Semiconductor says defect density has fallen by half, lifting output of 4-megabit DRAM parts at its Scottish fab.",
+   "Science/Technology"
+  ],
+  [
+   "Cable Operator Trials Packet Telephony in Suburban Cluster",
+   "Meridian Broadband is testing voice-over-IP on its hybrid fibre-coax plant, serving 400 households with a single bundled line.",
+   "Science/Technology"
+  ],
+  [
+   "Software Firm Ships Authoring Tool for CD-ROM Titles",
+   "Peregrine Media's package targets small publishers, offering timeline editing and MPEG-1 compression on desktop workstations.",
+   "Science/Technology"
+  ],
+  [
+   "Mobile Network Adds Short Message Gateway in Capital",
+   "Cellular operator Vantel has commissioned a store-and-forward node handling 20,000 text messages an hour.",
+   "Science/Technology"
+  ],
+  [
+   "Foundry Opens Second Cleanroom for Mixed-Signal Parts",
+   "Aurelia Wafer Services will double capacity for analogue and RF devices, citing demand from handset and set-top customers.",
+   "Science/Technology"
+  ],
+  [
+   "Satellite Broadband Service Reaches Remote Mining Camps",
+   "Orbital Link says its Ku-band terminal delivers 512kbps downstream to sites beyond the reach of terrestrial lines.",
+   "Science/Technology"
+  ],
+  [
+   "Consumer Electronics Show Sees Thin-Film Transistor Displays",
+   "Several panel makers are demonstrating 10-inch active-matrix screens aimed at portable computers and in-car navigation.",
+   "Science/Technology"
+  ],
+  [
+   "Telecom Regulator Sets Interconnection Rates for Local Loop",
+   "The authority caps wholesale charges at 0.4 cents per minute, a move competitive carriers call insufficient.",
+   "Science/Technology"
+  ],
+  [
+   "Graphics Chip Startup Unveils Texture-Mapping Accelerator",
+   "Lumen Array's board targets arcade and console designers, claiming 1.2 million polygons per second.",
+   "Science/Technology"
+  ],
+  [
+   "Digital Audio Player Makers Agree on Solid-State Format",
+   "Five vendors back a common flash card standard, hoping to avoid a repeat of the videotape format war.",
+   "Science/Technology"
+  ],
+  [
+   "Undersea Cable Consortium Completes Landing in West Africa",
+   "The 6,400km system will add 20Gbps of capacity between Lisbon and Lagos when it enters service next year.",
+   "Science/Technology"
+  ],
+  [
+   "Chip Equipment Vendor Reports Orders for Deep-UV Steppers",
+   "Kestrel Lithography says three Asian foundries have committed to its 248-nanometre tools for volume production.",
+   "Science/Technology"
+  ],
+  [
+   "Online Music Service Licenses Catalogue from Independent Labels",
+   "Streamline Audio signs 1,200 tracks for subscription streaming, though major-label deals remain unresolved.",
+   "Science/Technology"
+  ],
+  [
+   "Paging Operator Migrates Subscribers to Two-Way Messaging",
+   "Airpage Communications will retire its one-way network, offering text reply and delivery confirmation to 80,000 users.",
+   "Science/Technology"
+  ],
+  [
+   "Semiconductor Test House Adds RF Probe Station",
+   "Nordic Verification opens a facility for characterising 2.4GHz transceivers, serving handset and wireless LAN designers.",
+   "Science/Technology"
+  ],
+  [
+   "Broadcasters Adopt Digital Video Compression for News Feeds",
+   "Three national networks will use MPEG-2 contribution links, cutting satellite transponder costs by a third.",
+   "Science/Technology"
+  ],
+  [
+   "Set-Top Maker Integrates Conditional Access Chip",
+   "Videre Systems says its single-chip decoder reduces bill-of-materials cost for pay-TV operators in Latin America.",
+   "Science/Technology"
+  ],
+  [
+   "Municipal Fibre Network Reaches 5,000 Homes",
+   "The city-owned utility reports 40 percent take-up for its 10Mbps service, with telephone and video to follow.",
+   "Science/Technology"
+  ],
+  [
+   "Chip Designer Tapes Out Low-Power Microcontroller",
+   "Sable Logic's 8-bit core draws 1.5 milliwatts at 4MHz, aimed at battery-operated sensors and remote controls.",
+   "Science/Technology"
+  ],
+  [
+   "Digital Cinema Consortium Tests Server-to-Projector Link",
+   "A six-theatre trial will run encrypted film files over a fibre backbone, replacing satellite distribution.",
+   "Science/Technology"
+  ],
+  [
+   "Harborline Bank Posts Narrower Loss as Bad Loans Ease",
+   "The regional lender said provisions for souring credit fell for a third straight quarter, though deposit costs remained stubbornly high.",
+   "Business"
+  ],
+  [
+   "Kestrel Steel Agrees Wage Deal, Ending Six-Week Walkout",
+   "Union negotiators accepted a 4 percent raise over two years, clearing the way for blast furnaces to restart before the weekend.",
+   "Business"
+  ],
+  [
+   "Tramore Foods to Cut 340 Jobs at Cork Plant",
+   "Management blamed shrinking margins on supermarket price wars and said a consultation with staff would begin next week.",
+   "Business"
+  ],
+  [
+   "Aldergate Building Society Raises Mortgage Rates",
+   "The mutual lifted its standard variable rate by half a point, citing higher funding costs and a squeeze on savers.",
+   "Business"
+  ],
+  [
+   "Nordvik Shipping Secures $600 Million Refinancing",
+   "The Oslo-based carrier said a syndicate of six banks had extended maturities on loans tied to its container fleet.",
+   "Business"
+  ],
+  [
+   "Pinehurst Textiles Files for Bankruptcy Protection",
+   "The family-owned mill, which employs 1,100 people across three states, listed debts of $210 million in its court filing.",
+   "Business"
+  ],
+  [
+   "Central Bank of Valdoria Holds Key Rate at 5.25 Percent",
+   "Policymakers voted seven to two to keep borrowing costs unchanged, warning that inflation remained above target.",
+   "Business"
+  ],
+  [
+   "Dockworkers at Port Solano Vote to Strike Over Overtime",
+   "The walkout, set to begin Monday, threatens to disrupt grain shipments and container traffic along the southern coast.",
+   "Business"
+  ],
+  [
+   "Larkspur Insurance Names New Chief Financial Officer",
+   "The insurer appointed Marta Oyelaran, a former actuary at a rival group, to replace its retiring finance chief.",
+   "Business"
+  ],
+  [
+   "Jobless Rate in Eastland Falls to 6.1 Percent",
+   "Employers added 18,000 positions last month, led by construction and health care, the statistics office reported.",
+   "Business"
+  ],
+  [
+   "Bramwell Retail Chain Reports First Profit in Three Years",
+   "Cost cuts and stronger online sales helped the discount retailer post a modest quarterly gain, sending shares higher.",
+   "Business"
+  ],
+  [
+   "Copper Prices Slip as Chinese Demand Cools",
+   "Benchmark futures fell 2.4 percent after warehouse stocks rose, adding to concerns about slower industrial activity.",
+   "Business"
+  ],
+  [
+   "Airline Pilots at Meridian Air Reject Contract Offer",
+   "The union said the proposal fell short on retirement benefits, raising the prospect of a strike ballot before summer.",
+   "Business"
+  ],
+  [
+   "Sable Capital Closes $1.2 Billion Buyout Fund",
+   "The private equity firm said it had exceeded its target despite a difficult fundraising climate for mid-market deals.",
+   "Business"
+  ],
+  [
+   "Farmers Block Grain Terminal in Protest Over Prices",
+   "Hundreds of growers parked tractors outside the facility, demanding higher payments from the regional cooperative.",
+   "Business"
+  ],
+  [
+   "Trelawney Bank Fined for Lax Money-Laundering Checks",
+   "Regulators ordered the lender to pay $45 million and tighten controls after an inspection found gaps in customer screening.",
+   "Business"
+  ],
+  [
+   "Manufacturing Output Rises for Fourth Consecutive Month",
+   "Factory production climbed 0.8 percent, driven by machinery and electronics, according to the national statistics agency.",
+   "Business"
+  ],
+  [
+   "Hotel Group Meridian Lodge to Open 12 Properties",
+   "The expansion will add 2,000 rooms across three countries and create an estimated 1,500 jobs over two years.",
+   "Business"
+  ],
+  [
+   "Rail Union Calls Off Strike After Late-Night Talks",
+   "Both sides agreed to arbitration over pension contributions, averting a walkout that would have halted commuter services.",
+   "Business"
+  ],
+  [
+   "Vantage Pharma to Buy Generic Rival for $3.4 Billion",
+   "The deal would broaden the company's portfolio of off-patent medicines and add plants in two European countries.",
+   "Business"
+  ],
+  [
+   "Small Business Lending Rises in Third Quarter",
+   "Banks approved 9 percent more loans to firms with fewer than 50 employees, a trade group survey showed.",
+   "Business"
+  ],
+  [
+   "Mineworkers at Kalahari Copper Reject Pay Freeze",
+   "The union said members would ballot on industrial action after management proposed holding wages flat for a second year.",
+   "Business"
+  ],
+  [
+   "Pension Fund Posts 7.2 Percent Annual Return",
+   "The public-sector scheme said equity gains offset weak bond performance, lifting assets to a record high.",
+   "Business"
+  ],
+  [
+   "Construction Firm Halvard Group Wins Highway Contract",
+   "The company will build a 40-kilometer toll road, its largest project to date, with work expected to begin in spring.",
+   "Business"
+  ],
+  [
+   "Baltic ministers agree joint coastal radar network",
+   "Three foreign ministries signed a memorandum in Riga to share tracking data across a 400-kilometre stretch of shoreline.",
+   "World"
+  ],
+  [
+   "Kenyan parliament passes smallholder irrigation subsidy",
+   "Lawmakers approved a bill directing funds to village water boards after two failed harvests in the eastern provinces.",
+   "World"
+  ],
+  [
+   "Peruvian cabinet survives censure vote over mining royalties",
+   "Opposition deputies fell 11 votes short of removing the energy minister amid disputes with Andean regional governors.",
+   "World"
+  ],
+  [
+   "Japanese and Vietnamese officials open shipping talks",
+   "Delegations met in Hanoi to discuss port fees and a proposed joint patrol arrangement in the South China Sea.",
+   "World"
+  ],
+  [
+   "Nigerian state assembly delays oil revenue audit",
+   "Members referred the report back to committee after questions about payments to contractors in the delta region.",
+   "World"
+  ],
+  [
+   "Canadian premiers seek common stance on border fees",
+   "Provincial leaders met in Winnipeg to coordinate positions ahead of federal negotiations with Washington on customs charges.",
+   "World"
+  ],
+  [
+   "Czech senators reject expanded wiretap authority",
+   "The upper chamber sent the interior ministry's surveillance bill back for revision, citing gaps in judicial oversight.",
+   "World"
+  ],
+  [
+   "Argentine grain exporters strike over export tax",
+   "Trade groups representing 14 cooperatives halted shipments from Rosario terminals, demanding a phased reduction in levies.",
+   "World"
+  ],
+  [
+   "Thai and Cambodian generals meet on temple dispute",
+   "Military commanders agreed to establish a hotline after a brief exchange of fire near a contested border ridge.",
+   "World"
+  ],
+  [
+   "Polish court blocks privatization of regional rail carrier",
+   "Judges ruled the sale of Koleje Pomorskie violated a 1998 statute protecting unprofitable rural routes.",
+   "World"
+  ],
+  [
+   "Ghanaian opposition challenges voter roll in court",
+   "The New Patriotic Alliance filed a petition alleging duplicate registrations in three northern constituencies ahead of elections.",
+   "World"
+  ],
+  [
+   "Indonesian navy detains trawler near Natuna islands",
+   "Officials said the vessel carried 22 crew and had been fishing without a permit inside a disputed economic zone.",
+   "World"
+  ],
+  [
+   "Spanish regions clash over water transfer plan",
+   "Valencian and Castilian officials exchanged accusations in Madrid over a proposed pipeline diverting river flow southward.",
+   "World"
+  ],
+  [
+   "South African union ends platinum strike after six weeks",
+   "The National Mineworkers Federation accepted a 9 percent wage increase, allowing operations to resume at three shafts.",
+   "World"
+  ],
+  [
+   "Uruguayan lawmakers debate pension indexation formula",
+   "A joint committee heard testimony from economists and retirees on proposals to tie payments to average industrial wages.",
+   "World"
+  ],
+  [
+   "Philippine congress approves disaster response fund",
+   "The lower house allocated money for typhoon shelters and early warning stations after criticism of slow relief delivery.",
+   "World"
+  ],
+  [
+   "Turkish and Greek coast guards agree on migrant returns",
+   "Officials in Izmir finalized procedures for repatriating intercepted boats, with monitoring by a European observer mission.",
+   "World"
+  ],
+  [
+   "Mexican governors press for highway security funding",
+   "Six state executives told federal officials that extortion and hijackings had raised transport costs along northern corridors.",
+   "World"
+  ],
+  [
+   "Ukrainian parliament debates language law amendments",
+   "Deputies argued over provisions requiring bilingual signage in schools and courts across several eastern districts.",
+   "World"
+  ],
+  [
+   "Malaysian palm oil firms face new export levy",
+   "Industry associations warned that the proposed charge would cut margins for smallholders in Johor and Sabah.",
+   "World"
+  ],
+  [
+   "Colombian peace delegates resume talks in Havana",
+   "Negotiators returned to the table after a two-week pause, with land reform and demobilization timetables still unresolved.",
+   "World"
+  ],
+  [
+   "New Zealand dairy cooperative rejects takeover bid",
+   "Fonterra-style board members at Kauri Valley Dairy voted down an offer from an Australian investment consortium.",
+   "World"
+  ],
+  [
+   "Egyptian court upholds ban on street demonstrations",
+   "Judges confirmed a decree restricting public gatherings, drawing criticism from civil liberties groups in Cairo.",
+   "World"
+  ],
+  [
+   "Swedish and Finnish ministers discuss Arctic shipping",
+   "Transport officials met in Stockholm to coordinate icebreaker services and environmental rules for northern sea routes.",
+   "World"
+  ],
+  [
+   "Kestrels Hold Off Late Surge to Win Opener",
+   "A three-goal burst in the second period gave the visiting side breathing room before a tense final ten minutes in Halifax.",
+   "Sports"
+  ],
+  [
+   "Voss Takes Pole as Rain Shuffles Grid",
+   "The defending champion navigated a drying circuit to edge his nearest rival by two tenths in qualifying at the Alpine circuit.",
+   "Sports"
+  ],
+  [
+   "Okafor Retains Belt in Split Decision",
+   "The Lagos-born middleweight survived a late flurry to keep his title after twelve rounds of close, tactical boxing.",
+   "Sports"
+  ],
+  [
+   "Marlins Sign Veteran Guard to Two-Year Deal",
+   "The club added a proven playmaker to steady a young backcourt ahead of the new season.",
+   "Sports"
+  ],
+  [
+   "Rookie Goalkeeper Blanks Rivals in Debut",
+   "A 19-year-old netminder stopped 34 shots to hand the home crowd a surprise shutout victory.",
+   "Sports"
+  ],
+  [
+   "Harroway Wins Marathon Playoff at Dunes",
+   "A 40-foot birdie putt on the second extra hole sealed the title after a four-way tie at 14 under.",
+   "Sports"
+  ],
+  [
+   "Titans Rally Past Comets in Overtime",
+   "A buzzer-beating three forced the extra period before the visitors pulled away in the final two minutes.",
+   "Sports"
+  ],
+  [
+   "Ferrante Claims Street Circuit Victory",
+   "The Italian driver held off a charging pack through the final chicane to take his third win of the season.",
+   "Sports"
+  ],
+  [
+   "Bantamweight Bout Ends in Technical Draw",
+   "An accidental clash of heads in the fourth round left the referee with no choice but to halt the contest.",
+   "Sports"
+  ],
+  [
+   "Nordic Club Fires Coach After Slow Start",
+   "The board acted following a fourth straight defeat that left the team bottom of the standings.",
+   "Sports"
+  ],
+  [
+   "Sato Leads Qualifying at Suzuka Test",
+   "The Japanese driver topped the timesheets by a narrow margin as teams evaluated new tire compounds.",
+   "Sports"
+  ],
+  [
+   "Wolves Edge Bears in Double Overtime",
+   "A contested layup with 1.2 seconds left decided a bruising defensive battle between the two conference rivals.",
+   "Sports"
+  ],
+  [
+   "Veteran Golfer Cards 63 to Share Lead",
+   "A flawless back nine lifted the 41-year-old into a tie atop the leaderboard after the opening round.",
+   "Sports"
+  ],
+  [
+   "Heavyweight Title Fight Set for Autumn",
+   "Promoters confirmed the bout after months of negotiations, with the venue expected to be announced next week.",
+   "Sports"
+  ],
+  [
+   "Junior Defenseman Traded to Coastal Club",
+   "The 22-year-old blueliner heads east in exchange for a second-round pick and a prospect.",
+   "Sports"
+  ],
+  [
+   "Rain Delays Final Round at Highland Links",
+   "Officials pushed the finish to Monday after overnight storms left standing water across several greens.",
+   "Sports"
+  ],
+  [
+   "Challenger Stuns Champion in Five Sets",
+   "The unseeded qualifier saved two match points before completing the upset in a raucous night session.",
+   "Sports"
+  ],
+  [
+   "Expansion Franchise Names First Captain",
+   "The 28-year-old center will wear the C as the club prepares for its inaugural season.",
+   "Sports"
+  ],
+  [
+   "Pit Crew Error Costs Leader Late",
+   "A slow tire change dropped the race leader to fourth with eight laps remaining.",
+   "Sports"
+  ],
+  [
+   "Featherweight Prospect Improves to 12-0",
+   "The 23-year-old stopped his opponent in the sixth round with a sharp combination to the body.",
+   "Sports"
+  ],
+  [
+   "College Guard Declares for Draft",
+   "The junior averaged 19 points and six assists before announcing his intention to turn professional.",
+   "Sports"
+  ],
+  [
+   "Ice Storm Freeze Rivals in Third Period",
+   "Three unanswered goals in a five-minute span turned a one-goal deficit into a comfortable road win.",
+   "Sports"
+  ],
+  [
+   "Amateur Qualifier Makes Cut at Open",
+   "The 17-year-old local hopeful carded a second-round 69 to survive the cut by a single stroke.",
+   "Sports"
+  ],
+  [
+   "Basketball Club Unveils New Arena Plan",
+   "Renderings show a 14,000-seat facility with a retractable roof, with construction slated to begin next spring.",
+   "Sports"
+  ],
+  [
+   "Cryogenic Lab Reports New Phase in Thin Films",
+   "Researchers in Sapporo say a nickel-oxide layer cooled below four kelvin settles into a state that conducts along its edges but not through its bulk.",
+   "Science/Technology"
+  ],
+  [
+   "Chemists Devise Greener Route to Nylon Precursor",
+   "A team in Lyon has replaced a corrosive catalyst with a reusable iron compound, cutting solvent waste by roughly two-thirds in bench trials.",
+   "Science/Technology"
+  ],
+  [
+   "Wetland Survey Finds Rare Frog Holding On",
+   "Biologists counting amphibians across the Danube delta logged 41 breeding pairs of a species last recorded there in the 1970s.",
+   "Science/Technology"
+  ],
+  [
+   "Gene Variant Tied to Salt Tolerance in Barley",
+   "An agricultural institute near Adelaide has pinpointed a regulatory sequence that lets seedlings keep growing in soils too saline for common varieties.",
+   "Science/Technology"
+  ],
+  [
+   "Bronze Age Harbour Walls Mapped by Sonar",
+   "Marine archaeologists off the Turkish coast have traced two submerged breakwaters they believe sheltered a trading anchorage some 3,500 years ago.",
+   "Science/Technology"
+  ],
+  [
+   "Particle Detector Logs Unusual Muon Excess",
+   "Physicists at a mountain observatory in Argentina report a seasonal surplus of cosmic-ray muons that their models do not yet account for.",
+   "Science/Technology"
+  ],
+  [
+   "Catalyst Turns Methane Into Liquid Fuel at Low Heat",
+   "A laboratory in Trondheim says its zeolite-based process operates at 200 degrees, far below conventional steam reforming temperatures.",
+   "Science/Technology"
+  ],
+  [
+   "Forest Fragments Lose Beetle Diversity Fast",
+   "A decade of trapping in the Brazilian Atlantic forest shows dung beetle species vanishing from small patches within five years of isolation.",
+   "Science/Technology"
+  ],
+  [
+   "Sequencing Reveals Ancient Wheat's Mixed Ancestry",
+   "Geneticists in Tehran have found that a landrace grown in Iranian highlands carries DNA from two wild grasses long thought to be separate lineages.",
+   "Science/Technology"
+  ],
+  [
+   "Superconducting Tape Carries Record Current",
+   "Engineers in Karlsruhe demonstrated a flexible ceramic tape sustaining 600 amperes per square centimetre at liquid-nitrogen temperatures.",
+   "Science/Technology"
+  ],
+  [
+   "Coral Nurseries Show Mixed Survival After Bleaching",
+   "A reef restoration group in Queensland reports that nursery-raised fragments survived a warm spell better than wild colonies nearby.",
+   "Science/Technology"
+  ],
+  [
+   "New Isotope Clock Refines Ice Core Dates",
+   "Geochemists in Bern have calibrated argon measurements to tighten the chronology of Antarctic ice layers by several thousand years.",
+   "Science/Technology"
+  ],
+  [
+   "Soil Microbes Break Down Pesticide Residue",
+   "A consortium of bacteria isolated from vineyard soil in Bordeaux degrades a common fungicide within three weeks, researchers say.",
+   "Science/Technology"
+  ],
+  [
+   "Excavation Uncovers Iron Age Coin Mint",
+   "Archaeologists digging in central Slovakia have found clay moulds and blank discs suggesting a small workshop struck coins locally.",
+   "Science/Technology"
+  ],
+  [
+   "Magnetic Sensor Detects Buried River Channels",
+   "A geophysics group in Alberta has mapped ancient drainage paths beneath farmland using a portable array of fluxgate instruments.",
+   "Science/Technology"
+  ],
+  [
+   "Plant Hormone Linked to Drought Recovery",
+   "Botanists in Nairobi have identified a signalling molecule that helps sorghum reopen its leaf pores quickly once rain returns.",
+   "Science/Technology"
+  ],
+  [
+   "Laser Spectroscopy Identifies Trace Mercury in Fish",
+   "An analytical chemistry team in Lisbon says its method detects the metal at parts-per-billion levels without lengthy sample preparation.",
+   "Science/Technology"
+  ],
+  [
+   "Bat Colonies Shift Roosts as Caves Warm",
+   "Ecologists monitoring hibernacula in northern Spain have recorded several species moving to cooler chambers deeper underground.",
+   "Science/Technology"
+  ],
+  [
+   "Polymer Sponge Soaks Up Oil From Cold Water",
+   "Materials scientists in Helsinki report a porous foam that absorbs crude oil at near-freezing temperatures and can be wrung out for reuse.",
+   "Science/Technology"
+  ],
+  [
+   "Ancient DNA Sheds Light on Cattle Domestication",
+   "A study of bones from Anatolian sites suggests early herders bred local aurochs with imported stock over several centuries.",
+   "Science/Technology"
+  ],
+  [
+   "Seismic Array Tracks Slow Slip Beneath Coast",
+   "A network of ocean-bottom instruments off Chile has recorded weeks-long creep events along a plate boundary segment.",
+   "Science/Technology"
+  ],
+  [
+   "Enzyme Cocktail Speeds Up Plastic Degradation",
+   "Biotechnologists in Osaka say a blend of two bacterial enzymes breaks down PET film in days at moderate temperatures.",
+   "Science/Technology"
+  ],
+  [
+   "Pollen Records Reveal Medieval Land Clearing",
+   "Sediment cores from a lake in County Clare show a sharp rise in grass pollen coinciding with monastic farming expansion.",
+   "Science/Technology"
+  ],
+  [
+   "Quantum Optics Group Entangles Distant Atoms",
+   "Physicists in Copenhagen report linking two trapped ions across a metre of free space with fidelity above 90 percent.",
+   "Science/Technology"
+  ]
+ ]
+}

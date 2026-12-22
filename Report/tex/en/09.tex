@@ -1,0 +1,22 @@
+\Npage
+\subsection{KGI-Bench: which entity acquires each new fact?}\hypertarget{study-KGI-Bench}{}
+A film and its director may already be in a catalog under other names. A new director may share a name with an existing person. KGI-Bench\refn{6} adds MovieKG data to a seed graph in three increments. The evaluator checks the whole graph after each update, so an assignment today changes the set of candidates tomorrow.
+
+The authors' RDF\_llm maps relations with a language model, aligns entities with PARIS, and merges facts with FusionFirst. Nexus looks for unique label and type matches and restricts relation mappings by ontology namespace. Each arm used three DeepSeek Flash calls. The first requests and the resulting mapped graphs matched exactly. Each method then updated its own prior graph.
+\U{7}
+\begin{exhibit}{tab:rdf}{\textbf{Cumulative RDF fact F1 (\%) under a shared model service.} The last three columns count true positives and their difference. Each row continues the preceding state.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Batch & Gold facts & Nexus & RDF\_llm & Nexus TP & Baseline TP & Gain\\\midrule
+First & 96,067 & 94.08 & 91.40 & 90,354 & 86,757 & +3,597\\
+Second & 170,198 & 93.75 & 90.62 & 159,769 & 152,019 & +7,750\\
+Third & 234,005 & \gn{93.92} & 90.18 & 219,958 & 207,453 & \gn{+12,505}\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{7}
+\noindent Final false positives fell from 18,642 to 14,407. Duplicates rose from 177 of 38,363 to 194 of 39,108 entities. In batch two the model mapped an organization's founding date to a birth date and industry to film genre. These predicates occur 206 and 551 times in the source. Giving existing ontology definitions priority in an offline replay recovered the rule-based graphs at each step.
+\U{7}
+\plot{fig:graph}{graph}{\textbf{A separate frozen experiment across nine input sequences.} Cells show cumulative fact F1 (\%) for \gn{Nexus} / reference. Shading encodes Nexus F1. The all-RDF row compares a deterministic run with the authors' published GPT-5 mini result. Other rows use local runs of the authors' recipes.}
+\U{5}
+\noindent Nexus scored higher on fact F1 at all 27 checkpoints and on entity F1 at 23. The rule-based RDF result of 94.10\% slightly exceeds the 93.92\% above. Text alone reached only 16.12\%. Starting with text yielded 16.42\% in batch one and roughly 74\% after two structured batches. Extracting facts from text remains the limiting step.

@@ -1,0 +1,3 @@
+tag,commit,phase,arm,n,passed,tokens,calls,wrong,missed,unavailable,disclosure,missing_refusal
+suite,abc,blind,synth-a,1,0,5,2,[],['a'],['a'],[],['a']
+suite,abc,blind,synth-b,1,0,5,2,[],['a'],['a'],[],['a']

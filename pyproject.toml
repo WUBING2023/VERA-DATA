@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vera-data-nexus"
+version = "0.10.0"
+description = "Traceable local data integration, validation and governed delivery"
+readme = "README.md"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE", "NOTICE.md"]
+authors = [{name = "Bin Wu"}, {name = "VERA AI"}]
+requires-python = ">=3.11"
+dependencies = [
+    "langchain>=1.7,<2",
+    "langchain-openai>=1,<2",
+    "fastapi>=0.116,<1",
+    "httpx>=0.27,<1",
+    "polars>=1.35,<2",
+    "pydantic>=2.10,<3",
+    "python-dateutil>=2.9,<3",
+    "duckdb==1.5.0",
+    "rapidfuzz==3.14.3",
+    "sqlglot==30.32.0",
+    "uvicorn>=0.35,<1",
+]
+
+[project.urls]
+Homepage = "https://github.com/WUBING2023/VERA-DATA"
+Issues = "https://github.com/WUBING2023/VERA-DATA/issues"
+
+[project.scripts]
+vera-data = "vera_data.__main__:main"
+nexus-local = "nexus.studio.cli:main"
+
+[project.optional-dependencies]
+agent = ["mcp>=1.24,<2"]
+taxi = ["pyarrow>=18,<25"]
+test = [
+    "pyarrow>=18,<25",
+    "pytest>=8,<9",
+    "numpy>=1.26,<3",
+    "scikit-learn>=1.6,<1.9",
+    "duckdb==1.5.0",
+    "cryptography>=43",
+    "PyYAML>=6,<7",
+]
+bench = [
+    "duckdb==1.5.0",
+    "joblib>=1.4,<2",
+    "numpy>=1.26,<3",
+    "scipy>=1.12,<2",
+    "scikit-learn>=1.6,<1.9",
+    "pyarrow>=18,<25",
+    "Pygments>=2.15.1,<3",
+    "pandas>=2.2,<4",
+    "pymongo>=4.14,<5",
+    "rdflib==7.6.0",
+    "PyYAML>=6,<7",
+    "psutil>=5.9,<8",
+    "flask>=3,<4",
+]
+connectors = ["psycopg[binary]>=3.2,<4"]
+whiterabbit = ["openpyxl>=3.1,<4"]
+entity-linkage = ["splink==5.0.0", "duckdb==1.5.0"]
+probabilistic-linkage = ["numpy>=1.26,<3", "scikit-learn>=1.6,<1.9"]
+plan-validation = ["sqlglot==30.32.0", "duckdb==1.5.0"]
+
+[tool.setuptools]
+package-dir = {nexus = "src/nexus", vera_data = "vera_data"}
+packages = ["nexus", "nexus.algorithms", "nexus.bench", "nexus.harness", "nexus.studio", "vera_data"]
+include-package-data = false
+
+[tool.setuptools.package-data]
+vera_data = ["evidence.json"]
+nexus = ["algorithms/discovery_trees.json", "algorithms/fictional_desks.json", "harness/walkthrough.html", "web/*.html", "web/*.css", "web/*.js", "web/*.svg", "web/vendor/*", "studio/skills/nexus-data/SKILL.md", "studio/skills/nexus-data/agents/*.yaml"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

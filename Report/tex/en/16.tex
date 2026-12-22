@@ -1,0 +1,28 @@
+\Npage
+\section{Evidence from four further benchmarks}
+A fixed input and a well-defined output make a single query relatively easy to grade. Engineering tasks also require an agent to locate files, interpret changes to sources, edit dependencies and pass downstream checks. The four studies below reached different stages.
+\U{8}
+\begin{exhibit}{tab:other}{\textbf{Engineering and governance coverage.} The denominators count paired tasks, scored attempts and audit checks respectively. Missing evidence for the last row carries no score.}
+\tighter
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrl@{}}
+\toprule
+Benchmark & Coverage & Nexus & Reference\\\midrule
+Spider 2.0 DBT\refn{12} & 59 of 68 paired & 16/59 & SignalPilot scan 12/59\\
+data-eng-bench\refn{13} & 15 of 103, one attempt & 3/15 & Jitto Build 32/45\\
+ & Controls run three times & & data-agent 29/45\\
+TPC-DI\refn{14} & Scale 5, local audit & 128/130 & DuckRun port 129/130\\
+DataGovBench\refn{11} & 100 operators, 50 DAGs & Unscored & DataGovAgent, paper only\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{9}
+\subsection{Finding the code to edit in a repository}
+Spider 2.0 DBT requires agents to read an existing project. We ported SignalPilot's project scanning component and compared methods on the same DeepSeek Flash route. Of 59 paired tasks, five passed for Nexus alone, one for the control alone and 53 had identical pass status. One successful Nexus task passed only three of six repeats on fixed files. The remaining tasks had four missing inputs, one invalid input, three alias issues and a timeout. Counting all nine as failures leaves 16 of 68 passed by Nexus.
+
+\subsection{A successful build still needs a correct result}
+In Snowflake Labs' data-eng-bench, the agent edits a dbt project in response to an issue. Using Harbor, DuckDB and DeepSeek Flash, builds succeeded for 11 of 15. Only three passed final grading. All five validation tasks failed. On those same 15 tasks, published runs for Jitto Build used Claude Opus 5.5 and data-agent used DeepSeek Flash. Each ran three times per task while Nexus ran once. A successful execution leaves business requirements to be verified.
+
+\subsection{Warehouse audits and governance workflows}
+The TPC-DI run rebuilt 14 tables across three batches and produced about 5.83 million business records. The two failed checks concerned a customer tier alert count and the batch associated with a trade date. Missing qualification, matching reference files and compliant timing preclude a TPC-DI throughput claim.
+
+Version two of the DataGovBench paper reports mean task scores of 55.47 on operators and 54.91 on workflows for DataGovAgent with GPT-5. We lacked the matching task archive, reference outputs and judge. Fourteen separate ProfiliTable operator diagnostics cannot establish a score for those 150 tasks.

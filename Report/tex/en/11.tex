@@ -1,0 +1,12 @@
+\Npage
+\section{From usable data to correct answers}
+\subsection{DataAgentBench and BIRD: where do the differences arise?}\hypertarget{study-BIRD}{}\hypertarget{study-DataAgentBench}{}
+DataAgentBench (DAB) asks questions across sources, such as which transaction belongs to a service event. We fixed the 54-question release from Berkeley's EPIC lab and Hasura PromptQL. It covers 12 datasets, a smaller set than the 104 questions in the paper\refn{8}. We average five independent attempts per question, then average questions within a dataset and give every dataset equal weight. BIRD\refn{7} asks single-database questions and scores SQL by the returned rows.
+\U{7}
+\plot{fig:paired}{paired}{\textbf{Net gains and losses by dataset.} Blue extends right when Nexus wins more attempts and orange extends left when it wins fewer. Left, the Phoenix tool port and Nexus pass 179 and 211 of 270 attempts respectively, before weighting. Right, each question counts once against the two-template CHESS port. Timeouts and missing answers remain in the denominator.}
+\U{7}
+\lead{Multiple sources.} With one call, the two methods used the same model service and public hints. Nexus alone passed 40 attempts and Phoenix alone passed eight. Two stock datasets and the dependency dataset account for 29 of the 32 net gains. Nexus development used public questions. The Phoenix port only reused the query tools. In a post hoc sensitivity check excluding the three largest contributors, the nine remaining datasets score 78.88\% vs.\ 76.51\%, a 2.37 point difference.
+
+A later registered-source connector with domain parsers and up to four calls per attempt passed 270/270 (100\%). It used SQL in 235 cases and bounded computations in 35. In one investment question, all five attempts passed. Four priced monthly purchases at the last observation and one at the first. The five selected assets agreed, yet the returns and ordering differed. A passing score can leave a business convention unresolved.
+
+\lead{Single databases.} Both methods passed 893 questions, Nexus alone 70, and CHESS alone 125. We reused two CHESS templates and clustered execution results, omitting its cloud index, model repairs and unit tests. Formula 1 and thrombosis prediction explain 34 of the 55 net losses. Separately, reselecting stored queries from several systems by date, unit and entity identity passed 1,054 of 1,534 (68.71\%). This replay used a different pool of candidates.

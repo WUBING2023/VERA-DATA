@@ -1,0 +1,35 @@
+\Npage
+\appendix
+\section{Mapping benchmark functions to ordinary requests}
+A workspace request starts with the user's sources and objective. Each evaluation adapter also supplies a benchmark context and exports the required format. The table separates observed computations in an installed build from the additional steps required to verify research results.
+\U{10}
+\begin{exhibit}{tab:transfer}{\textbf{Selecting operations by user task.} Fractions are first attempts in \cf{fig:tests}. The other columns describe installed operations and additional specialist conditions.}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{\linewidth}{@{}p{94bp}p{148bp}X@{}}
+\toprule
+Task and benchmark & On supplied sources & Specialist run or separate check\\
+\midrule
+\makecell[tl]{Find tables\\LakeBench\\{\smfont\color{Iron}New settings 3/4}} & Rank on headers and values in two passes. Check multiplicity. & Rerank four regions from a fixed index without rebuilding all embeddings.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Clean fields\\AutoDCWorkflow\\{\smfont\color{Iron}New settings 3/5}} & Infer types, display proposed edits and scope operations. & Generate recipes from raw tables, execute in OpenRefine and score.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Combine records\\MaDI-Bench\\{\smfont\color{Iron}New settings 4/4}} & Group by declared IDs, limit conflicts, track value origins. & Reuse some upstream outputs, select values and apply the official judge on 20 tasks.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Link catalogs\\KGI-Bench\\{\smfont\color{Iron}New settings 2/4}} & Check names, types and mutual uniqueness. & Add ontology and relation mapping. Three rule-based RDF graph digests matched the stored results.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Query a database\\BIRD\\{\smfont\color{Iron}New settings 2/5}} & Select columns, produce a query and verify counts. & The main test uses two candidates. Reselecting from multiple systems scored 68.71\%, one question below 68.77\%.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Reconcile sources\\DataAgentBench\\{\smfont\color{Iron}New settings 1/6}} & Identify units, probe joins and revise using execution results. & The main run allows one call. A separate connector adds domain parsers, bounded reads and further calls.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Build target tables\\ELT-Bench\\{\smfont\color{Iron}New settings 2/6}} & Check column order, output shape and row grain. & Load a dedicated DuckDB project. With source row checks, tables passed increased from 75 to 83.\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{Rank training data\\DataPrep-Bench\\{\smfont\color{Iron}New settings 3/4}} & Score quality and present a ranked list for inspection. & Recompute with frozen features and published outcomes. The workspace does not train downstream models.\\
+\bottomrule
+\end{tabularx}
+\end{exhibit}
+\U{10}
+\lead{Agent access.} A synthetic concert database has 555 shows but only 37 distinct show numbers. Matching on number alone would turn 1,280 collections into 19,200 links. Adding venue and season allowed both the local workspace and an approved MCP client to answer five questions, with 90 values checked per route. Both paths blocked two underspecified tasks. Neither released a dataset.
+
+\lead{Who can release data?} In the experiment in \cf{fig:owners}, attempts before approval, for an unapproved purpose or with a changed digest were denied. An approved read returned seven rows identical to the snapshot replay. The person who explains a document need not have publication rights.
+
+\lead{Can the approved table support another question?} In a live run, both the by-plant and supplier-by-month queries matched the references. A request for one row per receipt with a failed inspection stalled on the condition for collapsing repeated checks. The fixed program passed three of three. The live model passed two.

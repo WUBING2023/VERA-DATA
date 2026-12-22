@@ -1,0 +1,24 @@
+\Npage
+\subsection{MaDI-Bench: which source supplies the final value?}\hypertarget{study-MaDI-Bench}{}
+The University of Mannheim's MaDI-Bench\refn{5} asks a system to fuse heterogeneous tables into a target schema. Assets and revenues, for example, may both look like large numbers. Nexus uses units, descriptions and agreement on the same company across sources to infer field roles. Reversing them produces wrong amounts even when entity assignments are perfect.
+
+The authors' fourth pipeline (P4) uses Claude Code and Claude Opus 5.5 to write, run and revise a program per task. We rescore their released tables with the same judge. Nexus reuses some upstream mappings, normalized data and candidates, as well as reconstructed P4 matches. We retained earlier product clusters. Validation results informed value policies, and prior test feedback influenced version choice.
+\U{8}
+\plot{fig:fusion}{fusion}{\textbf{Strict fusion accuracy across 20 tasks.} Left, Nexus less published P4 in percentage points. Orange cells are regressions. Right, controls using the same value selection with either ported or published clusters. Published clusters were used only on the evaluation side.}
+\U{6}
+\begin{exhibit}{tab:madi}{\textbf{Domain means and pooled counts.} The strict score weights tasks equally and penalizes incomplete entity and attribute coverage. The final row counts correct reference values across tasks. Its ratio differs from the benchmark mean.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+System & Papers & Music & Products & Games & Firms & All 20\\
+\midrule
+P4 (\%) & 80.94 & 79.96 & 79.65 & 76.58 & \gn{78.62} & 79.15\\
+Nexus (\%) & \gn{88.31} & \gn{86.95} & \gn{84.37} & \gn{84.21} & 78.04 & \gn{84.38}\\
+\midrule
+\multicolumn{4}{@{}l}{Correct out of 15,548 reference values} & \multicolumn{3}{r@{}}{P4 12,329 \qquad Nexus 13,183}\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{7}
+\noindent The initial pipelines with separate downstream code scored 65.07\% for Nexus and 77.68\% for the P4 port. Revised selection and matching beat the published tables on 17 tasks and gain 5.23 points across all 20. Sharing the value selector raises the port to 83.51\%, with substitutes for missing artifacts on five tasks. With the published grouping, the gap narrows to 0.15 points and 22 values. Against the port, entity recall rises from 84.11\% to 86.05\%, while precision slips from 98.51\% to 98.40\%. Assigning all 854 additional correct values to clustering would overstate its contribution.
+
+The four variants in each domain reuse entities. Swapping the system labels for each domain as a unit gives $2^5$ assignments and a two-sided $p=0.125$. These data establish specific gains on the measured tasks but provide limited evidence for a stable advantage on new domains.

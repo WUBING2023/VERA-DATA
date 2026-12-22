@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark light">
+  <meta name="referrer" content="no-referrer">
+  <title>VERA-DATA · 数据工作区</title>
+  <link rel="icon" href="/workspace/assets/nexus.svg">
+  <link rel="stylesheet" href="/workspace/assets/studio.css">
+  <script type="module" src="/workspace/assets/studio.js"></script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">
+    <button type="button" id="sidebar-toggle" class="icon" aria-label="数据目录" title="数据目录" data-icon="panel"></button>
+    <img src="/workspace/assets/nexus.svg" alt="" width="33" height="33"><b>VERA-DATA</b>
+  </div>
+  <div class="choose">
+    <span data-icon="stack" class="ws-icon"></span>
+    <label for="workspace-select" id="space-title">数据工作区</label>
+    <select id="workspace-select" aria-label="切换工作区" hidden></select>
+    <span id="demo-tag" hidden>合成示例</span>
+  </div>
+  <nav id="views" aria-label="视图" hidden>
+    <button data-view="map" data-icon="map">关系图</button>
+    <button data-view="list" data-icon="list">数据表</button>
+    <button data-view="results" data-icon="history">查询结果</button>
+  </nav>
+  <div class="right">
+    <button class="icon" id="light" aria-label="切换主题" title="切换主题" data-icon="sun"></button>
+    <button class="icon" id="help" aria-label="使用帮助" title="使用帮助" data-icon="help"></button>
+    <button id="open-auth" class="quiet" data-icon="lock">连接工作区</button>
+  </div>
+</header>
+<main id="main" aria-busy="true" class="waiting">
+  <div id="initial" aria-live="polite"><img src="/workspace/assets/nexus.svg" alt="" width="50" height="50"><h1>正在读取本机工作区</h1><div class="progress"></div></div>
+  <aside id="sidebar" hidden aria-label="数据目录">
+    <div class="bar">
+      <h2>数据目录</h2>
+      <button id="import" data-icon="plus" class="quiet add" title="打开自己的文件" aria-label="打开自己的文件" hidden>接入数据</button>
+      <button class="icon mobile-close" aria-label="关闭目录" data-icon="close"></button>
+    </div>
+    <label id="find"><span data-icon="search"></span><input id="search" type="search" placeholder="搜索表或字段" aria-label="搜索表或字段" autocomplete="off"><kbd>/</kbd></label>
+    <div id="tree"></div>
+    <div id="history">
+      <div class="bar"><h2>最近查询</h2><button class="icon" data-icon="trash" id="clear" aria-label="清空本次查询记录" title="清空本次查询记录" hidden></button></div>
+      <div id="history-items"></div>
+    </div>
+    <div id="side-bottom">
+      <button class="aside-link" id="save-config" data-icon="download" hidden>保存连接配置</button>
+      <button class="aside-link" id="to-demo" data-icon="return" hidden>关闭连接，返回示例</button>
+      <a href="/workspace?advanced=1" id="govern" class="aside-link" data-icon="shield" hidden>治理与审批</a>
+      <button class="aside-link" id="agent" data-icon="plug">连接 Agent</button>
+    </div>
+  </aside>
+  <section id="stage" hidden aria-label="数据和查询">
+    <div class="plane" id="map">
+      <div class="plane-head">
+        <div id="map-summary"></div>
+        <div class="toolset">
+          <button class="icon" id="refresh" title="刷新数据版本" aria-label="刷新数据版本" data-icon="refresh"></button>
+          <button class="icon" id="inspect-toggle" title="查看详情" aria-label="查看详情" data-icon="inspect"></button>
+        </div>
+      </div>
+      <div id="viewport" tabindex="0" role="region" aria-label="关系图，选择表或连线查看依据，方向键平移">
+        <div id="world">
+          <svg id="edges" xmlns="http://www.w3.org/2000/svg" overflow="visible" aria-label="关联"></svg>
+          <div id="edge-labels"></div><div id="nodes"></div>
+        </div>
+      </div>
+      <div id="map-foot">
+        <div id="map-key"></div>
+        <div class="toolset">
+          <button id="minus" class="icon" aria-label="缩小" data-icon="minus"></button>
+          <button id="scale" title="重置缩放">100%</button>
+          <button id="plus" class="icon" aria-label="放大" data-icon="plus"></button>
+          <button id="fit" class="icon" aria-label="重新排列并居中" title="重新排列并居中" data-icon="fit"></button>
+        </div>
+      </div>
+    </div>
+    <div class="plane page" id="list" hidden></div>
+    <div class="plane page" id="results" hidden><article id="workspace-response" aria-live="polite"></article></div>
+    <div id="composer">
+      <div id="suggestions"></div>
+      <form id="compose">
+        <div class="entry">
+          <span data-icon="sparkle" id="spark"></span>
+          <textarea id="requirement" aria-label="输入数据问题" autocomplete="off" rows="1" maxlength="2000" placeholder="想从这些数据里了解什么？"></textarea>
+          <button id="submit-request" class="send" type="submit" title="运行 · Enter" aria-label="运行问题" data-icon="arrowUp"></button>
+        </div>
+        <div class="bottom">
+          <button id="measure" type="button" class="quiet" data-icon="sliders">选择指标</button>
+          <button id="examples" type="button" class="quiet" data-icon="bulb">试试提问</button>
+          <span id="engine"></span>
+        </div>
+      </form>
+    </div>
+  </section>
+  <aside id="inspector" hidden aria-label="当前选择"></aside>
+  <button type="button" id="scrim" aria-label="收起侧栏" hidden></button>
+</main>
+<dialog id="identity-dialog">
+  <form id="identity-form">
+    <div class="bar"><h2>连接工作区</h2><button type="button" data-icon="close" aria-label="关闭" class="icon close"></button></div>
+    <p>使用组织分发的 Nexus 访问凭据。凭据仅在当前页面生效。</p>
+    <label class="control">访问凭据<input id="token" type="password" autocomplete="off" required></label>
+    <p class="error" role="alert" id="auth-error"></p>
+    <div class="actions"><button type="submit" class="primary">连接</button></div>
+  </form>
+</dialog>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" hidden role="status"></div>
+</body>
+</html>

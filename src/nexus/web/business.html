@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>业务确认 · Nexus</title>
+  <link rel="stylesheet" href="/workspace/assets/platform.css">
+  <link rel="stylesheet" href="/workspace/assets/business.css">
+  <script type="module" src="/workspace/assets/business.js"></script>
+</head>
+<body class="business-page">
+  <main>
+    <header class="business-header">
+      <a href="/workspace">Nexus</a>
+      <h1>业务确认</h1>
+    </header>
+    <form id="business-auth" class="business-panel">
+      <label for="business-token">访问凭据</label>
+      <input id="business-token" type="password" autocomplete="off" required>
+      <button type="submit" class="button primary">打开我的任务</button>
+    </form>
+    <p id="business-notice" role="status" aria-live="polite"></p>
+    <div id="business-content"></div>
+  </main>
+</body>
+</html>
