@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md">English</a> &nbsp;·&nbsp; <strong>简体中文</strong>
+  <a href="README.md">English</a> · <strong>简体中文</strong> &nbsp;|&nbsp; <a href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">下载</a>
 </p>
 
 <p align="center">
@@ -8,15 +8,11 @@
 
 <p align="center">
   <strong>VERA-DATA v0.10.0</strong> 把分散在不同系统里的记录整理成一份能追溯、能复核的数据集。<br>
-  <strong>8 项数据治理算法</strong> &nbsp;·&nbsp; 本地工作区 &nbsp;·&nbsp; Python API &nbsp;·&nbsp; MCP
+  <strong>8 项算法</strong> · 本地工作区 · Python · MCP
 </p>
 
 <p align="center">
-  <a href="Report/VERA-DATA-v0.10.0-zh.pdf"><strong>技术报告</strong></a> &nbsp;·&nbsp;
-  <a href="#快速使用">快速使用</a> &nbsp;·&nbsp;
-  <a href="src/nexus">源码</a> &nbsp;·&nbsp;
-  <a href="#实测对照">实测对照</a> &nbsp;·&nbsp;
-  <a href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">下载</a>
+  <a href="Report/VERA-DATA-v0.10.0-zh.pdf"><strong>技术报告</strong></a> · <a href="#快速使用">快速使用</a> · <a href="src/nexus">源码</a> · <a href="#实测对照">评测</a>
 </p>
 
 <h2 align="center">VERA-DATA 如何工作</h2>
@@ -104,7 +100,7 @@ nexus-local open
 
 离线命令会从[分组计数与任务摘要](vera_data/evidence.json)重新计算八项主要对照。原始实验跨多个研发版本，部分使用了公开题反馈。复算不重新调用模型。表中分数没有官方排名含义，也不能直接预测本发行版接入新组织后的正确率。
 
-[全部十二项研究范围与对照](docs/evaluation.md) · [复算代码](vera_data/scores.py) · [专项评测适配器](src/nexus/bench) · [中文方法与局限](Report/VERA-DATA-v0.10.0-zh.pdf)
+[全部十二项研究范围与对照](docs/evaluation.md) · [复算代码](vera_data/scores.py) · [专项评测适配器](src/nexus/bench) · [DAB 和 BIRD 的提交限制](docs/evaluation.md#before-using-a-historical-result) · [中文方法与局限](Report/VERA-DATA-v0.10.0-zh.pdf)
 
 ## 复现与验证
 

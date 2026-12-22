@@ -60,6 +60,12 @@ The higher-budget DAB results below form separate experiments. The later systems
 
 An earlier question-dependent program is excluded from the general comparison. No local result here constitutes a submission. On unrelated synthetic workspaces, the ordinary path passed 20/38 first attempts across builds. The report also describes 30/36 completions with scripted business clarifications. Those exercises have different tasks and denominators. They cannot measure an improvement caused by a person. See pp. 14–15 and 21.
 
+## Before using a historical result
+
+**DataAgentBench.** The 98.33% code review run used official hints and benchmark tuning. It passed 267 of 270 attempts. All three empty answers remain in the denominator. One dataset scored 80% and the other eleven scored 100%, giving 98.33% when each dataset has equal weight. Treat this as a local result. [DataAgentBench currently excludes benchmark-tuned submissions](https://github.com/ucbepic/DataAgentBench#readme). The one-request comparison above has a different budget.
+
+**BIRD.** The 68.71% result comes from a local readback of 1,534 exported Dev predictions. The selected SQL was identical across three checks. One reference timed out on readback, so we use 1,054 passes instead of the initial 1,055. The [Dev reader](../src/nexus/bench/query.py) expects a fixed question roster and database catalog. The [offline selector](../src/nexus/bench/bird_candidates.py) also requires four previously generated candidate pools and prior research modules. A [hidden Test run](https://bird-bench.github.io/) needs an independent runner that accepts unfamiliar questions and databases and produces new predictions without those pools.
+
 ## Other studies
 
 | Study | Nexus outcome | Evidence and limitation |
