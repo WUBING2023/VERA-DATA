@@ -1,0 +1,21 @@
+{
+  "base": {
+    "file": "movements.ndjson",
+    "columns": {"ticket": null, "sku": "product", "warehouse": "depot", "quantity": null}
+  },
+  "reference": {
+    "file": "catalog.csv",
+    "columns": {"item": "product", "region": "depot", "category": null}
+  },
+  "writable": ["kind"],
+  "goals": {
+    "profile": {"description": "只检查库存流水的数据质量", "task": {}},
+    "totals": {
+      "description": "按商品和仓库核对分类，统计每个分类的笔数和出库数量",
+      "task": {
+        "lookup": {"discover_by": ["product", "depot"], "value": "category", "target": "kind"},
+        "summary": {"group": "kind", "sum_integer": "quantity"}
+      }
+    }
+  }
+}

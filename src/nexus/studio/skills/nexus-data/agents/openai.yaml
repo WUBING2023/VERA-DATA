@@ -1,0 +1,10 @@
+interface:
+  display_name: "Nexus 本地数据"
+  short_description: "从已授权的数据源跨表计算、核对结果并解释来源与统计口径"
+  default_prompt: "用 $nexus-data 查看我已授权的工作区，先核对统计对象和关联依据，再回答我的问题。"
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "nexus"
+      description: "由本机负责人配置的 Nexus 只读工具"

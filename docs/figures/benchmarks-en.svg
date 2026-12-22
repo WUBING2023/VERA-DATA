@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="833" viewBox="0 0 1080 833" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Eight separate benchmark comparisons</title><desc id="d">Seven percentage metrics and one correlation. Each column compares the Nexus engine with the reference named in that column. BIRD favors the reference.</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#52687A" d="M0,0 L8,4 L0,8 L1.7,4Z"/></marker></defs>
+<rect x="0" y="0" width="1080" height="833" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<text x="14" y="31" font-size="24" fill="#102435" font-weight="700" text-anchor="start">VERA-DATA</text>
+<path d="M174,13 L174,35" stroke="#91A6B7" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="193" y="31" font-size="21" fill="#102435" font-weight="400" text-anchor="start">Eight separate benchmark comparisons</text>
+<text x="1064" y="30" font-size="16.5" fill="#425C72" font-weight="400" text-anchor="end">Research builds   ·   December 2026</text>
+<path d="M14,46 L1066,46" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(0 62) scale(1)">
+<text x="14" y="20" font-size="17" fill="#102435" font-weight="700" text-anchor="start">Operation</text>
+<rect x="142" y="0" width="922" height="28" fill="#E2F6F3" rx="2" stroke="none" stroke-width="1"/>
+<text x="603" y="20" font-size="17.7" fill="#006C78" font-weight="700" text-anchor="middle">Prepare the data</text>
+<path d="M142,28 L1064,28" stroke="#29848e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="257.5" y="52" font-size="17" fill="#006C78" font-weight="700" text-anchor="middle">Find tables</text>
+<path d="M146,61 L368,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="488.5" y="52" font-size="17" fill="#006C78" font-weight="700" text-anchor="middle">Clean</text>
+<path d="M377,61 L599,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="719.5" y="52" font-size="17" fill="#006C78" font-weight="700" text-anchor="middle">Fuse</text>
+<path d="M608,61 L830,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="950.5" y="52" font-size="17" fill="#006C78" font-weight="700" text-anchor="middle">Link facts</text>
+<path d="M839,61 L1061,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(0 0) scale(1)">
+<text x="14" y="84" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Benchmark</text>
+<text x="14" y="107" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Coverage</text>
+<text x="14" y="130" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Measure</text>
+<text x="14" y="153" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Reference</text>
+<text x="14" y="176" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Evidence</text>
+<text x="256" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">LakeBench</text>
+<text x="256" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">3,171 queries</text>
+<text x="256" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">P@10</text>
+<text x="256" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">DeepJoin</text>
+<text x="256" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Enhanced port</text>
+<path d="M371.5,66 L371.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="487" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">AutoDCWorkflow</text>
+<text x="487" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">142 requests</text>
+<text x="487" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Answer F1</text>
+<text x="487" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">Gemma 2 27B</text>
+<text x="487" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Paper, Table 7</text>
+<path d="M602.5,66 L602.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="718" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">MaDI-Bench</text>
+<text x="718" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">20 tasks</text>
+<text x="718" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Strict fusion</text>
+<text x="718" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">Claude Code P4</text>
+<text x="718" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Rescored tables</text>
+<path d="M833.5,66 L833.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="949" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">KGI-Bench</text>
+<text x="949" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">3 RDF batches</text>
+<text x="949" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Final fact F1</text>
+<text x="949" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">RDF_llm</text>
+<text x="949" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Port</text>
+<text x="14" y="209" font-size="17.6" fill="#B3311F" font-weight="700" text-anchor="start">Nexus</text>
+<text x="14" y="245" font-size="17.6" fill="#006C78" font-weight="700" text-anchor="start">Ref.</text>
+<text x="14" y="296" font-size="16.7" fill="#102435" font-weight="700" text-anchor="start">Score gap</text>
+<text x="14" y="316" font-size="16" fill="#425C72" font-weight="400" text-anchor="start">pp</text>
+<rect x="144" y="186" width="224" height="33" fill="#fbcfc7" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="256" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">44.22%</text>
+<rect x="144" y="222" width="224" height="33" fill="#c5e9f0" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="256" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">41.97%</text>
+<path d="M144,299.5 L368,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M144,279 L368,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M144,320 L368,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="235" y="315.404" width="42" height="4.5965" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="256" y="309.404" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+2.24 pp</text>
+<rect x="375" y="186" width="224" height="33" fill="#f8b3a6" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="487" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">77.14%</text>
+<rect x="375" y="222" width="224" height="33" fill="#afe0ea" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="487" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">62.56%</text>
+<path d="M375,299.5 L599,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M375,279 L599,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M375,320 L599,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="466" y="290.116" width="42" height="29.8841" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="487" y="284.116" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+14.58 pp</text>
+<rect x="606" y="186" width="224" height="33" fill="#f7ac9f" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="718" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">84.38%</text>
+<rect x="606" y="222" width="224" height="33" fill="#9dd9e5" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="718" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">79.15%</text>
+<path d="M606,299.5 L830,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M606,279 L830,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M606,320 L830,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="697" y="309.282" width="42" height="10.7182" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="718" y="303.282" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+5.23 pp</text>
+<rect x="837" y="186" width="224" height="33" fill="#f6a496" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="949" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">93.92%</text>
+<rect x="837" y="222" width="224" height="33" fill="#91d4e1" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="949" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">90.18%</text>
+<path d="M837,299.5 L1061,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M837,279 L1061,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M837,320 L1061,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="928" y="312.318" width="42" height="7.68245" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="949" y="306.318" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+3.75 pp</text>
+</g>
+</g>
+<g transform="translate(0 419) scale(1)">
+<text x="14" y="20" font-size="17" fill="#102435" font-weight="700" text-anchor="start">Operation</text>
+<rect x="142" y="0" width="922" height="28" fill="#E8EEFB" rx="2" stroke="none" stroke-width="1"/>
+<text x="603" y="20" font-size="17.7" fill="#304C89" font-weight="700" text-anchor="middle">Use the data</text>
+<path d="M142,28 L1064,28" stroke="#51699c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="257.5" y="52" font-size="17" fill="#304C89" font-weight="700" text-anchor="middle">Reconcile</text>
+<path d="M146,61 L368,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="488.5" y="52" font-size="17" fill="#304C89" font-weight="700" text-anchor="middle">Query</text>
+<path d="M377,61 L599,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="719.5" y="52" font-size="17" fill="#304C89" font-weight="700" text-anchor="middle">Build tables</text>
+<path d="M608,61 L830,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="950.5" y="52" font-size="17" fill="#304C89" font-weight="700" text-anchor="middle">Rank sources</text>
+<path d="M839,61 L1061,61" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(0 0) scale(1)">
+<text x="14" y="84" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Benchmark</text>
+<text x="14" y="107" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Coverage</text>
+<text x="14" y="130" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Measure</text>
+<text x="14" y="153" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Reference</text>
+<text x="14" y="176" font-size="16.3" fill="#425C72" font-weight="400" text-anchor="start">Evidence</text>
+<text x="256" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">DataAgentBench</text>
+<text x="256" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">54 tasks × 5</text>
+<text x="256" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Macro Pass@1</text>
+<text x="256" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">Phoenix</text>
+<text x="256" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Query-tool port</text>
+<path d="M371.5,66 L371.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="487" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">BIRD</text>
+<text x="487" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">1,534 questions</text>
+<text x="487" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Execution</text>
+<text x="487" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">CHESS</text>
+<text x="487" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Two-template port</text>
+<path d="M602.5,66 L602.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="718" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">ELT-Bench</text>
+<text x="718" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">202 targets</text>
+<text x="718" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Tables passed</text>
+<text x="718" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">OpenHands SDK</text>
+<text x="718" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Resumed port</text>
+<path d="M833.5,66 L833.5,346" stroke="#DAE5ED" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="949" y="84" font-size="18.2" fill="#102435" font-weight="700" text-anchor="middle">DataPrep-Bench</text>
+<text x="949" y="107" font-size="16" fill="#425C72" font-weight="400" text-anchor="middle">3 domains</text>
+<text x="949" y="130" font-size="16.4" fill="#102435" font-weight="400" text-anchor="middle">Pearson r</text>
+<text x="949" y="153" font-size="16.3" fill="#006C78" font-weight="700" text-anchor="middle">DAS</text>
+<text x="949" y="176" font-size="15.1" fill="#425C72" font-weight="400" text-anchor="middle">Internal control</text>
+<text x="14" y="209" font-size="17.6" fill="#B3311F" font-weight="700" text-anchor="start">Nexus</text>
+<text x="14" y="245" font-size="17.6" fill="#006C78" font-weight="700" text-anchor="start">Ref.</text>
+<text x="14" y="296" font-size="16.7" fill="#102435" font-weight="700" text-anchor="start">Score gap</text>
+<text x="14" y="316" font-size="16" fill="#425C72" font-weight="400" text-anchor="start">pp or Δr</text>
+<rect x="144" y="186" width="224" height="33" fill="#f7ac9f" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="256" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">84.16%</text>
+<rect x="144" y="222" width="224" height="33" fill="#abdfe9" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="256" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">65.99%</text>
+<path d="M144,299.5 L368,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M144,279 L368,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M144,320 L368,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="235" y="282.761" width="42" height="37.2392" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="256" y="276.761" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+18.17 pp</text>
+<rect x="375" y="186" width="224" height="33" fill="#f9bfb5" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="487" y="209" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">62.78%</text>
+<rect x="375" y="222" width="224" height="33" fill="#abdee8" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="487" y="245" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">66.36%</text>
+<path d="M375,299.5 L599,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M375,279 L599,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M375,320 L599,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="466" y="320" width="42" height="7.35007" fill="#31A4BA" rx="0" stroke="none" stroke-width="1"/>
+<text x="487" y="344.35" font-size="16" fill="#006C78" font-weight="700" text-anchor="middle">−3.59 pp</text>
+<rect x="606" y="186" width="224" height="33" fill="#fbd2cb" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="718" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">41.09%</text>
+<rect x="606" y="222" width="224" height="33" fill="#ccebf1" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="718" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">35.64%</text>
+<path d="M606,299.5 L830,299.5" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M606,279 L830,279" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M606,320 L830,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="697" y="308.837" width="42" height="11.1634" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="718" y="302.837" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+5.45 pp</text>
+<rect x="837" y="186" width="224" height="33" fill="#f8b0a4" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="949" y="209" font-size="21" fill="#102435" font-weight="700" text-anchor="middle">0.7963</text>
+<rect x="837" y="222" width="224" height="33" fill="#9dd9e5" rx="3.7" stroke="none" stroke-width="1"/>
+<text x="949" y="245" font-size="21" fill="#102435" font-weight="400" text-anchor="middle">0.7906</text>
+<rect x="837" y="262" width="224" height="84" fill="#F3F6FC" rx="2" stroke="none" stroke-width="1"/>
+<path d="M837,303 L1061,303" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M837,286 L1061,286" stroke="#D9E5EE" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="2.2 3.4" />
+<path d="M837,320 L1061,320" stroke="#6D879E" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="928" y="300.613" width="42" height="19.3869" fill="#E55239" rx="0" stroke="none" stroke-width="1"/>
+<text x="949" y="294.613" font-size="16" fill="#B3311F" font-weight="700" text-anchor="middle">+0.0057 Δr</text>
+</g>
+</g>
+<path d="M12,786 L1068,786" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="14" y="814" font-size="16.4" fill="#102435" font-weight="700" text-anchor="start">Gap = Nexus − reference, before rounding</text>
+<text x="1064" y="814" font-size="16" fill="#425C72" font-weight="400" text-anchor="end">pp = percentage points    ·    Δr = change in correlation, separate scale</text>
+</svg>

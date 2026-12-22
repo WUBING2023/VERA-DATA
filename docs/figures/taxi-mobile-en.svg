@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="894" viewBox="0 0 390 894" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">NYC yellow taxis, January 2024</title><desc id="d">2,964,624 rows. Both role assignments would find zone keys. Swapping pickup and drop-off changes 2,803,858 pairs of zone names.</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#52687A" d="M0,0 L8,4 L0,8 L1.7,4Z"/></marker></defs>
+<rect x="0" y="0" width="390" height="894" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<text x="12" y="24" font-size="20" fill="#102435" font-weight="700" text-anchor="start">NYC yellow taxis</text>
+<text x="379" y="24" font-size="15.5" fill="#425C72" font-weight="400" text-anchor="end">January 2024</text>
+<text x="12" y="48" font-size="15" fill="#425C72" font-weight="400" text-anchor="start">2,964,624 trips   ·   265 lookup rows</text>
+<g transform="translate(11 68) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">a</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Trips by pickup and drop-off</text>
+<path d="M0,30 L367,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="210" y="53" font-size="15.4" fill="#006C78" font-weight="700" text-anchor="middle">Drop-off</text>
+<text x="0" y="76" font-size="13.8" fill="#304C89" font-weight="700" text-anchor="start">Pickup</text>
+<text x="84.4" y="76" font-size="14.2" fill="#102435" font-weight="700" text-anchor="middle">MN</text>
+<text x="0" y="112" font-size="14.2" fill="#102435" font-weight="700" text-anchor="start">MN</text>
+<text x="147.2" y="76" font-size="14.2" fill="#102435" font-weight="700" text-anchor="middle">QN</text>
+<text x="0" y="152" font-size="14.2" fill="#102435" font-weight="700" text-anchor="start">QN</text>
+<text x="210" y="76" font-size="14.2" fill="#102435" font-weight="700" text-anchor="middle">BK</text>
+<text x="0" y="192" font-size="14.2" fill="#102435" font-weight="700" text-anchor="start">BK</text>
+<text x="272.8" y="76" font-size="14.2" fill="#102435" font-weight="700" text-anchor="middle">BX</text>
+<text x="0" y="232" font-size="14.2" fill="#102435" font-weight="700" text-anchor="start">BX</text>
+<text x="335.6" y="76" font-size="14.2" fill="#102435" font-weight="700" text-anchor="middle">Other</text>
+<text x="0" y="272" font-size="14.2" fill="#102435" font-weight="700" text-anchor="start">Other</text>
+<rect x="54" y="87" width="60.8" height="38" fill="#004f64" rx="2" stroke="none" stroke-width="1"/>
+<text x="84.4" y="111" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle">2492571</text>
+<rect x="116.8" y="87" width="60.8" height="38" fill="#60bab7" rx="2" stroke="none" stroke-width="1"/>
+<rect x="117.8" y="88" width="58.8" height="36" fill="none" rx="2" stroke="#B3311F" stroke-width="2.1"/>
+<text x="147.2" y="111" font-size="14.3" fill="#102435" font-weight="700" text-anchor="middle">76535</text>
+<rect x="179.6" y="87" width="60.8" height="38" fill="#69c5bf" rx="2" stroke="none" stroke-width="1"/>
+<text x="210" y="111" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">52145</text>
+<rect x="242.4" y="87" width="60.8" height="38" fill="#80cec9" rx="2" stroke="none" stroke-width="1"/>
+<text x="272.8" y="111" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">8262</text>
+<rect x="305.2" y="87" width="60.8" height="38" fill="#77cac5" rx="2" stroke="none" stroke-width="1"/>
+<text x="335.6" y="111" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">17435</text>
+<rect x="54" y="127" width="60.8" height="38" fill="#4da6a7" rx="2" stroke="none" stroke-width="1"/>
+<rect x="55" y="128" width="58.8" height="36" fill="none" rx="2" stroke="#B3311F" stroke-width="2.1"/>
+<text x="84.4" y="151" font-size="14.3" fill="#102435" font-weight="700" text-anchor="middle">150203</text>
+<rect x="116.8" y="127" width="60.8" height="38" fill="#63bfba" rx="2" stroke="none" stroke-width="1"/>
+<text x="147.2" y="151" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">66343</text>
+<rect x="179.6" y="127" width="60.8" height="38" fill="#6cc6c0" rx="2" stroke="none" stroke-width="1"/>
+<text x="210" y="151" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">41086</text>
+<rect x="242.4" y="127" width="60.8" height="38" fill="#83cfca" rx="2" stroke="none" stroke-width="1"/>
+<text x="272.8" y="151" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">6237</text>
+<rect x="305.2" y="127" width="60.8" height="38" fill="#7fcdc8" rx="2" stroke="none" stroke-width="1"/>
+<text x="335.6" y="151" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">9259</text>
+<rect x="54" y="167" width="60.8" height="38" fill="#80cec9" rx="2" stroke="none" stroke-width="1"/>
+<text x="84.4" y="191" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">8219</text>
+<rect x="116.8" y="167" width="60.8" height="38" fill="#8cd2ce" rx="2" stroke="none" stroke-width="1"/>
+<text x="147.2" y="191" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">3124</text>
+<rect x="179.6" y="167" width="60.8" height="38" fill="#7acbc7" rx="2" stroke="none" stroke-width="1"/>
+<text x="210" y="191" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">13126</text>
+<rect x="242.4" y="167" width="60.8" height="38" fill="#a0dad7" rx="2" stroke="none" stroke-width="1"/>
+<text x="272.8" y="191" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">603</text>
+<rect x="305.2" y="167" width="60.8" height="38" fill="#aedfdd" rx="2" stroke="none" stroke-width="1"/>
+<text x="335.6" y="191" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">186</text>
+<rect x="54" y="207" width="60.8" height="38" fill="#8cd2ce" rx="2" stroke="none" stroke-width="1"/>
+<text x="84.4" y="231" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">3032</text>
+<rect x="116.8" y="207" width="60.8" height="38" fill="#a0dad7" rx="2" stroke="none" stroke-width="1"/>
+<text x="147.2" y="231" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">590</text>
+<rect x="179.6" y="207" width="60.8" height="38" fill="#9fd9d7" rx="2" stroke="none" stroke-width="1"/>
+<text x="210" y="231" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">636</text>
+<rect x="242.4" y="207" width="60.8" height="38" fill="#8ed3cf" rx="2" stroke="none" stroke-width="1"/>
+<text x="272.8" y="231" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">2596</text>
+<rect x="305.2" y="207" width="60.8" height="38" fill="#bee5e4" rx="2" stroke="none" stroke-width="1"/>
+<text x="335.6" y="231" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">51</text>
+<rect x="54" y="247" width="60.8" height="38" fill="#8dd3cf" rx="2" stroke="none" stroke-width="1"/>
+<text x="84.4" y="271" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">2725</text>
+<rect x="116.8" y="247" width="60.8" height="38" fill="#a5dcd9" rx="2" stroke="none" stroke-width="1"/>
+<text x="147.2" y="271" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">395</text>
+<rect x="179.6" y="247" width="60.8" height="38" fill="#acdedc" rx="2" stroke="none" stroke-width="1"/>
+<text x="210" y="271" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">225</text>
+<rect x="242.4" y="247" width="60.8" height="38" fill="#bde5e4" rx="2" stroke="none" stroke-width="1"/>
+<text x="272.8" y="271" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">53</text>
+<rect x="305.2" y="247" width="60.8" height="38" fill="#7fcdc9" rx="2" stroke="none" stroke-width="1"/>
+<text x="335.6" y="271" font-size="14.3" fill="#102435" font-weight="400" text-anchor="middle">8987</text>
+<text x="0" y="307" font-size="13.3" fill="#425C72" font-weight="400" text-anchor="start">MN Manhattan · QN Queens · BK Brooklyn · BX Bronx</text>
+<text x="0" y="328" font-size="13.5" fill="#425C72" font-weight="400" text-anchor="start">Other combines the four remaining TLC categories.</text>
+<rect x="0" y="342" width="367" height="51" fill="#FCEFE8" rx="3" stroke="none" stroke-width="1"/>
+<text x="9" y="363" font-size="15.4" fill="#B3311F" font-weight="700" text-anchor="start">Queens → Manhattan      150,203</text>
+<text x="9" y="383" font-size="15.4" fill="#B3311F" font-weight="700" text-anchor="start">Manhattan → Queens       76,535</text>
+</g>
+<g transform="translate(11 488) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">b</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">A role swap still matches every key</text>
+<path d="M0,30 L367,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="0" y="48" width="12" height="12" fill="#006C78" rx="1" stroke="none" stroke-width="1"/>
+<text x="20" y="59" font-size="14.5" fill="#006C78" font-weight="700" text-anchor="start">Declared roles</text>
+<rect x="183.5" y="48" width="12" height="12" fill="#E55239" rx="1" stroke="none" stroke-width="1"/>
+<text x="203.5" y="59" font-size="14.5" fill="#B3311F" font-weight="700" text-anchor="start">Swapped roles</text>
+<text x="0" y="94" font-size="15.3" fill="#102435" font-weight="700" text-anchor="start">Both zone IDs resolve</text>
+<rect x="0" y="106" width="286" height="15" fill="#F0F5F8" rx="1.5" stroke="none" stroke-width="1"/>
+<rect x="0" y="106" width="286" height="15" fill="#006C78" rx="1.5" stroke="none" stroke-width="1"/>
+<text x="367" y="119" font-size="15.6" fill="#006C78" font-weight="700" text-anchor="end">100.00%</text>
+<rect x="0" y="128" width="286" height="15" fill="#F0F5F8" rx="1.5" stroke="none" stroke-width="1"/>
+<rect x="0" y="128" width="286" height="15" fill="#E55239" rx="1.5" stroke="none" stroke-width="1"/>
+<text x="367" y="141" font-size="15.6" fill="#B3311F" font-weight="700" text-anchor="end">100.00%</text>
+<text x="0" y="192" font-size="15.3" fill="#102435" font-weight="700" text-anchor="start">Both names in the correct positions</text>
+<rect x="0" y="204" width="286" height="15" fill="#F0F5F8" rx="1.5" stroke="none" stroke-width="1"/>
+<rect x="0" y="204" width="286" height="15" fill="#006C78" rx="1.5" stroke="none" stroke-width="1"/>
+<text x="367" y="217" font-size="15.6" fill="#006C78" font-weight="700" text-anchor="end">100.00%</text>
+<rect x="0" y="226" width="286" height="15" fill="#F0F5F8" rx="1.5" stroke="none" stroke-width="1"/>
+<rect x="0" y="226" width="15.5092" height="15" fill="#E55239" rx="1.5" stroke="none" stroke-width="1"/>
+<text x="367" y="239" font-size="15.6" fill="#B3311F" font-weight="700" text-anchor="end">5.42%</text>
+<path d="M0,259 L367,259" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="0" y="287" font-size="21" fill="#B3311F" font-weight="700" text-anchor="start">2,803,858 trips</text>
+<text x="0" y="309" font-size="15.2" fill="#102435" font-weight="400" text-anchor="start">would have a different pair of zone names.</text>
+<rect x="0" y="328" width="367" height="62" fill="#E2F6F3" rx="3" stroke="none" stroke-width="1"/>
+<text x="10" y="352" font-size="15.8" fill="#006C78" font-weight="700" text-anchor="start">Released with the declared roles</text>
+<text x="10" y="375" font-size="15" fill="#102435" font-weight="400" text-anchor="start">8,893,872 cells checked   ·   0 discrepancies</text>
+</g>
+</svg>

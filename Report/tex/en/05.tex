@@ -1,0 +1,38 @@
+\Npage
+\section{Evaluation design}
+We evaluate how specialist methods act on given inputs, whether the workspace can combine them, and how a release changes after a correction or a new batch. Each benchmark has its own unit of success. A user selecting one table from ten recommendations and a user expecting an entire pipeline to run face different costs when one output is wrong.
+\U{9}
+\begin{exhibit}{tab:protocol}{\textbf{Tasks, populations and named comparators.} Each second line describes the input or control. Scores are percentages except for the final correlation. Blue identifies the higher value on that row.}
+\tighter
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrl@{}}
+\toprule
+Benchmark & Metric & Nexus & Ref. & Comparator\\
+\midrule
+MaDI-Bench\refn{5} & Strict accuracy & \gn{84.38} & 79.15 & Claude Code (P4)\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}20 tasks in five domains. Rescored public outputs versus a run with partial upstream reuse.}\\[5bp]
+AutoDCWorkflow\refn{4} & Answer F1 & \gn{77.14} & 62.56 & Workflow + Gemma 2 27B\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}142 purposes on 96 tables. Deterministic cleaning versus the highest answer F1 in Table 7 of the paper.}\\[5bp]
+KGI-Bench\refn{6} & Cumulative fact F1 & \gn{93.92} & 90.18 & RDF\_llm port\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}MovieKG Film10k. Same model service, three batches of RDF triples, measured on the final graph.}\\[5bp]
+LakeBench\refn{3} & Precision at ten & \gn{44.22} & 41.97 & DeepJoin + verifier\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}OpenData Join, 3,171 query columns across four regions. Both arms have the same verification step.}\\
+\midrule
+DataAgentBench\refn{8} & Stratified Pass@1 & \gn{84.16} & 65.99 & Phoenix tool port\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}54 questions, 12 datasets, five attempts per question. One call per attempt. Nexus saw public tasks.}\\[5bp]
+BIRD\refn{7} & Execution accuracy & 62.78 & \gn{66.36} & CHESS two-template port\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}Dev 1106, 11 databases, 1,534 questions. The two systems share value retrieval.}\\[5bp]
+ELT-Bench\refn{9} & Table pass rate & \gn{41.09} & 35.64 & OpenHands SDK port\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}100 pipelines, 202 tables. Shared DuckDB tools. The control resumed with its remaining budget.}\\[5bp]
+DataPrep-Bench\refn{10} & Training utility $r$ & \gn{0.7963} & 0.7906 & Feature-matched DAS\\
+\multicolumn{5}{@{}l@{}}{\color{Iron}27 domain--source pairs in medicine, science and mathematics. DAS is an internal feature-based control.}\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{7}
+\lead{Comparability.} A port changes the model or reimplements selected tools. The full original system may behave differently. A shared model denotes the same DeepSeek Flash service with the identifier \code{deepseek-flash}. Receipts lack a weight fingerprint. The table includes published outputs, local ports and deterministic methods. We report each contrast separately and make no claim of official rank.
+
+\lead{Exposure.} Some public tasks informed rule design, prompts or candidate choice. We retain failed attempts and separate fresh inference, recomputation from stored intermediates and literature results. Section 7 examines new settings through the ordinary workspace.
+
+\lead{Units.} A wrong table costs one slot in a top-ten list. One wrong amount can invalidate a whole table. On DAB, the 13-question customer-relations dataset has the same weight as the two-question software dependency dataset.
+
+\lead{System comparison.} We fix the business facts and compare hand-written SQL, assisted SQL and Nexus on first delivery, refresh and corrections. Tests supply scripted facts and use a separate approving identity. These outcomes measure collaboration.

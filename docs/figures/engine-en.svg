@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="426" viewBox="0 0 1080 426" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">VERA-DATA and the Nexus governance engine</title><desc id="d">A workspace or approved client supplies a question. The scope limits the usable inputs. The plan can combine eight methods. Checks and approval precede governed delivery.</desc>
+<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#52687A" d="M0,0 L8,4 L0,8 L1.7,4Z"/></marker></defs>
+<rect x="0" y="0" width="1080" height="426" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<g transform="translate(15 12) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">a</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Scope the request</text>
+<path d="M0,30 L278,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="0" y="46" width="278" height="34" fill="#E8EEFB" rx="4" stroke="none" stroke-width="1"/>
+<text x="139" y="68" font-size="16" fill="#304C89" font-weight="700" text-anchor="middle">Workspace   /   CLI   /   MCP</text>
+<path d="M139,81 L139,98" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<rect x="0" y="102" width="278" height="62" fill="#F0F5F8" rx="3" stroke="none" stroke-width="1"/>
+<text x="139" y="125" font-size="16.2" fill="#102435" font-weight="700" text-anchor="middle">Business question</text>
+<text x="139" y="147" font-size="14" fill="#425C72" font-weight="400" text-anchor="middle">Entity, time range and output unit</text>
+<path d="M29,196 v19 c0,7 33,7 33,0 v-19" stroke="#304C89" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="#e0e4ed" />
+<path d="M29,202 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M29,209 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<ellipse cx="45.5" cy="195" rx="16.5" ry="5" fill="#FFFFFF" stroke="#304C89" stroke-width="1.4"/>
+<text x="46" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Tables</text>
+<path d="M46,252 L46,266" stroke="#304C89" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="121" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="133" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="145" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
+<rect x="121" y="198" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="133" y="198" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="145" y="198" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="121" y="206" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="133" y="206" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="145" y="206" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="121" y="214" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="133" y="214" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<rect x="145" y="214" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
+<text x="138" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Files</text>
+<path d="M138,252 L138,266" stroke="#008879" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="213" y="190" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="230" y="198" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<rect x="213" y="201" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="230" y="209" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<rect x="213" y="212" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
+<text x="230" y="220" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
+<text x="230" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Rules</text>
+<path d="M230,252 L230,266" stroke="#B3311F" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M46,266 L230,266" stroke="#425C72" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M139,266 L139,284" stroke="#425C72" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<rect x="0" y="287" width="278" height="44" fill="#E2F6F3" rx="2" stroke="none" stroke-width="1"/>
+<text x="139" y="305" font-size="15.8" fill="#006C78" font-weight="700" text-anchor="middle">Authorized snapshot</text>
+<text x="139" y="322" font-size="13.6" fill="#006C78" font-weight="400" text-anchor="middle">Fields, purpose and version</text>
+</g>
+<path d="M293,145 H310 Q317,145 317,152 V184" stroke="#304C89" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M293,319 H310 Q317,319 317,312 V184" stroke="#006C78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="317" cy="184" r="3.8" fill="#102435" stroke="none" stroke-width="1"/>
+<path d="M320,184 L335,184" stroke="#425C72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g transform="translate(340 12) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">b</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Plan with the Nexus engine</text>
+<path d="M0,30 L392,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="196" y="58" font-size="15" fill="#425C72" font-weight="400" text-anchor="middle">Route only the operations the question needs</text>
+<path d="M7,172 C31,172 23,86 47,86" stroke="#197876" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,86 C368,86 367,214 385,214" stroke="#197876" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="74" width="298" height="24" fill="#e5efef" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="74" width="3.5" height="24" fill="#197876" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="91.3" font-size="15.1" fill="#197876" font-weight="700" text-anchor="start">Seek</text>
+<text x="153" y="91.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Rank joinable columns</text>
+<path d="M7,172 C31,172 23,117 47,117" stroke="#088674" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,117 C368,117 367,214 385,214" stroke="#088674" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="105" width="298" height="24" fill="#e3f1ef" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="105" width="3.5" height="24" fill="#088674" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="122.3" font-size="15.1" fill="#088674" font-weight="700" text-anchor="start">Clean</text>
+<text x="153" y="122.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Normalize units and dates</text>
+<path d="M7,172 C31,172 23,148 47,148" stroke="#2A7996" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,148 C368,148 367,214 385,214" stroke="#2A7996" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="136" width="298" height="24" fill="#e7f0f3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="136" width="3.5" height="24" fill="#2A7996" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="153.3" font-size="15.1" fill="#2A7996" font-weight="700" text-anchor="start">Fuse</text>
+<text x="153" y="153.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Resolve conflicting values</text>
+<path d="M7,172 C31,172 23,179 47,179" stroke="#4367B5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,179 C368,179 367,214 385,214" stroke="#4367B5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="167" width="298" height="24" fill="#e9eef6" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="167" width="3.5" height="24" fill="#4367B5" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="184.3" font-size="15.1" fill="#4367B5" font-weight="700" text-anchor="start">Link</text>
+<text x="153" y="184.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Match entities and facts</text>
+<path d="M7,172 C31,172 23,210 47,210" stroke="#5F64B5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,210 C368,210 367,214 385,214" stroke="#5F64B5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="198" width="298" height="24" fill="#ededf6" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="198" width="3.5" height="24" fill="#5F64B5" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="215.3" font-size="15.1" fill="#5F64B5" font-weight="700" text-anchor="start">Investigate</text>
+<text x="153" y="215.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Trace across sources</text>
+<path d="M7,172 C31,172 23,241 47,241" stroke="#875698" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,241 C368,241 367,214 385,214" stroke="#875698" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="229" width="298" height="24" fill="#f1ecf3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="229" width="3.5" height="24" fill="#875698" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="246.3" font-size="15.1" fill="#875698" font-weight="700" text-anchor="start">Query</text>
+<text x="153" y="246.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Compute grouped answers</text>
+<path d="M7,172 C31,172 23,272 47,272" stroke="#AE585F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,272 C368,272 367,214 385,214" stroke="#AE585F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="260" width="298" height="24" fill="#f6eced" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="260" width="3.5" height="24" fill="#AE585F" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="277.3" font-size="15.1" fill="#AE585F" font-weight="700" text-anchor="start">Build</text>
+<text x="153" y="277.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Reconcile target tables</text>
+<path d="M7,172 C31,172 23,303 47,303" stroke="#BE522B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M345,303 C368,303 367,214 385,214" stroke="#BE522B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="47" y="291" width="298" height="24" fill="#f8ebe7" rx="2" stroke="none" stroke-width="1"/>
+<rect x="47" y="291" width="3.5" height="24" fill="#BE522B" rx="0" stroke="none" stroke-width="1"/>
+<text x="59" y="308.3" font-size="15.1" fill="#BE522B" font-weight="700" text-anchor="start">Curate</text>
+<text x="153" y="308.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Assess training sources</text>
+<circle cx="7" cy="172" r="4.7" fill="#FFFFFF" stroke="#102435" stroke-width="1.8"/>
+<circle cx="385" cy="214" r="4.7" fill="#FFFFFF" stroke="#102435" stroke-width="1.8"/>
+</g>
+<path d="M732,226 L755,226" stroke="#425C72" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<g transform="translate(759 12) scale(1)">
+<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">c</text>
+<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Check the proposed dataset</text>
+<path d="M0,30 L303,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="16" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
+<rect x="28" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
+<rect x="40" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
+<rect x="52" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
+<rect x="16" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="28" y="55" width="10.6" height="5.9" fill="#8999bc" rx="0" stroke="none" stroke-width="1"/>
+<rect x="40" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="52" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="16" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="28" y="62" width="10.6" height="5.9" fill="#8999bc" rx="0" stroke="none" stroke-width="1"/>
+<rect x="40" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="52" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
+<path d="M34,69 C34,90 152,71 152,96" stroke="#304C89" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="130" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="142" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="154" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="166" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
+<rect x="130" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<rect x="142" y="55" width="10.6" height="5.9" fill="#6eabb2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="154" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<rect x="166" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<rect x="130" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<rect x="142" y="62" width="10.6" height="5.9" fill="#6eabb2" rx="0" stroke="none" stroke-width="1"/>
+<rect x="154" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<rect x="166" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
+<path d="M148,69 C148,90 152,71 152,96" stroke="#006C78" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="243" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="255" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="267" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="279" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="243" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="255" y="55" width="10.6" height="5.9" fill="#d48a7f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="267" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="279" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="243" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="255" y="62" width="10.6" height="5.9" fill="#d48a7f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="267" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="279" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
+<path d="M261,69 C261,90 152,71 152,96" stroke="#B3311F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="0" y="97" width="303" height="42" fill="#F0F5F8" rx="3" stroke="none" stroke-width="1"/>
+<text x="151" y="114" font-size="15.1" fill="#102435" font-weight="700" text-anchor="middle">Keys, row counts and values</text>
+<text x="151" y="131" font-size="13.5" fill="#425C72" font-weight="400" text-anchor="middle">Recompute with source evidence</text>
+<path d="M152,139 V154 H72 V173" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<path d="M152,154 H230 V173" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<rect x="0" y="177" width="147" height="47" fill="#FCEFE8" rx="3" stroke="none" stroke-width="1"/>
+<text x="73.5" y="196" font-size="15.4" fill="#B3311F" font-weight="700" text-anchor="middle">Unresolved</text>
+<text x="73.5" y="214" font-size="13.9" fill="#102435" font-weight="400" text-anchor="middle">Ask or withhold</text>
+<rect x="156" y="177" width="147" height="47" fill="#E2F6F3" rx="3" stroke="none" stroke-width="1"/>
+<text x="229.5" y="196" font-size="15.4" fill="#006C78" font-weight="700" text-anchor="middle">Verified</text>
+<text x="229.5" y="214" font-size="13.9" fill="#102435" font-weight="400" text-anchor="middle">Preview only</text>
+<path d="M229.5,224 L229.5,238" stroke="#425C72" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<rect x="0" y="241" width="303" height="36" fill="#E8EEFB" rx="3" stroke="none" stroke-width="1"/>
+<text x="151.5" y="264" font-size="15" fill="#304C89" font-weight="700" text-anchor="middle">Separate approval for this version</text>
+<path d="M151.5,277 L151.5,291" stroke="#425C72" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
+<rect x="0" y="294" width="303" height="37" fill="#006C78" rx="3" stroke="none" stroke-width="1"/>
+<text x="151.5" y="318" font-size="15.2" fill="#FFFFFF" font-weight="700" text-anchor="middle">Dataset   +   lineage   +   manifest</text>
+</g>
+<path d="M911,345 V366 Q911,382 896,382 H172 Q155,382 155,366 V351" stroke="#425C72" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 4" marker-end="url(#tip)"/>
+<rect x="276" y="369" width="517" height="28" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
+<text x="535" y="387" font-size="16" fill="#006C78" font-weight="700" text-anchor="middle">Reuse scoped definitions and recheck affected outputs</text>
+</svg>

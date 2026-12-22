@@ -1,0 +1,11 @@
+\Npage
+\section{System architecture}
+A user can select operational databases and a reference dictionary in the local workspace or invoke Nexus through a permitted Model Context Protocol (MCP) client. A request can stop at source discovery or combine cleaning, reconciliation and table construction. The desired output determines the operations.
+\U{7}
+\plot{fig:system}{system}{\textbf{A governance run and its reusable operations.} Dashed lines expand two steps. Panel (b) lists the selectable computations. Panel (c) instantiates a decision from \cf{fig:owners}. A trusted source can settle the choice of identifier. The workspace returns a candidate. The governance service requires separate approval to publish it.}
+\U{7}
+\lead{Raw sources and access.} An administrator sets organization, purpose, readable columns and fields eligible for changes. The model proposes operations within that scope. The executor records the version of each file or table and builds column profiles from permitted inputs.
+
+\lead{Definitions and relationships.} A field can change meaning across systems, stores or periods. Nexus stores units, codebooks, declared roles and approved relationships with their scope. A proposed meaning can support a trial computation. A release requires appropriate evidence for that meaning.
+
+\lead{Datasets and versions.} Each approved plan retains field provenance, transformations and checks. Release approval binds a recipient, purpose, version and content digest. An order number may remain unique within a buyer, but each batch still requires fresh checks for missing, duplicated or competing matches.

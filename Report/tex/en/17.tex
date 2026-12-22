@@ -1,0 +1,28 @@
+\Npage
+\section{Discussion}
+\subsection{What does a correct answer leave for the next query?}
+On 142 cleaning tasks, two methods attain the same answer F1 but differ by 7,693 correct values outside target columns. All four venue subsidies agree with the reference while every attendance count is wrong. A second use can reveal a damaged dataset.
+
+Data Civilizer 2.0 organizes data preparation tools into workflows that users can debug iteratively\refn{20}. HoloClean combines integrity constraints, external evidence and distributional signals to repair erroneous values\refn{21}. Nexus addresses errors that survive checks on individual cells. An order number may be unique only within a buyer. A measurement may refer to a different stay. We keep the source and interpretation in the plan and verify assignments, edit scope and output grain.
+\U{7}
+\begin{exhibit}{tab:principles}{\textbf{What a single check can miss.} The last column lists discriminating tests. Some currently run only in independent evaluation.}
+\renewcommand{\arraystretch}{1.14}
+\begin{tabularx}{\linewidth}{@{}XXX@{}}
+\toprule
+Observed check & Remaining error & Additional test\\\midrule
+All seven inspections have receipts & Every inspection can belong to the wrong receipt & Compare assignments for each inspection under both keys\\[3bp]
+Identical answers after cleaning & Other fields needed later have changed & Compare input, output and reference outside target fields\\[3bp]
+Both batches total 27 minutes & Group totals can change & Reconcile added, removed and modified receipts by group\\[3bp]
+A person has results on both days & Measurements may come from separate stays & Require both intervals within the same ICU stay\\
+\bottomrule
+\end{tabularx}
+\end{exhibit}
+\U{6}
+\subsection{When does a change require new business evidence?}
+Seven changes tested reuse of a confirmed inspection duration. Only a simple rename qualified. Nexus reconciled seven stable identifiers, checked units and description, and rebound the field after confirmation. Eight new rows passed checks and approval. The system suspended reuse after a split, a merge, a coding change, a unit change, a new meaning or a new population. One change preserved every value while replacing inspection duration with waiting time. Reusing a definition from value equality alone would confuse two events.
+
+\subsection{Scope}
+The local trial workspace accepts eight sources of at most 10,000 rows, 96 columns and 32 MiB each. Read times across databases need not correspond to a single transaction. \ct{tab:scale} used a separate execution path. Some public tasks informed development. Scripts supplied business facts. We have yet to measure review time, misunderstandings by frontline staff or release errors during continued use at a new organization.
+
+\section{Conclusion}
+Nexus can construct traceable, reproducible datasets. The comparisons show more relevant top-ten recommendations, fewer unintended edits and more correct fused values. The venue error also shows that recognizing lost rows need not prevent an incomplete preview. A deployment should measure omissions and the cost of reviewing a refresh.

@@ -1,0 +1,119 @@
+{
+  "inputs": {
+    "yellow_tripdata_2024-01.parquet": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+    "taxi_zone_lookup.csv": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+  },
+  "plan": "fixed",
+  "initial_state": "needs_mapping_review",
+  "state": "released",
+  "denied": {
+    "before_approval": 403,
+    "requester_approval": 403,
+    "other_reader": 403,
+    "other_purpose": 403
+  },
+  "metadata_and_payload_hashes_checked": true,
+  "lineage_rows": 2964624,
+  "replay_matches": true,
+  "model_calls": 0,
+  "trips": 2964624,
+  "zones": 265,
+  "matched_zone_values": 5929248,
+  "checked_cells": 8893872,
+  "distinct_output_ids": 2964624,
+  "mismatched_trips": 0,
+  "same_zone_id": 160766,
+  "swapped_names_would_change": 2803858,
+  "boroughs": [
+    "Bronx",
+    "Brooklyn",
+    "EWR",
+    "Manhattan",
+    "N/A",
+    "Queens",
+    "Staten Island",
+    "Unknown"
+  ],
+  "by_pickup_then_dropoff": [
+    [
+      2596,
+      636,
+      3,
+      3032,
+      35,
+      590,
+      1,
+      12
+    ],
+    [
+      603,
+      13126,
+      32,
+      8219,
+      67,
+      3124,
+      29,
+      58
+    ],
+    [
+      0,
+      0,
+      263,
+      4,
+      13,
+      1,
+      1,
+      13
+    ],
+    [
+      8262,
+      52145,
+      6462,
+      2492571,
+      2848,
+      76535,
+      240,
+      7885
+    ],
+    [
+      27,
+      88,
+      57,
+      127,
+      1144,
+      167,
+      7,
+      41
+    ],
+    [
+      6237,
+      41086,
+      344,
+      150203,
+      7849,
+      66343,
+      340,
+      726
+    ],
+    [
+      1,
+      18,
+      2,
+      5,
+      3,
+      2,
+      41,
+      0
+    ],
+    [
+      25,
+      119,
+      13,
+      2589,
+      8,
+      225,
+      0,
+      7381
+    ]
+  ]
+}

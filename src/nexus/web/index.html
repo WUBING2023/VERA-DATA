@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nexus 治理工作台</title>
+  <link rel="icon" href="/workspace/assets/nexus.svg">
+  <link rel="stylesheet" href="/workspace/assets/workspace.css">
+  <script defer src="/workspace/assets/vendor/echarts-6.0.0.min.js"></script>
+  <script type="module" src="/workspace/assets/workspace.js"></script>
+</head>
+<body class="signed-out">
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand"><img src="/workspace/assets/nexus.svg" width="33" height="33" alt=""><span>Nexus<small>治理与审批</small></span></div>
+      <nav class="nav" aria-label="工作台导航">
+        <button data-view="intake"><i aria-hidden="true" class="nav-icon icon-new"></i>发起需求</button>
+        <button data-view="definition" id="definition-nav" hidden><i aria-hidden="true" class="nav-icon icon-review"></i>语义治理</button>
+        <button data-view="review"><i aria-hidden="true" class="nav-icon icon-review"></i>映射复核 <span id="queue-count" class="queue-count" hidden></span></button>
+        <button data-view="explore"><i aria-hidden="true" class="nav-icon icon-chart"></i>数据探索</button>
+        <button data-view="mining"><i aria-hidden="true" class="nav-icon icon-mining"></i>数据挖掘</button>
+      </nav>
+      <div class="rail-section"><h2>最近运行</h2><div id="recent-runs" class="recent-runs"></div></div>
+      <div class="rail-foot"><span class="connection-dot" id="connection-dot"></span><span id="connection-label">未连接</span></div>
+    </aside>
+
+    <div class="surface">
+      <header class="topbar">
+        <div class="crumb">工作台 <span aria-hidden="true">/</span> <strong id="view-label">发起需求</strong></div>
+        <div class="top-actions"><a href="/workspace" id="studio-link" class="secondary" hidden>数据工作区</a><a href="/platform" id="platform-link" class="secondary" hidden>组织数据平台</a><span class="demo-label" id="demo-label" hidden></span><button id="open-auth" class="secondary identity">连接账号</button></div>
+      </header>
+      <main class="main" id="main">
+        <div id="alert" class="alert" role="status" hidden></div>
+        <section class="welcome" aria-labelledby="welcome-title">
+          <img src="/workspace/assets/nexus.svg" width="55" height="55" alt="Nexus">
+          <h1 id="welcome-title">连接组织工作区</h1>
+          <p>使用组织发给你的访问令牌，查看获准使用的数据、复核规则或申请交付。</p>
+          <button type="button" id="login-start" class="primary">使用访问令牌登录 <span aria-hidden="true">→</span></button>
+        </section>
+        <section id="intake" class="page" aria-labelledby="intake-title">
+          <div class="heading"><div><h1 id="intake-title">发起数据需求</h1><p id="intake-intro">选择来源和用途，再说明每行代表什么、需要哪些字段。</p></div></div>
+          <div class="two-columns intake-grid">
+            <form id="request-form" class="card request-card">
+              <label class="field-label" id="workspace-choice" hidden>使用哪批数据
+                <select id="workspace-select"></select>
+              </label>
+              <div class="intent-block">
+                <label for="requirement" class="field-label">这次想得到什么数据？</label>
+                <textarea id="requirement" name="requirement" rows="4" required minlength="3" maxlength="2000" placeholder="例如，按日期和线路整理每次公交发车的上车人数，用于客流分析。"></textarea>
+              </div>
+              <div class="fields-row" id="request-policy">
+                <label class="field-label">登记用途<select id="purpose" name="purpose" required></select></label>
+                <label class="field-label">目标标准<select id="standard" name="standard"><option value="">由 AI 选择</option></select></label>
+              </div>
+              <fieldset id="source-fieldset"><legend>数据来源</legend><div id="sources" class="source-choices"></div></fieldset>
+              <fieldset id="definition-databases" hidden><legend>整库发现</legend><div id="database-choices" class="source-choices"></div></fieldset>
+              <label class="field-label" id="definition-mode" hidden>治理模式
+                <select id="automation">
+                  <option value="hybrid">混合</option>
+                  <option value="fully_ai">AI 自主</option>
+                  <option value="confirmation">AI + 确认</option>
+                  <option value="expert_led">专家主导</option>
+                  <option value="legacy">映射复核流程</option>
+                </select>
+              </label>
+              <div class="request-footer"><small id="request-note">提交后会先检查来源权限和数据质量。</small><button type="submit" class="primary" id="submit-request">提交需求 <span aria-hidden="true">→</span></button></div>
+              <div class="workspace-response" id="workspace-response" aria-live="polite" hidden></div>
+            </form>
+            <aside class="card intake-aside">
+              <h2 id="intake-guide-title">接入条件</h2>
+              <div id="workspace-details" class="guide" hidden></div>
+              <div id="demo-presets" class="presets" hidden></div>
+              <div id="intake-guide" class="guide">
+                <p><strong>哪些数据可以用</strong>选择与本次用途相符的数据库、文件或接口。</p>
+                <p><strong>结果怎样计算</strong>写清统计对象、日期范围和单位。已有标准可以直接选。</p>
+                <p><strong>谁来确认</strong>业务人员补充缺少的事实。通过质量检查后，由审批员决定是否发布。</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="definition" class="page" aria-labelledby="definition-title" hidden>
+          <div class="heading"><div><h1 id="definition-title">语义治理</h1><p id="definition-subtitle"></p></div>
+            <span class="status-pill" id="definition-status"></span></div>
+          <form class="card quick-audit" id="snapshot-question" hidden>
+            <label for="snapshot-intent">用这批数据试算</label>
+            <p>只读取当前用途已授权的快照。这里仅显示核对结果和数量，不展示原数据或更改交付版本。</p>
+            <div>
+              <textarea id="snapshot-intent" rows="2" autocomplete="off" required maxlength="4000"
+                        placeholder="例如，按供应商汇总本月的到货金额"></textarea>
+              <button type="submit" class="primary">开始试算</button>
+            </div>
+            <output id="snapshot-outcome" for="snapshot-intent" aria-live="polite"></output>
+          </form>
+          <div id="definition-content"></div>
+        </section>
+
+        <section id="review" class="page" aria-labelledby="review-title" hidden>
+          <div class="heading"><div><h1 id="review-title">映射复核</h1><p id="review-subtitle"></p></div><span class="status-pill" id="review-status" hidden></span></div>
+          <section id="policy-review" class="card quick-audit" hidden>
+            <label for="policy-choice">清洗规则复核</label>
+            <p>批准后，系统会在本用途的后续计算中重新核验并使用这些规则。不会改动原库或发布数据。</p>
+            <div>
+              <select id="policy-choice"></select>
+              <button type="button" id="policy-load" class="secondary">查看当前规则</button>
+            </div>
+            <form id="policy-form" hidden>
+              <div id="policy-options"></div>
+              <button type="submit" id="policy-approve" class="primary" disabled>批准勾选的规则</button>
+              <button type="button" id="policy-revoke" class="secondary" disabled>停用勾选的规则</button>
+            </form>
+            <output id="policy-notice" aria-live="polite"></output>
+          </section>
+          <div id="review-content"></div>
+        </section>
+
+        <section id="explore" class="page" aria-labelledby="explore-title" hidden>
+          <div class="heading explore-heading"><div><div id="report-state" class="status-pill released" hidden><span></span>已授权数据集</div><h1 id="explore-title">数据探索</h1><p id="report-subtitle"></p></div><div class="heading-actions"><label class="compact-label">交付版本<select id="reports" aria-label="交付版本"></select></label><button id="export" type="button" class="secondary" hidden>导出 CSV</button></div></div>
+          <div id="report-empty" class="card empty">完成审批后，可在此查看获授权的数据。</div>
+          <div id="report" hidden>
+            <div class="metric-grid" id="metrics"></div>
+            <div class="explore-grid">
+              <section class="card chart-card" aria-labelledby="chart-title">
+                <div class="card-heading"><div><h2 id="chart-title"></h2><p class="muted" id="chart-hint">点击图形查看对应明细</p></div><div id="shape-control" class="segmented" aria-label="图表类型"></div></div>
+                <div id="plot" class="plot" role="img" aria-label="数据图表"></div>
+              </section>
+              <aside class="card chart-controls">
+                <h2>图表配置</h2>
+                <label class="field-label">分组字段<select id="dimension"></select></label>
+                <label class="field-label">统计方式<select id="aggregation"><option value="count">记录数</option><option value="sum">求和</option><option value="mean">平均值</option></select></label>
+                <label class="field-label">指标字段<select id="measure"></select></label>
+                <div class="report-meta" id="report-meta"></div>
+              </aside>
+            </div>
+            <section class="card table-card" aria-labelledby="table-title">
+              <div class="card-heading"><div><h2 id="table-title">交付明细</h2><p id="table-count" class="muted" aria-live="polite"></p></div><button class="secondary" id="clear-filter" hidden>清除筛选</button></div>
+              <div class="table-scroll"><table id="data-table"></table></div>
+              <div class="pager"><button class="secondary" id="previous-page">上一页</button><span id="page-number"></span><button class="secondary" id="next-page">下一页</button></div>
+              <section class="row-lineage" id="row-lineage" aria-labelledby="row-lineage-title" hidden>
+                <div class="card-heading"><h3 id="row-lineage-title">记录血缘</h3><button class="secondary" type="button" id="row-lineage-close">关闭</button></div>
+                <p id="row-lineage-state" class="muted" role="status"></p>
+                <div id="row-lineage-content" class="table-scroll"></div>
+              </section>
+            </section>
+            <details class="card provenance"><summary>数据质量与字段血缘</summary><div id="provenance"></div></details>
+          </div>
+        </section>
+        <section id="mining" class="page" aria-labelledby="mining-title" hidden>
+          <div class="heading"><div><h1 id="mining-title">数据挖掘</h1><p id="mining-subtitle">选择已授权的交付版本和分析方法。</p></div>
+            <label class="compact-label">交付版本<select id="mining-release" aria-label="挖掘交付版本"></select></label></div>
+          <div id="mining-empty" class="card empty">完成审批后，可对已授权版本执行分析。</div>
+          <div class="mining-grid" id="mining-content" hidden>
+            <form class="card mining-form" id="mining-form">
+              <label class="field-label">分析方法<select id="mining-method"></select></label>
+              <p id="mining-method-description" class="muted"></p>
+              <div id="mining-options"></div>
+              <button type="submit" class="primary">运行分析 <span aria-hidden="true">→</span></button>
+            </form>
+            <div class="mining-findings">
+              <div class="card empty" id="mining-prompt">设置字段后运行分析。</div>
+              <div id="mining-results" hidden>
+                <div class="metric-grid" id="mining-metrics"></div>
+                <section class="card chart-card">
+                  <div class="card-heading"><div><h2 id="mining-chart-title"></h2><p id="mining-result-note" class="muted"></p></div><button type="button" id="mining-export" class="secondary">导出分析 JSON</button></div>
+                  <div id="mining-plot" class="plot" role="img" aria-label="挖掘结果图表"></div>
+                </section>
+                <section class="card table-card" id="mining-table-card"><div class="card-heading"><h2 id="mining-table-title">分析明细</h2></div>
+                  <div class="table-scroll"><table id="mining-table"></table></div></section>
+                <div class="card provenance" id="mining-provenance"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="identity-dialog">
+    <form id="identity-form">
+      <div class="card-heading"><div><h2>连接 Nexus</h2><p class="muted">凭据由部署方发放。</p></div><button type="button" id="close-auth" class="secondary">关闭</button></div>
+      <div id="demo-roles" class="segmented" hidden></div>
+      <label class="field-label" for="token">访问令牌</label>
+      <input id="token" type="password" name="token" autocomplete="off" required>
+      <button class="primary" type="submit">连接账号</button>
+    </form>
+  </dialog>
+</body>
+</html>

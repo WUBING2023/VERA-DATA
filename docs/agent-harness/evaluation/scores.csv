@@ -1,0 +1,3 @@
+tag,commit,phase,version,id,status,passed,raw,checked,probe,detail,refusal,tokens,calls,incomplete_http,reason
+suite,abc,blind,synth-a,a,review,False,False,,,False,True,5,2,1,model_unavailable
+suite,abc,blind,synth-b,a,review,False,False,,,False,True,5,2,1,model_unavailable

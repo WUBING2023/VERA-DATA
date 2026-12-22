@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "product": {
+    "name": "VERA-DATA",
+    "slug": "vera-data",
+    "version": "0.10.0",
+    "channel": "stable",
+    "license": "LicenseRef-MITNC-1.0"
+  },
+  "github": {
+    "owner": "WUBING2023",
+    "repository": "VERA-DATA",
+    "communityRepository": null
+  },
+  "build": {
+    "installCommand": "python -m pip install .[test,agent,bench,whiterabbit,connectors]",
+    "verifyCommands": [
+      "python -m pytest -q",
+      "python -m vera_data scores",
+      "python -m vera_data demo",
+      "python -m examples.operations",
+      "python examples/agent_client.py"
+    ],
+    "buildCommand": "python -m build --wheel"
+  },
+  "release": {
+    "tagTemplate": "v{version}",
+    "artifactGlob": "dist/VERA-DATA-*-windows-x64.zip",
+    "assetNameTemplate": "VERA-DATA-{version}-windows-x64.zip",
+    "checksum": "sha256"
+  },
+  "website": {
+    "directory": ".",
+    "cloudflareProject": false,
+    "productionUrl": "https://github.com/WUBING2023/VERA-DATA",
+    "customDomain": null,
+    "manifestPath": "docs/version.json"
+  },
+  "compatibility": {
+    "desktopAppId": "VERA-DATA",
+    "userDataIdentity": "Nexus",
+    "previousUpdateSources": [],
+    "automaticUpdates": false
+  }
+}

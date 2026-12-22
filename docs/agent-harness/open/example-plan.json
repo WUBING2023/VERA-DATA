@@ -1,0 +1,9 @@
+[
+  {"tool":"rank_links","inputs":["dispatch","catalog","teams"],"params":{"column":"sku"},"following":["parse_integer","append_lookup","vote_labels","append_lookup","summarize_groups"]},
+  {"tool":"parse_integer","inputs":["dispatch"],"params":{"column":"units","target":"quantity"}},
+  {"tool":"append_lookup","inputs":["out2","catalog"],"params":{"value":"category","target":"kind"}},
+  {"tool":"vote_labels","inputs":["teams"],"params":{"first":"owner_a","second":"owner_b","third":"owner_c","target":"team"}},
+  {"tool":"append_lookup","inputs":["out3","out4"],"params":{"value":"team","target":"owner"}},
+  {"tool":"summarize_groups","inputs":["out5"],"params":{"group":"owner","sum_integer":"quantity"}},
+  {"tool":"finish","inputs":["out6"]}
+]

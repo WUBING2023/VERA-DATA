@@ -1,0 +1,12 @@
+{
+  "package": "echarts",
+  "version": "6.0.0",
+  "license": "Apache-2.0",
+  "upstream": "https://registry.npmjs.org/echarts/-/echarts-6.0.0.tgz",
+  "integrity": "sha512-Tte/grDQRiETQP4xz3iZWSvoHrkCQtwqd6hs+mifXcjrCuo2iKWbajFObuLJVBlDIJlOzgQPd1hsaKt/3+OMkQ==",
+  "files": {
+    "echarts-6.0.0.min.js": "baa8dfe7e1d9336b98e8986ba7e20ea15e7cdbea1ef42a59d59478632fa45a1d",
+    "LICENSE.echarts": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+    "NOTICE.echarts": "dc0d9176413c3d96d0ac40b39b1dbb11e3043b7b010be560f5dfe66bd3774ae1"
+  }
+}

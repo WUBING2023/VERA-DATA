@@ -1,0 +1,35 @@
+\Npage
+\appendix
+\section{专项评测与可调用功能如何对应}
+普通任务从用户提供的来源和需求出发。专项入口另负责装入基准数据、构造允许的上下文和导出官方格式。下面将普通入口实测到的操作，与验证研究结果时额外需要的条件逐项对齐。这样可以判断哪个步骤已经能直接调用，哪些研究成绩还依赖专用环境。
+\U{8}
+\begin{exhibit}{tab:transfer}{\textbf{按用户任务选择算法。} 首列分数来自\cf{fig:tests} 中新场景的首次尝试。中列是安装版调用过的操作，右列是得到专项成绩还需要的条件。}
+\renewcommand{\arraystretch}{1.33}
+\begin{tabularx}{\linewidth}{@{}p{93bp}p{159bp}X@{}}
+\toprule
+任务与基准 & 在用户自己的来源上 & 专项评测或另行复核\\
+\midrule
+\makecell[tl]{找候选表\\LakeBench\\{\smfont\color{Iron}新场景 3/4}} & 比较表头与取值，分两步排序，核对一对多关系 & 从冻结索引重新排序四区查询列。没有重建全部向量。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{清洗字段\\AutoDCWorkflow\\{\smfont\color{Iron}新场景 3/5}} & 推断类型，展示原值和候选变更，按范围生成操作 & 从原始表重新生成清洗配方，经 OpenRefine 执行后计分。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{合并多源记录\\MaDI-Bench\\{\smfont\color{Iron}新场景 4/4}} & 根据已声明标识分组，限制同源冲突，追踪每个值 & 复用部分上游结果，重做取值，再由官方程序核对 20 题。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{跨目录认出同一实体\\KGI-Bench\\{\smfont\color{Iron}新场景 2/4}} & 对照名称、类别及双向唯一性 & 电影图谱还用本体与关系映射。规则版重建三批 RDF，与封存图指纹一致。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{自然语言查库\\BIRD\\{\smfont\color{Iron}新场景 2/5}} & 选取必要列，生成查询并核查计数 & 首页为双候选。多系统候选重选为 68.71\%，比历史 68.77\% 少一题。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{跨库核算\\DataAgentBench\\{\smfont\color{Iron}新场景 1/6}} & 辨认计算对象，探查连接，依据查询反馈修订 & 首页限制单次请求。登记接口另提供受限读取和领域解析，允许多次请求。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{生产目标表\\ELT-Bench\\{\smfont\color{Iron}新场景 2/6}} & 核对列顺序、输出形状和每行的含义 & 读取专用 DuckDB 工程。相同行数检查下，整表从历史 75 张增至 83 张。\\[2.2bp]
+\arrayrulecolor{Light}\midrule[.32pt]\arrayrulecolor{black}
+\makecell[tl]{筛选训练资料\\DataPrep-Bench\\{\smfont\color{Iron}新场景 3/4}} & 对资料计算质量信号并排序，供使用者复核 & 冻结特征与已公布成绩复算。普通工作区不训练下游模型。\\
+\bottomrule
+\end{tabularx}
+\end{exhibit}
+\U{9}
+\lead{智能助手能用这些算法吗} 一个合成巡演库包含 555 场演出，场次编号只出现 37 个不同值。仅按编号会把 1,280 笔取票连成 19,200 对。加入场馆和演季后，本地入口和 MCP 助手在相同五题上生成的 90 个值逐项相同，均与参考一致。两条路径都拦住了另外两题，均未发布。
+
+\lead{权限由谁执行} 在\cf{fig:owners}的三源试验中，审批前读取、改用未经批准的用途和提供不同的版本指纹均被拒绝。审批后读取七行，与原快照重放一致。现场人员可以解释凭证，发布权限仍由独立审批者持有。
+
+\lead{已有底表能否直接回答新问题} 接着用真实模型分别按工厂和供应商月份汇总，两次都对。要求把有不合格记录的收货单每单列一次，系统无法核验去重条件，转为待复核。预设程序三项全对，模型只完成两项。

@@ -1,0 +1,16 @@
+\Npage
+\subsection{How often did business clarification lead to a release?}
+We ran 12 requests with sufficient data and two that should be held, each three times. A script provided operational facts such as the campus within which room numbers were unique and the day an exchange rate took effect. The model planned the computation. Nexus executed and checked it. A separate test identity approved each release. No human revised SQL or mappings.
+
+The three rounds delivered 11, 10 and 9 datasets, or \textbf{30/36}. All 681 rows and 1,362 values released matched the references. Missing contract amounts and duplicated locker labels blocked all six negative attempts. In one failed positive case, all 192 gate events matched the correct permits but historical and current permits remained plausible. In another, the plan applied a transformation twice to a key. The first calls for a fact about permits. The second calls for a change in the program.
+
+No round delivered all twelve datasets. An earlier version without new clarifications released none of the original eight. This suite adds four positive tasks and changes code and inputs. The difference cannot isolate the effect of a human answer.
+
+\subsection{Using the algorithms from the ordinary workspace}
+We traced calls in an installed build. Source discovery invoked two-stage ranking, cleaning invoked type inference, and fusion enforced constraints on source membership. Multi-database requests probed joins. Table construction also checked the output grain. Each of the eight operations reached the relevant function on one controlled input, and all eight outputs passed independent checks.
+\U{7}
+\plot{fig:tests}{tests}{\textbf{First attempts on six newly constructed business databases.} Blue checks pass output verification. Orange crosses fail. Dashes denote untested combinations. Builds and requested tasks varied, so the total cannot estimate the success rate of any single release.}
+\U{7}
+\noindent The largest error involved a sports venue. Subsidies were correct in all four zones, but only 293 of 554 attendance events survived. An inner join dropped 261 events without a posted subsidy. Nexus measured the missing matches but still returned a candidate. A later preservation check has only been tested with scripted responses. The original run remains a failure.
+
+In another test, PostgreSQL held bills and credits while SQLite held definitions. Of 677 eligible bills, 357 had credits and 320 did not. Nexus kept all 677 and matched 24 independently computed values across the query and target table. The read-only role could not retrieve an unapproved column, and the source data remained unchanged.

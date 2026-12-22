@@ -1,0 +1,58 @@
+{
+  "synthetic": true,
+  "visits": 720,
+  "labs": 676,
+  "followups": 457,
+  "first_eight_east": [
+    [
+      "V000003",
+      1,
+      0
+    ],
+    [
+      "V000005",
+      1,
+      0
+    ],
+    [
+      "V000011",
+      0,
+      1
+    ],
+    [
+      "V000014",
+      2,
+      1
+    ],
+    [
+      "V000015",
+      1,
+      1
+    ],
+    [
+      "V000016",
+      2,
+      2
+    ],
+    [
+      "V000017",
+      3,
+      0
+    ],
+    [
+      "V000018",
+      2,
+      0
+    ]
+  ],
+  "east": {
+    "documents": 282,
+    "with_first": 176,
+    "with_second": 147,
+    "with_both": 91,
+    "with_neither": 50,
+    "first_rows": 258,
+    "second_rows": 176
+  },
+  "cells_checked": 7
+}

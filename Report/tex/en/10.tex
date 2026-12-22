@@ -1,0 +1,11 @@
+\Npage
+\section{Trade-offs in accuracy, cost and completeness}
+Does answering more questions require more money? Does producing more correct tables mean delivering more usable pipelines? We compare two measured objectives on the same runs within each panel. We retain the original units so that the scale of a trade-off remains visible.
+
+A method $a$ dominates $b$ on selected objectives if it is at least as good on all and better on at least one. We negate cost and maximize the remaining measures. In each panel in \cf{fig:trade}, the methods each lead on one objective. Both therefore lie on the Pareto frontier of that particular pair. A third method, a different workload or a new objective could change the frontier.
+\U{11}
+\plot{fig:trade}{pareto}{\textbf{Four choices with measurable costs.} Blue circles denote Nexus and orange diamonds denote the comparison method. Arrows show the preferred direction. The upper panels favor the upper left and the lower panels the upper right. Charges cover the scored calls in each batch. All axes are local. Dashed lines connect the two observations in a comparison.}
+\U{9}
+\lead{Question answering and SQL.} With 270 calls on each side, Nexus paid CNY 0.30 more than the Phoenix port for an 18.17 point advantage on DAB. On BIRD, two candidates per question saved CNY 16.15 relative to the CHESS port at a loss of 3.59 points. The ledger excludes indexing, engineering and local computation.
+
+\lead{Tables and training data.} On the same earlier ELT outputs, adding source column statistics and distinct counts to row-count checks changed tables passed from 75 vs.\ 72 to 63 vs.\ 59 and pipelines from 21 vs.\ 22 to 15 vs.\ 18. In science, Nexus predicted training outcomes better for Qwen2.5 while the local DAS control did better for Mistral.

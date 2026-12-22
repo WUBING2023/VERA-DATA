@@ -1,0 +1,24 @@
+\Npage
+\section{When a dataset has to be delivered again}
+\subsection{Reuse definitions and verify records on a fresh batch}
+In a second synthetic procurement case, a user requests one row per receipt and three derived views covering inspection duration, failed receipts and group totals. The receipt system stores a document, site tag and case count. A registry supplies the tag, site and supplier group. Inspections record a document, status and duration. The model derives nine field definitions and two relationships. When batch two arrives, Nexus traces dependencies, rechecks links and fields, recomputes the views and obtains three new approvals. The old versions remain replayable.
+\U{7}
+\plot{fig:changes}{changes}{\textbf{Both batches have four rows and total 27 minutes.} Orange and exclamation marks indicate failed inspections. One receipt appears, one disappears and another changes from eight to nine minutes and passes. Each group total changes by one minute.}
+\U{7}
+\begin{exhibit}{tab:cycle}{\textbf{The same business facts for all three methods.} Each batch has a base table and three views. The two SQL arms used DuckDB. Nexus did not use DuckDB shadow execution on this run. All three used independent SQLite references. Scripts provided facts and approval.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Test & Manual SQL & Assisted SQL & Nexus\\
+\midrule
+First batch, exact outputs & 4/4 & 4/4 & 4/4\\
+Second batch, exact outputs & 4/4 & 4/4 & 4/4\\
+Additional model calls for refresh & 0 & 0 & 0\\
+Changes detected and refresh paused & 2/2 & 2/2 & 2/2\\
+Corrections to unit, filter and record & 3/3 & 2/3 & 3/3\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{7}
+\noindent Manual SQL was also reusable. Nexus additionally recorded why each definition applied, which outputs depended on it, and who could receive them. When site coverage fell to 75\%, it flagged all three dependent datasets. Durations in seconds required a conversion. A correction from 660 to 720 seconds on one receipt required a documented exception for that row. Assisted SQL failed to return a valid unit correction.
+
+Machine times on the first batch were 0.18, 37.97 and 60.05 seconds. Neither SQL arm included human authoring time. Nexus timing includes independent checks, approval and replay. These measurements do not estimate labor savings.

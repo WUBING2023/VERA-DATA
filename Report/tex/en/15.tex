@@ -1,0 +1,23 @@
+\Npage
+\subsection{Can an approved plan reproduce millions of rows?}
+We tested confirmed plans on four public datasets. Independent programs read the raw sources and applied agreed fields, row identifiers and calculations to detect extra rows, omissions and incorrect values. Replaying each frozen snapshot yielded the same content digest as the first run. All four replays required zero model calls.
+\U{8}
+\begin{exhibit}{tab:scale}{\textbf{Independent reconciliation of 4,821,725 output rows.} The test covers execution and replay with fixed plans.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+Source & Question & Output rows & Differences\\\midrule
+NYC TLC yellow taxis\refn{16} & Pickup and drop-off zones & 2,964,624 & 0\\
+UCI hydraulics\refn{17} & Flow and valve state per cycle & 1,323,000 & 0\\
+eICU Demo\refn{18} & Patient and stay for each test & 434,660 & 0\\
+Olist commerce\refn{19} & Items and payment per order & 99,441 & 0\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{9}
+\lead{How should a research cohort be defined?} We separately analyzed eICU Demo 2.0.1, which contains 2,520 ICU stays for 1,841 people. A researcher asks for patients with a creatinine measurement on each of their first two ICU days. Day one starts on admission and ends just before hour 24. Day two starts at hour 24 and ends at the earlier of hour 48 or discharge. We removed incompatible units and invalid values, checked both days within each stay, and only then counted distinct people.
+\U{10}
+\plot{fig:cohort}{cohort}{\textbf{The same person is a weaker constraint than the same stay.} Left, intersecting patient sets can pair measurements from separate stays. Right, each alternative adds one condition to the 890 patients who meet the creatinine definition. Rows overlap and must not be summed.}
+\U{8}
+\noindent Joining every first-day result with every second-day result in the same stay yields 2,648 record pairs from 1,027 stays. An independent calculation from the original files reproduced 13,986 grouped counts across six tests, indexed by stay, day and analyte.
+
+Requiring a first-day lactate measurement leaves 277 people. Requiring it on both days leaves 84. The appropriate choice depends on the research question. A researcher supplied the criteria for this offline analysis. We did not evaluate clinical decisions or ask a model to prescribe inclusion rules.

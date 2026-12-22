@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nexus · 数据治理任务回放</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f6;color:#172d39;font:15px/1.6 system-ui,"PingFang SC",sans-serif}
+header{background:#102c37;color:white;padding:20px 4vw;display:flex;align-items:center;gap:13px;flex-wrap:wrap}
+header b{font-size:21px;letter-spacing:1px}header span{color:#b5d3d2}header small{margin-left:auto;color:#94e7cc}
+main{max-width:1430px;margin:28px auto;display:grid;grid-template-columns:280px minmax(0,1fr);gap:32px;padding:0 3vw}
+aside,section,details{border-radius:14px;background:white;border:1px solid #dbe4e6}
+aside{padding:12px;align-self:start}section,details{padding:18px 23px;margin-bottom:17px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(22px,2.2vw,31px);line-height:1.4;margin:7px 0 10px}h2{font-size:17px}
+h3{font-size:12px;color:#517380;letter-spacing:1px;margin:8px}nav{display:grid;gap:3px}
+button,summary{cursor:pointer;font:inherit}button{border:0;text-align:left;border-radius:9px;color:inherit;background:none}
+nav button{padding:11px 9px;display:flex;gap:9px;font-size:14px;align-items:center}nav button:hover{background:#f2f6f7}
+nav button[aria-current=true]{background:#def3ea;color:#005744;font-weight:650}nav button:before{content:attr(data-n);font:12px monospace;color:#617b84}
+.tag{display:inline-block;padding:3px 10px;border-radius:6px;font-size:13px;font-weight:600;color:#00644f;background:#e5f6ef}
+.warn{color:#924e0d;background:#fff1dc}small,.muted{color:#536c78;font-size:13px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-bottom:21px}
+.switch{margin-left:auto;font-size:13px;color:#00644f;border:1px solid #a9d1c3;background:white;padding:5px 10px}
+.step{display:grid;grid-template-columns:32px minmax(0,1fr);gap:13px;position:relative;padding:16px 0 4px}
+.step:not(:last-child):before{content:"";position:absolute;top:49px;bottom:-16px;left:15px;border-left:2px solid #d3e6e1}
+.num{background:#153f49;border-radius:50%;width:32px;height:32px;text-align:center;color:#fff;line-height:32px}
+.step strong{margin-right:10px}.step p{margin-top:4px;font-size:14px;color:#395563}
+code,pre{font:12px/1.65 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap}code{color:#627986}.step summary{font-size:12px;color:#587580}
+.step details{padding:4px 0;border:0;margin:0}details>summary{font-weight:600}.scroll{overflow:auto}
+table{border-collapse:collapse;font-size:14px;width:100%;margin:11px 0}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e5ebeb;white-space:nowrap}
+th{background:#f3f6f7;color:#4a6672;font:12px monospace}.new{color:#006851;background:#edfaf4;font-weight:600}
+pre{padding:14px;background:#eff4f5;border-radius:8px}article{min-width:0}section>p{margin:8px 0}
+@media(max-width:850px){main{display:block;margin:15px auto}aside{margin-bottom:18px}nav{display:flex;overflow:auto}nav button{flex-shrink:0}section,details{padding:15px}header small{margin-left:0}}
+</style>
+<header><b>NEXUS</b><span> /　Data Agent Harness</span><small>合成数据　·　离线回放　·　确定性策略</small></header>
+<main><aside><h3 id="count"></h3><nav></nav></aside><article id="view" aria-live="polite"></article></main>
+<script id="data" type="application/json">__CASES__</script>
+<script>
+const cases=JSON.parse(document.querySelector('#data').textContent)
+const view=document.querySelector('#view'),nav=document.querySelector('nav')
+const labels={profile_table:'数据画像',normalize_date:'规范日期',measure_link:'关联测量',append_lookup:'补齐字段',discover_keys:'候选检索',summarize_groups:'分组汇总',compare_batches:'批次比对',fuse_values:'来源融合'}
+const make=(parent,tag,text='',cls='')=>{
+  const node=document.createElement(tag)
+  node.textContent=text
+  node.className=cls
+  parent.append(node)
+  return node
+}
+const fmt=o=>JSON.stringify(o,null,2)
+function table(parent,rows,marks=[]){
+  if(!rows.length)return make(parent,'p','空表')
+  const t=make(make(parent,'div','','scroll'),'table'),keys=Object.keys(rows[0])
+  const head=make(t,'tr')
+  keys.forEach(k=>make(head,'th',k))
+  for(const row of rows){
+    const tr=make(t,'tr')
+    keys.forEach(k=>make(tr,'td',row[k]??'—',marks.includes(k)?'new':''))
+  }
+}
+function why(s){
+  const c=s.counts
+  if(c.duplicates)return '右表存在 '+c.duplicates+' 条多余的重复记录，无法保证一笔订单只关联一条档案。'
+  if(c.scope_conflicts)return '虽然客户号全部命中，但有 '+c.scope_conflicts+' 条记录的网点不一致，拒绝这组匹配。'
+  if(c.missing)return '有 '+c.missing+' 条记录没有可用的匹配或取值。'
+  if(c.value_conflicts)return '有 '+c.value_conflicts+' 个等级值相互矛盾，未指定来源优先级。'
+  if(!s.usable)return '当前方法没有提供可用证据。'
+  return ({
+    profile_table:'计算各列缺失数和不同值数，不改写记录。',
+    normalize_date:'将 '+c.rows+' 行中的完整日期转换为 YYYY-MM-DD，核对其余字段不变。',
+    measure_link:'右表键唯一，'+c.rows+' 条订单均找到匹配，客户和网点一致。',
+    append_lookup:'为 '+c.rows+' 条订单追加等级，保留原有行序和金额。',
+    discover_keys:'找出 '+c.candidates+' 组可能的列对。候选仅供判断，不能据此直接合并。',
+    summarize_groups:'将 '+c.rows+' 笔订单按等级分成 '+c.groups+' 组，分别计算笔数和金额。',
+    compare_batches:'按订单号比对两次快照，新增 '+c.inserted+' 条、移除 '+c.removed+' 条、修改 '+c.updated+' 条。',
+    fuse_values:'核对已记录的等级，用主档补齐缺失值。'
+  })[s.tool]
+}
+function show(i){
+  const r=cases[i],ok=r.status==='candidate'
+  Array.from(nav.children).forEach((el,n)=>el.setAttribute('aria-current',String(n===i)))
+  view.replaceChildren()
+  make(view,'small','任务 '+String(i+1).padStart(2,'0')+'　/　'+r.case)
+  make(view,'h1',r.title)
+  const meta=make(view,'div','','meta')
+  make(meta,'span',ok?'候选已生成':'需复核',ok?'tag':'tag warn')
+  make(meta,'small','已用 '+r.steps.length+' 步　/　上限 '+r.budget+' 步')
+  if(['tight','normal'].includes(r.case)){
+    make(meta,'button',r.case==='tight'?'对照 8 步预算 ↗':'对照 2 步预算 ↗','switch').onclick=()=>show(cases.findIndex(x=>x.case===(r.case==='tight'?'normal':'tight')))
+  }
+  const inputs=make(view,'details')
+  make(inputs,'summary','查看原始数据与任务约束')
+  for(const [name,rows] of Object.entries(r.sources)){
+    make(inputs,'h3',name)
+    table(inputs,rows)
+  }
+  make(inputs,'pre',fmt(r.task))
+  const flow=make(view,'section')
+  make(flow,'h2','工具选择与依据')
+  r.steps.forEach((s,n)=>{
+    const block=make(flow,'div','','step')
+    make(block,'div',n+1,'num')
+    const text=make(block,'div')
+    make(text,'strong',labels[s.tool]+(s.tool==='measure_link'?(s.preset==='single'?' · 客户号':' · 客户号 + 网点'):''))
+    make(text,'span',s.usable?'采用':'未采用',s.usable?'tag':'tag warn')
+    make(make(text,'div'),'code',s.tool+' / '+s.preset)
+    const prefix=s.decision==='reserve_budget'?'预留最后一步补表，直接验证复合键。':s.decision==='alternative_after_evidence'?'根据上一轮结果改用复合键。':''
+    make(text,'p',prefix+why(s))
+    const detail=make(text,'details')
+    make(detail,'summary','本轮可选方法与实测统计')
+    make(detail,'pre',s.alternatives.join('  ·  ')+'\n'+fmt(s.counts))
+  })
+  const output=make(view,'section')
+  make(output,'h2',ok?'候选结果':'暂停生成结果')
+  if(!ok){
+    const reasons={wrong_site:'请核实客户 1 在网点 A 的档案，当前仅有网点 C 的记录。',ambiguous:'请确认网点 A 内客户 1 的两条档案以哪一条为准。',conflict:'请确认订单中记录的 gold 与客户主档的 silver 以哪一项为准。'}
+    make(output,'p',reasons[r.case]||r.reason)
+  }else if(Array.isArray(r.output)){
+    table(output,r.output,[r.task.date_column,r.task.lookup?.target])
+  }else if(r.case==='profile'){
+    table(output,Object.entries(r.output).map(([field,x])=>({field,...x})))
+  }else make(output,'pre',fmt(r.output))
+  make(output,'small','数据与轨迹由本地示例生成。候选结果未经发布审批。')
+  const raw=make(view,'details')
+  make(raw,'summary','完整执行轨迹 · JSON')
+  make(raw,'pre',fmt(r.steps))
+}
+document.querySelector('#count').textContent=cases.length+' 个任务场景'
+cases.forEach((r,i)=>{
+  const b=make(nav,'button',r.title)
+  b.dataset.n=String(i+1).padStart(2,'0')
+  b.onclick=()=>show(i)
+})
+show(0)
+</script>
+</html>

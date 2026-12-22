@@ -1,0 +1,46 @@
+VERA-DATA 0.10.0   /   VERA AI
+Local edition for 64-bit Windows
+
+1. Extract the whole archive to a short local path. Keep the Nexus folder intact.
+2. Double-click Nexus.exe to open the workspace in your browser. The interface
+   is in Chinese. The bundled records are synthetic. No sign-in, API key or
+   separate Python installation is needed. Keep the local session URL private.
+3. For an English test, open PowerShell in this folder and run
+
+   .\VERA-DATA.cmd demo
+
+   Expect 282 visits to East campus. 91 have a lab record and a follow-up.
+   50 have neither. The program checks all seven values independently.
+   No dataset is published by this command.
+
+   .\VERA-DATA.cmd scores
+
+   This recomputes eight comparisons from research summaries. It does not
+   download tasks, make model calls or submit results.
+
+4. For a workspace you can reopen, run these two commands in PowerShell
+
+   .\Nexus.cmd init example
+   .\Nexus.cmd open --config example\workspace.json --preview 6
+
+   Use a fresh directory for init. Use open alone for a new temporary example.
+   Do not open a workspace or database from a source you do not trust.
+   The portable kit is for local files and SQLite. PostgreSQL connections
+   require the Python installation with the connectors extra.
+
+5. Quit from the workspace or the notification area to stop the local process.
+   Closing a single browser tab need not stop the process. Nexus.cmd open
+   --no-open prints the local link if you prefer to open it yourself.
+
+6. The executable is unsigned. Check the archive against the published
+   SHA256SUMS. If device policy blocks the executable, ask the administrator
+   for review. Do not disable security controls.
+
+Source and support     https://github.com/WUBING2023/VERA-DATA
+Original software     LICENSE and NOTICE.md
+Bundled components    THIRD-PARTY.txt and runtime/build.json
+Package files         runtime/SHA256SUMS
+
+This package contains an illustrative workspace and local tools. It does not
+ship a hosted service, private records, language-model weights or credentials.
+An external agent may send enabled fields and results to its provider.

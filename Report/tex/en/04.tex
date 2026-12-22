@@ -1,0 +1,20 @@
+\Npage
+\subsection{From a candidate table to a record assignment}
+Nexus retrieves tables using names, types and overlap. It then inspects authorized rows for keys with multiple matches. For join rule $k$, let $M_k(i)$ be the set of right-hand record identifiers linked to left-hand record $i$. For $n$ left-hand records we measure coverage and the number of assignments that change between rules,
+\begin{equation}
+ C(k)=\frac{1}{n}\sum_{i=1}^{n}\mathbf{1}\!\left[M_k(i)\ne\varnothing\right],\qquad
+ \Delta(k,k')=\sum_{i=1}^{n}\mathbf{1}\!\left[M_k(i)\ne M_{k'}(i)\right].
+\end{equation}
+\noindent In \cf{fig:owners}, both rules have $C=1$ and $\Delta=7$. Disagreement narrows the question to which document was presented at inspection. For supported plans, SQLGlot checks field bindings and DuckDB independently recomputes links and output values. Two executors can agree on a mistaken definition. The experiment therefore uses a separately written SQLite query to check assignment.
+
+\subsection{Restricting what an operation may change}
+Listing facilities that failed inspection requires the outcome column even if only facility names appear in the output. Cleaning retains dependencies of filters, grouping keys and output fields. A transformation can be skipped when its effects are confined to unrelated columns. For entities with at most one record per source, two clusters with source sets $U_a,U_b$ may merge only if $U_a\cap U_b=\varnothing$. The ordinary workspace reports within-source collisions and requires a strict majority among nonempty values to fill a disputed field. Events such as reinspections retain their own identities.
+
+\subsection{Choose the unit of observation before computing revenue}
+In a synthetic retail application, the same code means posted at one store and draft at another. For store $g$, let $T_g$ be its posted receipts for the month. Receipt $i$ has face value $A_i$ in yuan and valid refunds $R_i$ in fen. The requested count and net amount are
+\begin{equation}
+ N_g=|T_g|,\qquad Y_g=\sum_{i\in T_g}\Big(A_i-\tfrac{1}{100}\sum_{j\in R_i} r_j\Big).
+\end{equation}
+\plot{fig:sales}{sales}{\textbf{One receipt can have zero or several refunds.} An inner join drops 210 receipts. Charging the face value once per refund can double count 36. Aggregating by store and receipt before joining preserves the intended unit. The two workspace previews passed all 75 cell checks.}
+\U{6}
+\noindent Projecting away the store identifier can apply a refund to a receipt at a different store. Nexus checks required keys before execution and counts and uniqueness afterwards. A failed check can return a specific discrepancy to the planner within the original permission and request limits.

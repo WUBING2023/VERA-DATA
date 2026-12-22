@@ -1,0 +1,12 @@
+# The core environment. Use pip install . for the package and console scripts.
+langchain>=1.7,<2
+langchain-openai>=1,<2
+fastapi>=0.116,<1
+httpx>=0.27,<1
+polars>=1.35,<2
+pydantic>=2.10,<3
+python-dateutil>=2.9,<3
+duckdb==1.5.0
+rapidfuzz==3.14.3
+sqlglot==30.32.0
+uvicorn>=0.35,<1

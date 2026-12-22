@@ -1,0 +1,17 @@
+\Npage
+\subsection{Would the comparison survive a change in the source mix?}
+US queries account for nearly half the LakeBench columns and over four fifths of the net new hits. How much of the 2.24 point difference applies to an analyst working only with Canadian, UK and Singaporean tables?
+
+We remove one block from both arms at a time and recompute the original metric on the remaining population. Let $w_h$ denote the weight of block $h$, and $s_h$ and $b_h$ the two scores within that block. The remaining difference after removing block $g$ is
+\begin{equation}
+ d_{-g}=\frac{\sum_{h\ne g}w_h(s_h-b_h)}{\sum_{h\ne g}w_h}.
+\end{equation}
+\noindent DAB gives each dataset one vote. BIRD weights databases by questions and ELT weights pipelines by target tables. All 141 exclusions in seven comparisons are diagnostic. Headline scores retain all tasks.
+\U{9}
+\plot{fig:sensitivity}{sensitivity}{\textbf{Sensitivity to the population.} Six rows cover 138 exclusions. Three more use DataPrep correlations. Ranges refer to remaining blocks, while wins, ties and losses refer to individual blocks. The starred row uses the early paired experiment below Table~3.}
+\U{8}
+\lead{Where advantages come from.} Removing the US leaves 126 extra top-ten hits in LakeBench, a 0.74 point gain. Removing the software dependency dataset leaves an 11.64 point advantage on DAB. Also dropping the two stock datasets leaves only 2.37 points. On BIRD, removing any one database still leaves Nexus at least 2.77 points behind.
+
+\lead{What the aggregate hides.} Nexus passed more tables on 17 ELT pipelines, fewer on 13 and the same on 70. Omitting GitHub, the largest contributor, reduces its table advantage to 3.57 points. The DataPrep gap ranges from 0.00014 to 0.00908. Omitting science shrinks the $r$ gap from 0.00570 to its minimum.
+
+\lead{Dependent blocks.} Omitting batch two of KGI would require rebuilding batch three from batch one. The successive fact F1 gaps are 2.68, 3.13 and 3.75 points. None of the exclusions adds independent observations.

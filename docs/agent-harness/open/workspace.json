@@ -1,0 +1,18 @@
+{
+  "sources": {
+    "dispatch": {
+      "file": "dispatch.csv",
+      "columns": {"sku": "product", "site": "depot", "units": null}
+    },
+    "catalog": {
+      "file": "catalog.csv",
+      "columns": {"item": "product", "warehouse": "depot", "category": "category"}
+    },
+    "teams": {
+      "file": "teams.csv",
+      "columns": {"kind": "category", "owner_a": null, "owner_b": null, "owner_c": null}
+    }
+  },
+  "writable": {"dispatch": ["quantity", "kind", "owner"], "teams": ["team"]},
+  "max_steps": 14
+}

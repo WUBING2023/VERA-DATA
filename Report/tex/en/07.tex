@@ -1,0 +1,27 @@
+\Npage
+\subsection{AutoDCWorkflow: what survives the cleaning process?}\hypertarget{study-AutoDCWorkflow}{}
+The University of Illinois Urbana-Champaign's AutoDCWorkflow\refn{4} evaluates three properties. Answer F1 measures the records retrieved after cleaning. The column value ratio compares target values. Workflow F1 measures overlap with expert operations. Raw tables yield 22.01\% answer F1. The six topics cover flights, hospitals, menus, dishes, food inspections and business loans.
+\U{7}
+\begin{exhibit}{tab:autodc}{\textbf{All 142 released cleaning requests, in percent.} The first four rows are workflow results from Table 7 of the paper. Both Nexus programs execute OpenRefine operations locally without generative model calls at run time.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+System and model & Answer F1 & Column ratio & Workflow F1\\
+\midrule
+AutoDCWorkflow + Mistral 7B & 33.20 & 60.04 & 50.65\\
+AutoDCWorkflow + Llama 3.1 8B & 51.81 & 74.75 & 64.47\\
+AutoDCWorkflow + Gemma 2 9B & 34.79 & 65.75 & 66.40\\
+AutoDCWorkflow + Gemma 2 27B & 62.56 & 79.00 & 64.56\\
+\midrule
+Nexus, broad cleaning & \gn{77.14} & \gn{90.84} & \gn{75.56}\\
+Nexus, restricted to dependencies & \gn{77.14} & \gn{90.84} & 74.61\\
+\bottomrule
+\end{tabular*}
+\end{exhibit}
+\U{7}
+\noindent In an earlier first-attempt comparison with DeepSeek Flash, the author port produced 98 fully scorable artifacts and Nexus produced 122. With missing answers scored zero, answer F1 was 42.42\% and 63.99\%, respectively. The final program infers field types and limits edits using dependencies of outputs, filters and groups. Public feedback informed rule selection.
+
+For example, a request to list facilities that failed an inspection needs the outcome for filtering even when the result contains only names. A narrower rule reduced answer F1 to 76.08\%. Restoring implicit dependencies on outcomes, addresses and business categories recovered 77.14\%.
+\U{7}
+\plot{fig:cleaning}{cleaning}{\textbf{Equal answer scores conceal 7,693 additional correct cells.} Exact string agreement against a reference at 78,759 positions outside target columns. Lower is better in (a) and higher in (b). Restricting edits prevents 8,178 errors at the cost of 485 repairs.}
+\U{6}
+\noindent Steps decreased from 962 to 705. Outputs agreed at all 10,792 target positions, of which 7,686 were correct. Workflow F1 fell by 0.95 points while exact agreement increased outside the target columns. Of the 142 tasks, 87 scored perfectly, 31 partially, and 24 zero. Answer F1 ranged from 70.09\% on hospitals to 84.93\% on dishes.
