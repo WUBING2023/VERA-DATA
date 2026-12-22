@@ -1,5 +1,5 @@
 <p align="center">
-  <strong>English</strong> &nbsp;·&nbsp; <a href="README.zh-CN.md">简体中文</a>
+  <strong>English</strong> · <a href="README.zh-CN.md">简体中文</a> &nbsp;|&nbsp; <a href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">Download</a>
 </p>
 
 <p align="center">
@@ -8,15 +8,11 @@
 
 <p align="center">
   <strong>VERA-DATA v0.10.0</strong> turns records from different systems into a dataset you can trace and check.<br>
-  <strong>8 data operations</strong> &nbsp;·&nbsp; Local workspace &nbsp;·&nbsp; Python API &nbsp;·&nbsp; MCP
+  <strong>8 operations</strong> · Workspace · Python · MCP
 </p>
 
 <p align="center">
-  <a href="Report/VERA-DATA-v0.10.0.pdf"><strong>Report</strong></a> &nbsp;·&nbsp;
-  <a href="#quick-start">Quick&nbsp;start</a> &nbsp;·&nbsp;
-  <a href="src/nexus">Code</a> &nbsp;·&nbsp;
-  <a href="#benchmark-comparisons">Results</a> &nbsp;·&nbsp;
-  <a href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">Downloads</a>
+  <a href="Report/VERA-DATA-v0.10.0.pdf"><strong>Report</strong></a> · <a href="#quick-start">Quick&nbsp;start</a> · <a href="src/nexus">Code</a> · <a href="#benchmark-comparisons">Results</a>
 </p>
 
 <h2 align="center">How VERA-DATA works</h2>
@@ -104,7 +100,7 @@ Each column compares one research build of Nexus with its named reference. Score
 
 The offline score command recalculates the eight reported contrasts from [counts and summary statistics](vera_data/evidence.json). It does not repeat the original model runs. These are research measurements across builds, with development on public tasks. They carry no claim of official ranking or accuracy for this release on a new organization.
 
-[All twelve studies and comparators](docs/evaluation.md) · [Recalculation code](vera_data/scores.py) · [Benchmark adapters](src/nexus/bench) · [Methods and limitations](Report/VERA-DATA-v0.10.0.pdf)
+[All twelve studies and comparators](docs/evaluation.md) · [Recalculation code](vera_data/scores.py) · [Benchmark adapters](src/nexus/bench) · [DAB and BIRD submission limits](docs/evaluation.md#before-using-a-historical-result) · [Methods and limitations](Report/VERA-DATA-v0.10.0.pdf)
 
 ## Reproducibility
 
