@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.pdf binary
+*.zip binary
+*.whl binary
+src/nexus/web/vendor/** -text -whitespace
