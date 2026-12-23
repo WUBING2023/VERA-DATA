@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VERA-DATA · Traceable data integration</title>
+  <meta name="description" content="Explore the Nexus governance engine, eight research comparisons and a field-mapping case study using 2.96 million NYC taxi trips.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="evidence.js"></script>
+  <script defer src="explore.js"></script>
+</head>
+<body>
+<a class="skip" href="#intro">Skip to content</a>
+<header class="wrap">
+  <a class="brand" href="#intro"><svg viewBox="0 0 36 30" width="36" height="30" aria-hidden="true">
+    <path fill="currentColor" d="M0 1h8l12 24-2 4h-4zm12 0h8l6 12-4 8z"/>
+    <path fill="#ce4e2f" d="M24 1h11l-6 11z"/>
+  </svg>VERA AI</a>
+  <nav aria-label="Research">
+    <a href="#method">Method</a><a href="#studies">Results</a><a href="#case">Case study</a><a href="#start">Get started</a>
+  </nav>
+  <a class="repo" href="https://github.com/WUBING2023/VERA-DATA">GitHub ↗</a>
+</header>
+<main id="intro">
+  <div class="wrap hero">
+    <div>
+      <div class="label"><span class="dot"></span> Research software &nbsp; / &nbsp; v0.10.0</div>
+      <h1>VERA-DATA</h1>
+      <p class="lead">Build datasets you can<br> <em>trace and verify.</em></p>
+      <p>Which records belong together? Nexus connects data across systems, checks what each field means and tracks every released result back to its sources.</p>
+      <div class="actions">
+        <a class="primary" href="https://github.com/WUBING2023/VERA-DATA/blob/main/Report/VERA-DATA-v0.10.0.pdf">Technical report ↗</a>
+        <a href="#case">Explore the case ↓</a>
+      </div>
+      <a class="chinese" lang="zh-CN" href="https://github.com/WUBING2023/VERA-DATA/blob/main/README.zh-CN.md">中文介绍</a>
+      <a class="chinese" lang="zh-CN" href="https://github.com/WUBING2023/VERA-DATA/blob/main/Report/VERA-DATA-v0.10.0-zh.pdf">中文技术报告 ↗</a>
+    </div>
+    <figure class="weave">
+      <div class="label">Fig. 1 &nbsp; / &nbsp; Source lineage<span> NEXUS</span></div>
+      <svg id="threads" viewBox="0 0 560 370" aria-hidden="true"></svg>
+      <figcaption>Many sources, one traceable dataset.</figcaption>
+    </figure>
+  </div>
+  <section id="method" class="wrap">
+    <div class="label">01 &nbsp; / &nbsp; Method</div>
+    <h2>What makes a join trustworthy?</h2>
+    <div class="steps">
+      <article><h3>01 &nbsp; Scope the question</h3><p>A supplier may own several factories. Before counting defects by factory, Nexus checks which identifiers the user can access and what they refer to.</p></article>
+      <article><h3>02 &nbsp; Test the links</h3><p>A plan can combine key discovery, normalization and grouping. If two plausible links assign a batch to different factories, the owner can review the choice.</p></article>
+      <article><h3>03 &nbsp; Verify the release</h3><p>Nexus checks totals, individual values and source versions. In a governed deployment, a separate approver authorizes a specific version for a recipient and purpose.</p></article>
+    </div>
+    <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/engine.md">Architecture and execution modes ↗</a>
+  </section>
+  <section id="studies" class="wrap">
+    <div class="label">02 &nbsp; / &nbsp; Research results</div>
+    <h2>Eight operations, eight comparisons.</h2>
+    <p>Open a row to inspect the population, reference implementation and adapter. The studies span research builds and include development on public tasks. Each row has its own evaluation conditions. These results carry no official ranking.</p>
+    <div id="results"><noscript>See the complete results in the evaluation guide below.</noscript></div>
+    <p class="note">Differences use unrounded values. The gap is in percentage points (pp) except for Pearson r. The agent’s workspace tools and the research adapters have separate entry points.</p>
+    <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/evaluation.md">Scoring and submission limits ↗</a>
+  </section>
+  <div class="band">
+    <section id="case" class="wrap">
+      <div class="label">03 &nbsp; / &nbsp; Case study &nbsp; · &nbsp; NYC yellow taxis &nbsp; / &nbsp; Jan 2024</div>
+      <h2>Every ID matches. Which way did the taxi go?</h2>
+      <p>Pickup and drop-off use the same zone dictionary. Even if the two keys trade places, every lookup still succeeds. Explore the recorded borough counts, then swap the field roles to see how a reporting error would change the answer.</p>
+      <div id="interactive" hidden>
+        <div class="controls">
+          <label>Pickup<select id="from"></select></label>
+          <label>Drop-off<select id="to"></select></label>
+          <button type="button" id="swap" aria-pressed="false">⇄ &nbsp; Swap field roles</button>
+        </div>
+        <div aria-live="polite" aria-atomic="true">
+          <div class="label" id="mode"></div>
+          <div id="flows">
+            <div><span></span><strong></strong><i></i></div>
+            <div><span></span><strong></strong><i></i></div>
+          </div>
+          <p id="explanation"></p>
+        </div>
+      </div>
+      <noscript>Queens to Manhattan recorded 150,203 trips. The reverse direction recorded 76,535.</noscript>
+      <p class="note">The original run used a fixed plan with mapping review and zero model calls. An independent reader checked 8,893,872 cells and found zero mismatched trips. The swapped view is a counterfactual computed from aggregates. No trip records are loaded here.</p>
+      <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/taxi.md">Reproduce the field check ↗</a>
+      <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/taxi-result.json">View the recorded counts ↗</a>
+    </section>
+  </div>
+  <section class="wrap" id="start">
+    <div class="label">04 &nbsp; / &nbsp; Reproduction</div>
+    <h2>Try it on your machine.</h2>
+    <div class="start">
+      <div>
+        <p>Use Python 3.11+ in a fresh virtual environment. The first Python command recalculates all eight comparisons offline. After installation, the synthetic visit example checks seven values without a model or API key.</p>
+        <a class="link" href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">Download v0.10.0 ↗</a>
+        <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/reproduction.md">Installation and tests ↗</a>
+      </div>
+      <pre tabindex="0"><code>git clone --branch v0.10.0 https://github.com/WUBING2023/VERA-DATA.git
+cd VERA-DATA
+python -m vera_data scores
+python -m pip install .
+python -m vera_data demo</code></pre>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <span>Bin Wu &amp; VERA AI &nbsp; / &nbsp; 2026</span>
+  <a href="https://github.com/WUBING2023/VERA-DATA/blob/main/CITATION.cff">Cite the software ↗</a>
+  <a href="https://github.com/WUBING2023/VERA-DATA/blob/main/LICENSE">MIT + NO CLAUDE 1.0 ↗</a>
+</footer>
+</body>
+</html>
