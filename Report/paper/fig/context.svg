@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="401" viewBox="0 0 1220 401" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Local results in public score distributions</title><desc id="figure-desc">Each diamond is one local result. Circles are selected public scores. The two panels use different scales and neither represents an official rank.</desc>
+<rect x="0" y="0" width="1220" height="401" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<g transform="translate(4 0) scale(1)">
+<text x="0" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">a</text>
+<text x="36" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">DataAgentBench</text>
+<text x="585" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">Stratified Pass@1 (%)</text>
+<path d="M0 41 L585 41" fill="none" stroke="#12273E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="115" width="585" height="34" fill="#E0F4EE" stroke="none" stroke-width="1" rx="4"/>
+<path d="M292 74 L292 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="292" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">88</text>
+<path d="M343.5 74 L343.5 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="343.5" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">91</text>
+<path d="M395 74 L395 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="395" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">94</text>
+<path d="M446.5 74 L446.5 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="446.5" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">97</text>
+<path d="M498 74 L498 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="498" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">100</text>
+<text x="8" y="100" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">DataGallery + semantic layer</text>
+<circle cx="483.75" cy="94" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="101" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">99.17</text>
+<text x="8" y="138" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">VERA-DATA · local</text>
+<path d="M460.3316666666666 132 L469.3316666666666 123 L478.3316666666666 132 L469.3316666666666 141 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="579" y="139" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">98.33</text>
+<text x="8" y="176" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Phoenix-CLI tuned v9</text>
+<circle cx="455.08" cy="170" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="177" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">97.50</text>
+<path d="M1 189 L584 189" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="214" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Scout v2</text>
+<circle cx="440.84" cy="208" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="215" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">96.67</text>
+<path d="M1 227 L584 227" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="252" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">DUO</text>
+<circle cx="365.82" cy="246" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="253" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">92.30</text>
+<path d="M1 265 L584 265" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="290" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">AiWork.DataAgent</text>
+<circle cx="343.67" cy="284" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="291" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">91.01</text>
+<path d="M1 303 L584 303" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="328" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">PromptQL + Fable 5.2</text>
+<circle cx="308.99" cy="322" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="329" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">88.99</text>
+<path d="M0 345 L585 345" fill="none" stroke="#CCD7E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3" y="377" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">75 public scores</text>
+<text x="584" y="377" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">1 higher   /   0 tied   /   74 lower</text>
+</g>
+<g transform="translate(630 0) scale(1)">
+<text x="0" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">b</text>
+<text x="36" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">BIRD-SQL</text>
+<text x="585" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">Dev 20251106 EX (%)</text>
+<path d="M0 41 L585 41" fill="none" stroke="#12273E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="0" y="267" width="585" height="34" fill="#E0F4EE" stroke="none" stroke-width="1" rx="4"/>
+<path d="M292 74 L292 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="292" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">66</text>
+<path d="M343.5 74 L343.5 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="343.5" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">68</text>
+<path d="M395 74 L395 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="395" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">70</text>
+<path d="M446.5 74 L446.5 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="446.5" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">72</text>
+<path d="M498 74 L498 338" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="498" y="65" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.8" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">74</text>
+<text x="8" y="100" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">RS (entry A)</text>
+<circle cx="464.27" cy="94" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="101" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">72.69</text>
+<path d="M1 113 L584 113" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="138" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">wmyaccept-SQL</text>
+<circle cx="457.57" cy="132" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="139" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">72.43</text>
+<path d="M1 151 L584 151" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="176" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">RS (entry B)</text>
+<circle cx="452.42" cy="170" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="177" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">72.23</text>
+<path d="M1 189 L584 189" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="214" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">flash-sqlite-4b</text>
+<circle cx="431.31" cy="208" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="215" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">71.41</text>
+<path d="M1 227 L584 227" fill="none" stroke="#EEF2F6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="8" y="252" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Claude Opus 4.6</text>
+<circle cx="363.33" cy="246" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="253" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">68.77</text>
+<text x="8" y="290" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">VERA-DATA · local</text>
+<path d="M352.78249999999986 284 L361.78249999999986 275 L370.78249999999986 284 L361.78249999999986 293 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="579" y="291" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">68.71</text>
+<text x="8" y="328" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.1" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">flash-sqlite 2B</text>
+<circle cx="330.37" cy="322" r="6.3" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.9"/>
+<text x="579" y="329" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">67.49</text>
+<path d="M0 345 L585 345" fill="none" stroke="#CCD7E0" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="3" y="377" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">11 public scores</text>
+<text x="584" y="377" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">5 higher   /   0 tied   /   6 lower</text>
+</g>
+</svg>

@@ -1,174 +1,230 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="426" viewBox="0 0 1080 426" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
-<title id="t">VERA-DATA and the Nexus governance engine</title><desc id="d">A workspace or approved client supplies a question. The scope limits the usable inputs. The plan can combine eight methods. Checks and approval precede governed delivery.</desc>
-<defs><marker id="tip" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path fill="#52687A" d="M0,0 L8,4 L0,8 L1.7,4Z"/></marker></defs>
-<rect x="0" y="0" width="1080" height="426" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
-<g transform="translate(15 12) scale(1)">
-<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">a</text>
-<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Scope the request</text>
-<path d="M0,30 L278,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="0" y="46" width="278" height="34" fill="#E8EEFB" rx="4" stroke="none" stroke-width="1"/>
-<text x="139" y="68" font-size="16" fill="#304C89" font-weight="700" text-anchor="middle">Workspace   /   CLI   /   MCP</text>
-<path d="M139,81 L139,98" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<rect x="0" y="102" width="278" height="62" fill="#F0F5F8" rx="3" stroke="none" stroke-width="1"/>
-<text x="139" y="125" font-size="16.2" fill="#102435" font-weight="700" text-anchor="middle">Business question</text>
-<text x="139" y="147" font-size="14" fill="#425C72" font-weight="400" text-anchor="middle">Entity, time range and output unit</text>
-<path d="M29,196 v19 c0,7 33,7 33,0 v-19" stroke="#304C89" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="#e0e4ed" />
-<path d="M29,202 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M29,209 c0,7 33,7 33,0" stroke="#304C89" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<ellipse cx="45.5" cy="195" rx="16.5" ry="5" fill="#FFFFFF" stroke="#304C89" stroke-width="1.4"/>
-<text x="46" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Tables</text>
-<path d="M46,252 L46,266" stroke="#304C89" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="121" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
-<rect x="133" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
-<rect x="145" y="190" width="10.7" height="6.8" fill="#008879" rx="0" stroke="none" stroke-width="1"/>
-<rect x="121" y="198" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
-<rect x="133" y="198" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<rect x="145" y="198" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<rect x="121" y="206" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
-<rect x="133" y="206" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<rect x="145" y="206" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<rect x="121" y="214" width="10.7" height="6.8" fill="#99cfc9" rx="0" stroke="none" stroke-width="1"/>
-<rect x="133" y="214" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<rect x="145" y="214" width="10.7" height="6.8" fill="#d6ecea" rx="0" stroke="none" stroke-width="1"/>
-<text x="138" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Files</text>
-<path d="M138,252 L138,266" stroke="#008879" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="213" y="190" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
-<text x="230" y="198" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
-<rect x="213" y="201" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
-<text x="230" y="209" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
-<rect x="213" y="212" width="34" height="9" fill="#f4e0dd" rx="1" stroke="none" stroke-width="1"/>
-<text x="230" y="220" font-size="10" fill="#B3311F" font-weight="700" text-anchor="middle" font-family="Consolas, monospace">{···}</text>
-<text x="230" y="243" font-size="15" fill="#102435" font-weight="700" text-anchor="middle">Rules</text>
-<path d="M230,252 L230,266" stroke="#B3311F" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M46,266 L230,266" stroke="#425C72" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M139,266 L139,284" stroke="#425C72" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<rect x="0" y="287" width="278" height="44" fill="#E2F6F3" rx="2" stroke="none" stroke-width="1"/>
-<text x="139" y="305" font-size="15.8" fill="#006C78" font-weight="700" text-anchor="middle">Authorized snapshot</text>
-<text x="139" y="322" font-size="13.6" fill="#006C78" font-weight="400" text-anchor="middle">Fields, purpose and version</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="556" viewBox="0 0 1240 556" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">VERA-DATA | execution and authority</title><desc id="figure-desc">Authorized inputs feed a planner and a bounded operator graph. Evidence is checked against source records. Review can change a definition. Only the governed service can approve release.</desc>
+<rect x="0" y="0" width="1240" height="556" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<text x="4" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">a</text>
+<text x="36" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Inputs</text>
+<path d="M4 43 L202 43" fill="none" stroke="#12273E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="238" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">b</text>
+<text x="270" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Nexus execution</text>
+<text x="953" y="26" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#425871">Host-controlled tools</text>
+<path d="M238 43 L953 43" fill="none" stroke="#12273E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="992" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">c</text>
+<text x="1024" y="27" font-family="Lato, Arial, Helvetica, sans-serif" font-size="25" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Output paths</text>
+<path d="M992 43 L1234 43" fill="none" stroke="#12273E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="233" y="64" width="725" height="77" fill="#EEF3FA" stroke="none" stroke-width="1" rx="8"/>
+<g transform="translate(249 78) scale(1.02)">
+<path d="M8 3 H30 L41 14 V45 H8 Z" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 3 V14 H41 M15 21 H34 M15 29 H34 M15 37 H26" fill="none" stroke="#2857B4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<path d="M293,145 H310 Q317,145 317,152 V184" stroke="#304C89" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M293,319 H310 Q317,319 317,312 V184" stroke="#006C78" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<circle cx="317" cy="184" r="3.8" fill="#102435" stroke="none" stroke-width="1"/>
-<path d="M320,184 L335,184" stroke="#425C72" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<g transform="translate(340 12) scale(1)">
-<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">b</text>
-<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Plan with the Nexus engine</text>
-<path d="M0,30 L392,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<text x="196" y="58" font-size="15" fill="#425C72" font-weight="400" text-anchor="middle">Route only the operations the question needs</text>
-<path d="M7,172 C31,172 23,86 47,86" stroke="#197876" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,86 C368,86 367,214 385,214" stroke="#197876" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="74" width="298" height="24" fill="#e5efef" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="74" width="3.5" height="24" fill="#197876" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="91.3" font-size="15.1" fill="#197876" font-weight="700" text-anchor="start">Seek</text>
-<text x="153" y="91.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Rank joinable columns</text>
-<path d="M7,172 C31,172 23,117 47,117" stroke="#088674" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,117 C368,117 367,214 385,214" stroke="#088674" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="105" width="298" height="24" fill="#e3f1ef" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="105" width="3.5" height="24" fill="#088674" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="122.3" font-size="15.1" fill="#088674" font-weight="700" text-anchor="start">Clean</text>
-<text x="153" y="122.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Normalize units and dates</text>
-<path d="M7,172 C31,172 23,148 47,148" stroke="#2A7996" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,148 C368,148 367,214 385,214" stroke="#2A7996" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="136" width="298" height="24" fill="#e7f0f3" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="136" width="3.5" height="24" fill="#2A7996" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="153.3" font-size="15.1" fill="#2A7996" font-weight="700" text-anchor="start">Fuse</text>
-<text x="153" y="153.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Resolve conflicting values</text>
-<path d="M7,172 C31,172 23,179 47,179" stroke="#4367B5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,179 C368,179 367,214 385,214" stroke="#4367B5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="167" width="298" height="24" fill="#e9eef6" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="167" width="3.5" height="24" fill="#4367B5" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="184.3" font-size="15.1" fill="#4367B5" font-weight="700" text-anchor="start">Link</text>
-<text x="153" y="184.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Match entities and facts</text>
-<path d="M7,172 C31,172 23,210 47,210" stroke="#5F64B5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,210 C368,210 367,214 385,214" stroke="#5F64B5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="198" width="298" height="24" fill="#ededf6" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="198" width="3.5" height="24" fill="#5F64B5" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="215.3" font-size="15.1" fill="#5F64B5" font-weight="700" text-anchor="start">Investigate</text>
-<text x="153" y="215.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Trace across sources</text>
-<path d="M7,172 C31,172 23,241 47,241" stroke="#875698" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,241 C368,241 367,214 385,214" stroke="#875698" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="229" width="298" height="24" fill="#f1ecf3" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="229" width="3.5" height="24" fill="#875698" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="246.3" font-size="15.1" fill="#875698" font-weight="700" text-anchor="start">Query</text>
-<text x="153" y="246.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Compute grouped answers</text>
-<path d="M7,172 C31,172 23,272 47,272" stroke="#AE585F" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,272 C368,272 367,214 385,214" stroke="#AE585F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="260" width="298" height="24" fill="#f6eced" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="260" width="3.5" height="24" fill="#AE585F" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="277.3" font-size="15.1" fill="#AE585F" font-weight="700" text-anchor="start">Build</text>
-<text x="153" y="277.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Reconcile target tables</text>
-<path d="M7,172 C31,172 23,303 47,303" stroke="#BE522B" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<path d="M345,303 C368,303 367,214 385,214" stroke="#BE522B" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="47" y="291" width="298" height="24" fill="#f8ebe7" rx="2" stroke="none" stroke-width="1"/>
-<rect x="47" y="291" width="3.5" height="24" fill="#BE522B" rx="0" stroke="none" stroke-width="1"/>
-<text x="59" y="308.3" font-size="15.1" fill="#BE522B" font-weight="700" text-anchor="start">Curate</text>
-<text x="153" y="308.3" font-size="14.5" fill="#102435" font-weight="400" text-anchor="start">Assess training sources</text>
-<circle cx="7" cy="172" r="4.7" fill="#FFFFFF" stroke="#102435" stroke-width="1.8"/>
-<circle cx="385" cy="214" r="4.7" fill="#FFFFFF" stroke="#102435" stroke-width="1.8"/>
+<text x="310" y="96" font-family="Lato, Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Versioned knowledge</text>
+<text x="310" y="123" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">Definitions with a source and scope</text>
+<path d="M640 82 L640 124" fill="none" stroke="#B8CAE0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="662" y="95" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">Roles, units, mappings</text>
+<text x="662" y="122" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">Prior checks and dependencies</text>
+<path d="M334 143 L334 171" fill="none" stroke="#2857B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M334 176 L329 166 L339 166 Z" fill="#2857B4" stroke="#2857B4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M852 143 L852 171" fill="none" stroke="#2857B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M852 176 L847 166 L857 166 Z" fill="#2857B4" stroke="#2857B4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M444 177 L444 212" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<path d="M444 284 L444 339" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<path d="M729 177 L729 212" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<path d="M729 284 L729 339" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 6"/>
+<text x="333" y="203" font-family="Lato, Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Plan</text>
+<text x="585" y="203" font-family="Lato, Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Execute</text>
+<text x="850" y="203" font-family="Lato, Arial, Helvetica, sans-serif" font-size="23" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Verify</text>
+<g transform="translate(3 75) scale(0.96)">
+<circle cx="24" cy="13" r="9" fill="#E9F0FF" stroke="#2857B4" stroke-width="2.7"/>
+<path d="M6 42 V36 C6 22 42 22 42 36 V42 Z" fill="#E9F0FF" stroke="#2857B4" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<path d="M732,226 L755,226" stroke="#425C72" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<g transform="translate(759 12) scale(1)">
-<text x="0" y="19" font-size="22" fill="#102435" font-weight="700" text-anchor="start">c</text>
-<text x="26" y="19" font-size="17.5" fill="#102435" font-weight="700" text-anchor="start">Check the proposed dataset</text>
-<path d="M0,30 L303,30" stroke="#CADAE4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="16" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
-<rect x="28" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
-<rect x="40" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
-<rect x="52" y="48" width="10.6" height="5.9" fill="#304c89" rx="0" stroke="none" stroke-width="1"/>
-<rect x="16" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="28" y="55" width="10.6" height="5.9" fill="#8999bc" rx="0" stroke="none" stroke-width="1"/>
-<rect x="40" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="52" y="55" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="16" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="28" y="62" width="10.6" height="5.9" fill="#8999bc" rx="0" stroke="none" stroke-width="1"/>
-<rect x="40" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="52" y="62" width="10.6" height="5.9" fill="#cbd2e2" rx="0" stroke="none" stroke-width="1"/>
-<path d="M34,69 C34,90 152,71 152,96" stroke="#304C89" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="130" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
-<rect x="142" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
-<rect x="154" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
-<rect x="166" y="48" width="10.6" height="5.9" fill="#006c78" rx="0" stroke="none" stroke-width="1"/>
-<rect x="130" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<rect x="142" y="55" width="10.6" height="5.9" fill="#6eabb2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="154" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<rect x="166" y="55" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<rect x="130" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<rect x="142" y="62" width="10.6" height="5.9" fill="#6eabb2" rx="0" stroke="none" stroke-width="1"/>
-<rect x="154" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<rect x="166" y="62" width="10.6" height="5.9" fill="#bfdadd" rx="0" stroke="none" stroke-width="1"/>
-<path d="M148,69 C148,90 152,71 152,96" stroke="#006C78" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="243" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="255" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="267" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="279" y="48" width="10.6" height="5.9" fill="#b3311f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="243" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<rect x="255" y="55" width="10.6" height="5.9" fill="#d48a7f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="267" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<rect x="279" y="55" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<rect x="243" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<rect x="255" y="62" width="10.6" height="5.9" fill="#d48a7f" rx="0" stroke="none" stroke-width="1"/>
-<rect x="267" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<rect x="279" y="62" width="10.6" height="5.9" fill="#ecccc7" rx="0" stroke="none" stroke-width="1"/>
-<path d="M261,69 C261,90 152,71 152,96" stroke="#B3311F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" />
-<rect x="0" y="97" width="303" height="42" fill="#F0F5F8" rx="3" stroke="none" stroke-width="1"/>
-<text x="151" y="114" font-size="15.1" fill="#102435" font-weight="700" text-anchor="middle">Keys, row counts and values</text>
-<text x="151" y="131" font-size="13.5" fill="#425C72" font-weight="400" text-anchor="middle">Recompute with source evidence</text>
-<path d="M152,139 V154 H72 V173" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<path d="M152,154 H230 V173" stroke="#425C72" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<rect x="0" y="177" width="147" height="47" fill="#FCEFE8" rx="3" stroke="none" stroke-width="1"/>
-<text x="73.5" y="196" font-size="15.4" fill="#B3311F" font-weight="700" text-anchor="middle">Unresolved</text>
-<text x="73.5" y="214" font-size="13.9" fill="#102435" font-weight="400" text-anchor="middle">Ask or withhold</text>
-<rect x="156" y="177" width="147" height="47" fill="#E2F6F3" rx="3" stroke="none" stroke-width="1"/>
-<text x="229.5" y="196" font-size="15.4" fill="#006C78" font-weight="700" text-anchor="middle">Verified</text>
-<text x="229.5" y="214" font-size="13.9" fill="#102435" font-weight="400" text-anchor="middle">Preview only</text>
-<path d="M229.5,224 L229.5,238" stroke="#425C72" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<rect x="0" y="241" width="303" height="36" fill="#E8EEFB" rx="3" stroke="none" stroke-width="1"/>
-<text x="151.5" y="264" font-size="15" fill="#304C89" font-weight="700" text-anchor="middle">Separate approval for this version</text>
-<path d="M151.5,277 L151.5,291" stroke="#425C72" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" marker-end="url(#tip)"/>
-<rect x="0" y="294" width="303" height="37" fill="#006C78" rx="3" stroke="none" stroke-width="1"/>
-<text x="151.5" y="318" font-size="15.2" fill="#FFFFFF" font-weight="700" text-anchor="middle">Dataset   +   lineage   +   manifest</text>
+<text x="59" y="92" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Request</text>
+<text x="59" y="117" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.8" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">Use &amp; recipient</text>
+<path d="M26 133 L26 157" fill="none" stroke="#425871" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 157 H99 V177" fill="none" stroke="#425871" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99 184 L95 176 L103 176 Z" fill="#425871" stroke="#425871" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="102" y="210" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Allowed fields</text>
+<rect x="4" y="227" width="197" height="85" fill="#F2F5FA" stroke="none" stroke-width="1" rx="7"/>
+<g transform="translate(17 238) scale(0.92)">
+<path d="M5 10 C5 1 43 1 43 10 V38 C43 47 5 47 5 38 Z" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 10 C5 19 43 19 43 10" fill="none" stroke="#2857B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 20 C5 29 43 29 43 20" fill="none" stroke="#2857B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M5 30 C5 39 43 39 43 30" fill="none" stroke="#2857B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="12" cy="36" r="1.9" fill="#2857B4" stroke="none" stroke-width="1.6"/>
 </g>
-<path d="M911,345 V366 Q911,382 896,382 H172 Q155,382 155,366 V351" stroke="#425C72" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="5 4" marker-end="url(#tip)"/>
-<rect x="276" y="369" width="517" height="28" fill="#FFFFFF" rx="0" stroke="none" stroke-width="1"/>
-<text x="535" y="387" font-size="16" fill="#006C78" font-weight="700" text-anchor="middle">Reuse scoped definitions and recheck affected outputs</text>
+<g transform="translate(81 238) scale(0.92)">
+<rect x="3" y="6" width="42" height="36" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.4" rx="2"/>
+<rect x="4" y="7" width="40" height="8" fill="#2857B4" stroke="none" stroke-width="1.6" rx="0"/>
+<path d="M3 24 H45 M3 33 H45 M16 16 V41 M30 16 V41" fill="none" stroke="#2857B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(146 238) scale(0.92)">
+<path d="M8 3 H30 L41 14 V45 H8 Z" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 3 V14 H41 M15 21 H34 M15 29 H34 M15 37 H26" fill="none" stroke="#2857B4" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="39" y="301" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">DB</text>
+<text x="103" y="301" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">Table</text>
+<text x="168" y="301" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">File</text>
+<path d="M102 316 L102 360" fill="none" stroke="#2857B4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M102 365 L97 355 L107 355 Z" fill="#2857B4" stroke="#2857B4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(41 398) scale(1.09)">
+<g transform="translate(0 22) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#c7d3ec" stroke="#2857B4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0 11) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#e3e9f5" stroke="#2857B4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#FFFFFF" stroke="#2857B4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.25 -5.75 L71.25 17.25 L85.5 11.5 L28.5 -11.5 Z" fill="#98B9FF" stroke="#2857B4" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.25 -5.75 L70.25 17.25" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 5.75 L71 -17.25" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.5 -11.5 L84.5 11.5" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 11.5 L85 -11.5" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.75 -17.25 L98.75 5.75" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 17.25 L99 -5.75" fill="none" stroke="#2857B4" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="102" y="478" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#2857B4">Frozen snapshot</text>
+<text x="102" y="504" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Names, types, IDs</text>
+<path d="M166 398 H201 Q217 398 217 382 V281 Q217 265 233 265 H261" fill="none" stroke="#2857B4" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M268 265 L258 270 L258 260 Z" fill="#2857B4" stroke="#2857B4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 236 L329 227" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 236 L329 252" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 236 L329 278" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 236 L329 303" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 265 L329 227" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 265 L329 252" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 265 L329 278" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 265 L329 303" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 294 L329 227" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 294 L329 252" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 294 L329 278" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M279 294 L329 303" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 227 L379 247" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 227 L379 283" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 252 L379 247" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 252 L379 283" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 278 L379 247" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 278 L379 283" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 303 L379 247" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M329 303 L379 283" fill="none" stroke="#86A6D7" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="279" cy="236" r="7.5" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="279" cy="265" r="7.5" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="279" cy="294" r="7.5" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="329" cy="227" r="7.5" fill="#2857B4" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="329" cy="252" r="7.5" fill="#2857B4" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="329" cy="278" r="7.5" fill="#2857B4" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="329" cy="303" r="7.5" fill="#2857B4" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="379" cy="247" r="7.5" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.5"/>
+<circle cx="379" cy="283" r="7.5" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.5"/>
+<text x="332" y="333" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">Model or rules</text>
+<path d="M395 265 L475 265" fill="none" stroke="#12273E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M480 265 L470 270 L470 260 Z" fill="#12273E" stroke="#12273E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="442" y="250" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#12273E">plan</text>
+<path d="M510 238 H534 C554 238 544 265 568 265" fill="none" stroke="#006F69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="238" r="13" fill="#E0F4EE" stroke="#006F69" stroke-width="2"/>
+<text x="500" y="244" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">x</text>
+<path d="M510 292 H534 C554 292 544 265 568 265" fill="none" stroke="#006F69" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500" cy="292" r="13" fill="#E0F4EE" stroke="#006F69" stroke-width="2"/>
+<text x="500" y="298" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">y</text>
+<path d="M550 265 L566 265" fill="none" stroke="#006F69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M570 265 L562 269 L562 261 Z" fill="#006F69" stroke="#006F69" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="572" y="243" width="60" height="44" fill="#E0F4EE" stroke="#006F69" stroke-width="1.9" rx="7"/>
+<text x="602" y="272" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">Link</text>
+<path d="M633 265 L656 265" fill="none" stroke="#006F69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M660 265 L652 269 L652 261 Z" fill="#006F69" stroke="#006F69" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(663 244) scale(0.86)">
+<rect x="3" y="6" width="42" height="36" fill="#E0F4EE" stroke="#006F69" stroke-width="2.4" rx="2"/>
+<rect x="4" y="7" width="40" height="8" fill="#006F69" stroke="none" stroke-width="1.6" rx="0"/>
+<path d="M3 24 H45 M3 33 H45 M16 16 V41 M30 16 V41" fill="none" stroke="#006F69" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="585" y="333" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">Typed operators</text>
+<path d="M710 265 L764 265" fill="none" stroke="#12273E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M769 265 L759 270 L759 260 Z" fill="#12273E" stroke="#12273E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="735" y="250" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#12273E">rows</text>
+<rect x="775" y="223" width="152" height="35" fill="#E0F4EE" stroke="none" stroke-width="1" rx="5"/>
+<rect x="775" y="273" width="152" height="35" fill="#FFF0E4" stroke="none" stroke-width="1" rx="5"/>
+<g transform="translate(780 226) scale(0.58)">
+<circle cx="24" cy="24" r="18.5" fill="#FFFFFF" stroke="#006F69" stroke-width="2.6"/>
+<path d="M14 24 L21 31 L35 16" fill="none" stroke="#006F69" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(780 276) scale(0.58)">
+<path d="M8 24 H15 Q20 24 20 19 V14 Q20 8 26 8 H39 M20 19 V34 Q20 40 26 40 H39" fill="none" stroke="#AC451F" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="8" cy="24" r="5" fill="#FFFFFF" stroke="#AC451F" stroke-width="2.5"/>
+<circle cx="39" cy="8" r="5" fill="#FFFFFF" stroke="#AC451F" stroke-width="2.5"/>
+<circle cx="39" cy="40" r="5" fill="#FFFFFF" stroke="#AC451F" stroke-width="2.5"/>
+</g>
+<text x="816" y="247" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">Key match</text>
+<text x="816" y="297" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#AC451F">Role test</text>
+<text x="850" y="333" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#425871">Rows &amp; evidence</text>
+<path d="M927 240 H937 Q943 240 943 247 V282 Q943 290 937 290 H927" fill="none" stroke="#425871" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M943 265 H966 Q974 265 974 257 V120 Q974 110 984 110 H990" fill="none" stroke="#12273E" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M995 110 L987 114 L987 106 Z" fill="#12273E" stroke="#12273E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M974 265 L992 265" fill="none" stroke="#12273E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M997 265 L987 270 L987 260 Z" fill="#12273E" stroke="#12273E" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1000 83) scale(0.93)">
+<path d="M2 24 Q24 -6 46 24 Q24 54 2 24 Z" fill="#EEF2F6" stroke="#425871" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="24" cy="24" r="7" fill="#425871" stroke="none" stroke-width="1.6"/>
+<circle cx="27" cy="21" r="2.5" fill="#FFFFFF" stroke="none" stroke-width="1.6"/>
+</g>
+<text x="1054" y="99" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Workspace</text>
+<text x="1054" y="124" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">Candidate only</text>
+<path d="M1005 159 L1234 159" fill="none" stroke="#CCD7E0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="1005" y="199" font-family="Lato, Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Governed API</text>
+<rect x="1004" y="219" width="230" height="90" fill="#E0F4EE" stroke="none" stroke-width="1" rx="7"/>
+<g transform="translate(1016 233) scale(0.88)">
+<path d="M13 22 V14 C13 0 35 0 35 14 V22" fill="none" stroke="#006F69" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="20" width="36" height="24" fill="#FFFFFF" stroke="#006F69" stroke-width="2.6" rx="4"/>
+<circle cx="24" cy="30" r="3.1" fill="#006F69" stroke="none" stroke-width="1.6"/>
+<path d="M24 30 L24 36" fill="none" stroke="#006F69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="1069" y="253" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">Independent</text>
+<text x="1069" y="276" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">approval</text>
+<text x="1117" y="341" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Use, version &amp; digest</text>
+<path d="M1117 353 L1117 366" fill="none" stroke="#006F69" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1117 371 L1112 361 L1122 361 Z" fill="#006F69" stroke="#006F69" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(1034 397) scale(1.03)">
+<g transform="translate(0 22) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#bddad8" stroke="#006F69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0 11) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#deecec" stroke="#006F69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0 0) scale(1)">
+<path d="M0 0 L57 -23 L113 0 L56 23 Z" fill="#FFFFFF" stroke="#006F69" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.25 -5.75 L71.25 17.25 L85.5 11.5 L28.5 -11.5 Z" fill="#84DCC6" stroke="#006F69" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.25 -5.75 L70.25 17.25" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 5.75 L71 -17.25" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.5 -11.5 L84.5 11.5" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 11.5 L85 -11.5" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.75 -17.25 L98.75 5.75" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42 17.25 L99 -5.75" fill="none" stroke="#006F69" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(1163 383) scale(1.04)">
+<path d="M8 24 H15 Q20 24 20 19 V14 Q20 8 26 8 H39 M20 19 V34 Q20 40 26 40 H39" fill="none" stroke="#006F69" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="8" cy="24" r="5" fill="#E0F4EE" stroke="#006F69" stroke-width="2.5"/>
+<circle cx="39" cy="8" r="5" fill="#E0F4EE" stroke="#006F69" stroke-width="2.5"/>
+<circle cx="39" cy="40" r="5" fill="#E0F4EE" stroke="#006F69" stroke-width="2.5"/>
+</g>
+<text x="1117" y="479" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">Dataset &amp; lineage</text>
+<text x="1117" y="505" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Recipient-bound</text>
+<path d="M850 347 V370 Q850 382 838 382 H345 Q333 382 333 370 V355" fill="none" stroke="#AC451F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5"/>
+<path d="M333 348 L338 358 L328 358 Z" fill="#AC451F" stroke="#AC451F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="404" y="366" width="370" height="30" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<text x="590" y="388" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#AC451F">Resolve ambiguity, then revalidate</text>
+<rect x="233" y="412" width="725" height="102" fill="#F2F6FA" stroke="none" stroke-width="1" rx="7"/>
+<text x="317" y="452" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Discover</text>
+<text x="317" y="484" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Seek · Link</text>
+<path d="M397 432 L397 493" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="484" y="452" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Transform</text>
+<text x="484" y="484" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Clean · Fuse</text>
+<path d="M571 432 L571 493" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="683" y="452" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Analyze</text>
+<text x="683" y="484" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Query · Investigate</text>
+<path d="M793 432 L793 493" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="875" y="452" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">Produce</text>
+<text x="875" y="484" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="middle" fill="#12273E">Build · Curate</text>
+<path d="M1117 518 V527 Q1117 542 1102 542 H118 Q102 542 102 526 V522" fill="none" stroke="#2857B4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M102 516 L106.5 525 L97.5 525 Z" fill="#2857B4" stroke="#2857B4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="311" y="525" width="598" height="28" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<text x="610" y="548" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.8" font-weight="bold" font-style="normal" text-anchor="middle" fill="#2857B4">Recheck affected outputs after a source change</text>
 </svg>

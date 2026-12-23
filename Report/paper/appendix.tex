@@ -1,0 +1,63 @@
+\section{\bi{Accounting for shared transformations}{共用处理步骤对成绩的影响}}
+\label{app:budget}
+\bi{\tab{tab:audit} traces the two recorded comparisons to eight public answer sets and eleven databases. A public pull request can contain outputs for an unlisted method. The table links each set to the relevant submission and preserves separate model variants.}{\tab{tab:audit} 将比较追溯到八组公开答案和十一个数据库。作者提交的文件可以包含未获收录的版本，表中按具体配置标明状态，编号链接至原始提交。}
+
+\bi{Two decisions separate the BIRD numbers in the public release from those in \tab{tab:bird}. The released pair used an earlier database copy and applied a shared value lookup and normalization pass. We can vary either condition in the archived rechecks (\tab{tab:versions}). Both generators gain six correct answers on the frozen database before postprocessing. Under either database, normalization recovers a net 18 and 21 questions. All four rows retain the same 1,534 questions. The port uses two CHESS templates. It omits the full retrieval index, unit tests and repair loop.}{公开发行版 BIRD 对照采用较早的数据库副本，并对双方应用共用的查值与规范化步骤。\tab{tab:versions} 根据归档复核记录分开这两个因素。在清理前改用冻结评分库，两套生成器均多通过六题。无论使用哪份数据库，规范化分别净增 18 和 21 题。四行均保留 1,534 题。CHESS 迁移版使用两个模板，未复现其完整检索索引、单元测试与修复循环。}
+
+\begin{table}[!htb]\centering
+\caption{\textbf{\bi{Paired BIRD rechecks.}{BIRD 配对复核。}} \bi{Correct queries before and after the shared pass. Neither generator uses the pooled selector here.}{列出共用处理前后的正确题数。两种生成器均未使用后续汇集的候选池。}}
+\label{tab:versions}\dense
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llrr@{}}
+\toprule
+\bi{Database}{数据库} & \bi{Shared pass}{共用处理} & \VD & CHESS\\\midrule
+\bi{Earlier}{历史} & \bi{Off}{关闭} & 945 (61.60) & 997 (64.99)\\
+\bi{Earlier}{历史} & \bi{On}{启用} & 963 (62.78) & 1,018 (66.36)\\
+\bi{Frozen}{冻结} & \bi{Off}{关闭} & 951 (61.99) & 1,003 (65.38)\\
+\bi{Frozen}{冻结} & \bi{On}{启用} & 969 (63.17) & 1,024 (66.75)\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\bi{Request counts constrain only one component of computational cost. On the BIRD pair, each generator made 3,068 requests. CHESS used 79\% more input tokens. The 68.71 selection experiment draws on earlier generation, whose full cost cannot be assigned to that last pass. The DAB one-call arms share a request limit. They do not share a prompt or tool set.}{请求次数只约束计算开销的一部分。BIRD 双方各发出 3,068 次请求，CHESS 的输入词元多 79\%。68.71 的选择实验复用了更早的候选，不能只计算最后一轮的费用。DAB 的单请求对照限制了请求次数，提示内容和工具仍有差别。}
+
+\begin{table}[!htb]\centering
+\caption{\textbf{\bi{Archived DeepSeek Flash usage.}{DeepSeek Flash 历史用量。}} \bi{Tokens in thousands, costs in CNY by run. Excludes development, replays and local computation.}{输入与输出单位为千词元，金额为该次实验的人民币记账值，不含研发、复算或本地计算成本。}}
+\label{tab:meter}\dense
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+\bi{Configuration}{配置} & \bi{Calls}{请求} & \bi{In}{输入} & \bi{Out}{输出} & \bi{CNY}{元}\\
+\midrule
+KGI / RDF\_llm & 3 & 60.2 & 2.1 & 0.28\\
+KGI / \VD & 3 & 60.5 & 1.9 & 0.28\\
+\midrule
+BIRD / CHESS & 3,068 & 5,536.1 & 1,006.5 & 42.02\\
+BIRD / \VD & 3,068 & 3,097.0 & 597.8 & 25.87\\
+\midrule
+DAB / Phoenix & 270 & 676.9 & 31.6 & 3.48\\
+DAB / \bi{one call}{单请求} & 270 & 729.6 & 37.0 & 3.78\\
+DAB / \bi{reviewed}{主报告} & 520 & 1,025.3 & 40.1 & 5.26\\
+DAB / \bi{later}{后续版本} & 518 & 1,030.9 & 39.9 & 5.28\\
+\midrule
+ELT / \VD & 402 & 2,207.1 & 163.1 & 11.84\\
+\bottomrule
+\end{tabular*}
+\end{table}
+
+\section{\bi{Additional engineering evidence}{其他工程实验的覆盖范围}}
+\label{app:scope}
+\boldlead{Spider 2.0 DBT~\cite{spider}.}
+\bi{A Flash comparison with a port of SignalPilot's project scanner yielded 16/59 and 12/59. Only our method passed five tasks and only the control passed one. Nine of 68 tasks lacked a complete pair due to input, alias or timeout issues. Counting all nine as failures yields 16/68.}{在同一 Flash 服务上，我们与 SignalPilot 项目扫描迁移版分别通过 16/59 和 12/59。仅本方法通过五项，仅对照通过一项。另有九项因输入、别名或超时未形成配对，全部计为失败则为 16/68。}
+
+\boldlead{data-eng-bench~\cite{eng}.}
+\bi{On 15 of 103 tasks, eleven builds succeeded and three passed the final checks. Published Jitto Build and data-agent runs passed 32/45 and 29/45 on those tasks with three trials each. Our one trial per task falls short of the submission protocol.}{103 项中试跑 15 项，构建成功 11 项，最终通过三项。Jitto Build 和 data-agent 的公开记录在相同题目上分别通过 32/45 和 29/45。它们每题三次，我们每题一次，未达到正式提交要求。}
+
+\boldlead{TPC-DI~\cite{tpc}.}
+\bi{At scale factor five, the local audit passed 128/130 checks against 129/130 for a DuckRun port. Customer tier alerts and trade-date batches account for our two failures. The run lacks qualification and compliant timing. It carries no official throughput claim.}{规模因子为五时，本地核验通过 128/130，DuckRun 迁移版为 129/130。两项失败涉及客户等级告警和交易日期所属批次。缺少资格验证和合规计时，不能报告官方吞吐量。}
+
+\boldlead{DataGovBench~\cite{gov}.}
+\bi{We could not obtain a matching task archive, references and judge for the 100 operators and 50 workflows in v2. The authors report GPT-5 DataGovAgent ATS of 55.47 and 54.91. Our system has no score on this benchmark.}{未获得与论文第二版 100 个算子任务、50 个工作流任务匹配的题包、参考输出和评分器。作者报告 GPT-5 DataGovAgent 的 ATS 分别为 55.47 与 54.91。本文系统没有这项分数。}
+
+\ifzh\else\clearpage\balance\fi
+\section{\bi{Availability and verification}{数据与复算说明}}
+\label{app:artifacts}
+\bi{The accompanying source contains aggregate counts, source identifiers, checksums and the paper figures. Running \texttt{python -m vera\_data standings} from the source root recomputes the two relative placements. The script \texttt{Report/paper/recalculate.py} checks the remaining tables, paired counts and role diagnostics without model access. The role tests require the public trip files, zone lookup and BIRD football database. R19.34 and R47 identify the archived DAB and BIRD results. The release excludes credentials, private traces, benchmark answers and restricted source data. Reported scores from archived builds are not new model runs.}{配套源码含聚合计数、来源标识、校验摘要和图件。在源码根目录执行 \texttt{python -m vera\_data standings} 可复算两项相对位置。脚本 \texttt{Report/paper/recalculate.py} 离线核对其他表格、配对计数与角色诊断。原始角色实验需要出租车记录、分区目录和 BIRD 足球库。DAB 与 BIRD 的档案标识分别为 R19.34 和 R47。公开材料不含凭据、私有轨迹、基准答案及受限原始数据。历史模型实验的复算不计作新一轮推理。}

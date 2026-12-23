@@ -1,0 +1,615 @@
+{
+  "bird": {
+    "by_db": {
+      "california_schools": [
+        89,
+        0,
+        28,
+        31,
+        32,
+        26,
+        22,
+        10,
+        6,
+        51
+      ],
+      "card_games": [
+        191,
+        191,
+        113,
+        121,
+        121,
+        116,
+        107,
+        14,
+        6,
+        64
+      ],
+      "codebase_community": [
+        186,
+        186,
+        130,
+        129,
+        145,
+        130,
+        122,
+        23,
+        8,
+        33
+      ],
+      "debit_card_specializing": [
+        64,
+        64,
+        42,
+        48,
+        42,
+        31,
+        35,
+        7,
+        7,
+        15
+      ],
+      "european_football_2": [
+        129,
+        0,
+        94,
+        87,
+        99,
+        78,
+        88,
+        11,
+        6,
+        24
+      ],
+      "financial": [
+        106,
+        106,
+        27,
+        28,
+        27,
+        14,
+        19,
+        8,
+        8,
+        71
+      ],
+      "formula_1": [
+        174,
+        0,
+        100,
+        116,
+        113,
+        100,
+        94,
+        19,
+        6,
+        55
+      ],
+      "student_club": [
+        158,
+        158,
+        130,
+        131,
+        135,
+        109,
+        125,
+        10,
+        5,
+        18
+      ],
+      "superhero": [
+        129,
+        129,
+        111,
+        109,
+        108,
+        109,
+        104,
+        4,
+        7,
+        14
+      ],
+      "thrombosis_prediction": [
+        163,
+        0,
+        89,
+        107,
+        97,
+        91,
+        80,
+        17,
+        9,
+        57
+      ],
+      "toxicology": [
+        145,
+        0,
+        87,
+        96,
+        88,
+        93,
+        74,
+        14,
+        13,
+        44
+      ]
+    },
+    "fields": [
+      "n",
+      "identical_n",
+      "nexus",
+      "chess",
+      "askdata",
+      "schemagate",
+      "both_ask_nexus",
+      "only_ask",
+      "only_nexus",
+      "neither_ask_nexus"
+    ],
+    "provenance": [
+      "5a451cb0ee0b0379d913b68e559638541be0da2e38c5dfcf444582f3756730fc",
+      "838045e2654eb8e3b2e1347bf1147a8812a2cc48baf7b2f0d1183cecba4692de",
+      "5cfb2e17d91fe433064c7b07d080d86184e193b1352e7988879b302ffc4abaf4"
+    ],
+    "rechecks": {
+      "chess": {
+        "legacy_db_official_ex": 997,
+        "official_ex": 1003
+      },
+      "chess_shared_historical": {
+        "legacy_db_official_ex": 1018,
+        "official_ex": 1024
+      },
+      "nexus": {
+        "legacy_db_official_ex": 945,
+        "official_ex": 951
+      },
+      "nexus_shared_historical": {
+        "legacy_db_official_ex": 963,
+        "official_ex": 969
+      }
+    }
+  },
+  "dab": [
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          18
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "da3eaeb5def500f5675618eea81a2cf2a88689e78012c17033fe2ae6e8fade4a",
+      "method": "DataGallery + semantic layer",
+      "number": 122
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          14
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "942dc32f74cff3ddb896b8988eb54fbbac654e3f016e565c281b3906cd7634fc",
+      "method": "Phoenix-CLI tuned v9",
+      "number": 134
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          12
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "d3843be52aeeabdef98fe1a3f9cefb2a4e54c7bd93540468ce89878bd5f67641",
+      "method": "Scout v2 (OceanBase Lab)",
+      "number": 128
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          11
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "d8c737e5557fc68465cc01664a324703e909415fc897cc6ca5e86bb9cf897d92",
+      "method": "DUO v2",
+      "number": 139
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          19
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "c39f0519f63bc6306aae3ed83f195dca309bffe1c5990ba8c877b561c5fc4829",
+      "method": "DUO v3",
+      "number": 142
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          20
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          15
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          19
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          65
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "363256d384f16cff39ff78e19b6b2ebb183bdd17c68ad1d35d78ca43407ddfbb",
+      "method": "DataSwarm GLM-5.3",
+      "number": 145
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          9
+        ],
+        "GITHUB_REPOS": [
+          20,
+          15
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          10
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          10
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          56
+        ],
+        "googlelocal": [
+          20,
+          20
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "202cd46fe4ebaa2afac111265580e4f1bb63d27ffea1510c7bad80e837c703db",
+      "method": "PromptQL Claude Fable 5.2",
+      "number": 146
+    },
+    {
+      "by_dataset": {
+        "DEPS_DEV_V1": [
+          10,
+          10
+        ],
+        "GITHUB_REPOS": [
+          20,
+          15
+        ],
+        "PANCANCER_ATLAS": [
+          15,
+          10
+        ],
+        "PATENTS": [
+          15,
+          15
+        ],
+        "agnews": [
+          20,
+          8
+        ],
+        "bookreview": [
+          15,
+          15
+        ],
+        "crmarenapro": [
+          65,
+          53
+        ],
+        "googlelocal": [
+          20,
+          15
+        ],
+        "music_brainz_20k": [
+          15,
+          15
+        ],
+        "stockindex": [
+          15,
+          15
+        ],
+        "stockmarket": [
+          25,
+          25
+        ],
+        "yelp": [
+          35,
+          35
+        ]
+      },
+      "input_sha256": "be47497bd9ddf531ac70d9aaf82b27a594d072a5c8328f64a11bf7781ff6a6b3",
+      "method": "PromptQL GPT-6.2 Astra",
+      "number": 146
+    }
+  ]
+}

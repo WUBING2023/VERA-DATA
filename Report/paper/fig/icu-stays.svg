@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="350" viewBox="0 0 1240 350" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Lab records in the first day of a unit stay</title><desc id="figure-desc">Left: schematic, not patient records. Right: three rules for counting unit stays with at least one qualifying laboratory row in the eICU-CRD Demo.</desc>
+<rect x="0" y="0" width="1240" height="350" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<text x="4" y="28" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">a</text>
+<text x="40" y="28" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Two stays in one admission</text>
+<text x="611" y="28" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">b</text>
+<text x="647" y="28" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Stays with a recorded draw</text>
+<text x="1234" y="28" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="normal" font-style="normal" text-anchor="end" fill="#425871">eICU  ·  n = 2,508</text>
+<path d="M4 43 L578 43" fill="none" stroke="#12273E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M611 43 L1236 43" fill="none" stroke="#12273E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="76" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="start" fill="#425871">Illustration</text>
+<text x="568" y="76" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#425871">Hours from each unit entry</text>
+<path d="M117 114 L117 277" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="117" y="105" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">0</text>
+<path d="M261 114 L261 277" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="261" y="105" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">8</text>
+<path d="M405 114 L405 277" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="405" y="105" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">16</text>
+<path d="M549 114 L549 277" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="549" y="105" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">24</text>
+<text x="6" y="168" font-family="Lato, Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Stay A</text>
+<path d="M117 162 L549 162" fill="none" stroke="#CCD7E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="153" width="432" height="18" fill="#E0F4EE" stroke="none" stroke-width="1.6" rx="0"/>
+<path d="M117 162 L549 162" fill="none" stroke="#006F69" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M549 150 L549 174" fill="none" stroke="#006F69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="6" y="247" font-family="Lato, Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Stay B</text>
+<path d="M117 241 L549 241" fill="none" stroke="#CCD7E0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="117" y="232" width="144" height="18" fill="#E0F4EE" stroke="none" stroke-width="1.6" rx="0"/>
+<path d="M117 241 L261 241" fill="none" stroke="#006F69" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261 229 L261 253" fill="none" stroke="#006F69" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="225" cy="162" r="8.5" fill="#006F69" stroke="#FFFFFF" stroke-width="2"/>
+<text x="225" y="140" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">Draw at 6 h</text>
+<text x="549" y="140" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="end" fill="#425871">24 h limit</text>
+<text x="261" y="218" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" font-style="normal" text-anchor="middle" fill="#006F69">Exit at 8 h</text>
+<path d="M362 234 L376 248" fill="none" stroke="#AC451F" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M362 248 L376 234" fill="none" stroke="#AC451F" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="384" y="248" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#AC451F">Draw at 14 h</text>
+<rect x="4" y="296" width="572" height="48" fill="#EEF2F6" stroke="none" stroke-width="1.6" rx="5"/>
+<text x="17" y="327" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">A qualifies. The draw in B falls after exit.</text>
+<text x="613" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="start" fill="#425871">Counting rule</text>
+<text x="881" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">Stays</text>
+<text x="1234" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">Share</text>
+<path d="M923 106 L923 273" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="923" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">90</text>
+<path d="M991 106 L991 273" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="991" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">92</text>
+<path d="M1059 106 L1059 273" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="1059" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">94</text>
+<path d="M1127 106 L1127 273" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="1127" y="83" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.7" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">96</text>
+<text x="613" y="140" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20.7" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">By stay, before exit</text>
+<text x="881" y="140" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.3" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">2,284</text>
+<path d="M923 133 L1127 133" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M959.33 133 L959.33 263" fill="none" stroke="#006F69" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M950.3317384370016 133 L959.3317384370016 124 L968.3317384370016 133 L959.3317384370016 142 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1234" y="140" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.8" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">91.07%</text>
+<text x="613" y="200" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20.7" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Ignore early exit</text>
+<text x="881" y="200" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.3" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">2,343</text>
+<path d="M923 193 L1127 193" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M959.33 193 L1039.32 193" fill="none" stroke="#AC451F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1039.32" cy="193" r="7" fill="#FFFFFF" stroke="#AC451F" stroke-width="3.2"/>
+<text x="1234" y="200" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.8" font-weight="bold" font-style="normal" text-anchor="end" fill="#AC451F">93.42%</text>
+<text x="613" y="260" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20.7" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Pool by admission</text>
+<text x="881" y="260" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.3" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">2,385</text>
+<path d="M923 253 L1127 253" fill="none" stroke="#CCD7E0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M959.33 253 L1096.25 253" fill="none" stroke="#AC451F" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1096.25" cy="253" r="7" fill="#FFFFFF" stroke="#AC451F" stroke-width="3.2"/>
+<text x="1234" y="260" font-family="Lato, Arial, Helvetica, sans-serif" font-size="21.8" font-weight="bold" font-style="normal" text-anchor="end" fill="#AC451F">95.10%</text>
+<rect x="611" y="296" width="625" height="48" fill="#E0F4EE" stroke="none" stroke-width="1.6" rx="5"/>
+<text x="624" y="327" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20.5" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">Pooling adds 101 stays across 97 admissions.</text>
+</svg>

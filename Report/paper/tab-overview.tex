@@ -1,0 +1,20 @@
+\begin{table*}[!t]\centering
+\caption{\textbf{\bi{Eight studies, their scoring units and reference conditions.}{八项研究的计分单位与参照条件。}}
+\bi{Results are local or archival. The final column identifies a material difference in the comparison, not a confidence rating. Percentages are used except for Pearson $r$. The two public score lists appear first.}{分数来自本地实验或冻结档案。末列说明影响可比性的关键条件。除相关系数 $r$ 外，单位均为百分数。前两项有可定位的公开成绩列表。}}
+\label{tab:overview}\dense
+\begin{tabularx}{\linewidth}{@{}l l r >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{.259\linewidth}@{}}
+\toprule
+\bi{Benchmark}{基准} & \bi{Measure and scope}{指标与范围} & \VD & \bi{Reference value}{参照系统与分数} & \bi{Interpretation}{比较边界}\\
+\midrule
+DataAgentBench & \bi{Pass@1, $54\times5$}{分层 Pass@1，$54\times5$} & \our{98.33} & DataGallery + SL 99.17 & \bi{Tuned, public answers rescored}{调优条件，公开答案复算}\\
+BIRD-SQL & \bi{EX, 1,534 Dev}{执行准确率，1,534 题} & \our{68.71} & RS 72.69 (New Dev) & \bi{Reused SQL, no Test run}{复用候选，无隐藏集成绩}\\
+\midrule
+MaDI-Bench & \bi{Strict, 20 tasks}{严格融合，20 项} & 84.38 & Claude Code P4 79.15 & \bi{Upstream artifacts reused}{复用部分上游产物}\\
+AutoDCWorkflow & \bi{Answer F1, 142}{答案 F1，142 项} & 77.14 & \bi{Gemma 2 27B, 62.56}{Gemma 2 27B，62.56} & \bi{Paper, different method}{论文原值，方法不同}\\
+KGI-Bench & \bi{RDF F1, batch 3}{RDF 事实 F1，第 3 批} & 93.92 & RDF\_llm 90.18 & \bi{Matched model service}{同服务，各调用 3 次}\\
+LakeBench & \bi{P@10, 3,171}{P@10，3,171 列} & 44.22 & \bi{DeepJoin+, 41.97}{增强 DeepJoin，41.97} & \bi{Same filters and verifier}{共用筛选与验证规则}\\
+ELT-Bench++ & \bi{Tables, 202}{目标表通过率，202 张} & 41.09 & OpenHands SDK 35.64 & \bi{Local transformation step}{本地转换，非云仓全流程}\\
+DataPrep-Bench & \bi{$r$, $3\times3$ cells}{$r$，$3\times3$ 组} & .7963 & \bi{Local DAS, .7906}{本地 DAS，.7906} & \bi{Three of six domains}{仅含六个领域中的三个}\\
+\bottomrule
+\end{tabularx}
+\end{table*}

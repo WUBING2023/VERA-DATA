@@ -1,0 +1,15 @@
+\begin{table}[!t]\centering
+\caption{\textbf{\bi{Cleaning outcomes (\%).}{清洗结果（\%）。}} \bi{The first two rows are the strongest published workflows on at least one metric (Table 7 in~\cite{auto}). Both local policies used public feedback.}{前两行为论文表 7 中至少在一项指标上最好的工作流~\cite{auto}。本地两种策略均使用过公开反馈。}}
+\label{tab:clean}\dense
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\bi{Workflow}{工作流} & \bi{Answer F1}{答案 F1} & \bi{Column}{列值比} & \bi{Flow F1}{操作 F1}\\
+\midrule
+Gemma 2 9B & 34.79 & 65.75 & 66.40\\
+Gemma 2 27B & 62.56 & 79.00 & 64.56\\
+\midrule
+\bi{Broad edits}{广泛清洗} & \our{77.14} & 90.84 & 75.56\\
+\bi{Dependencies only}{限于依赖列} & \our{77.14} & 90.84 & 74.61\\
+\bottomrule
+\end{tabular*}
+\end{table}

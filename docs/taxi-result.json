@@ -34,6 +34,20 @@
     "Staten Island",
     "Unknown"
   ],
+  "role_impact": {
+    "zone_id": {
+      "n": 2964624,
+      "rows_changed": 2803858,
+      "joint_mass": 679122,
+      "marginal_mass": 418733
+    },
+    "borough": {
+      "n": 2964624,
+      "rows_changed": 381159,
+      "joint_mass": 190271,
+      "marginal_mass": 126141
+    }
+  },
   "by_pickup_then_dropoff": [
     [
       2596,

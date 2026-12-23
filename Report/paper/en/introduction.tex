@@ -1,0 +1,20 @@
+\section{Introduction}
+A central problem in data integration is deciding which interpretation of a relation a computation may rely on. Linkage algorithms can establish that a value identifies a record. They often have much less evidence about the capacity in which that record participates in a transaction. When several attributes refer to the same key space, the distinction survives neither a referential-integrity test nor a comparison of row counts.
+
+Language models extend the set of interpretations a system can propose. A planner can infer candidate roles from a request, inspect a schema, generate a transformation and revise it after execution. Each of these steps increases the number of executable plans that an evaluator must distinguish. Some plans agree on the final answer and disagree on the records from which that answer was derived. An asset reused for a second question can expose a difference that had no effect on the first.
+
+\boldlead{Scope of the problem.}
+Consider two mappings $f$ and $g$ from a versioned relation $S$ into a target table with a declared observational unit. A consumer sees a projection or aggregation $h$. Evaluation of the observable $h(f(S))$ cannot tell the mappings apart whenever
+\begin{equation}
+ h(f(S)) = h(g(S)), \quad f(S) \ne g(S).
+ \label{eq:observed}
+\end{equation}
+A stronger test can exhibit a disagreement. Selecting the intended meaning may still require a declaration from a source or a decision about the definition of a variable. Separately, validating the computation gives no indication of who may receive it.
+
+\boldlead{Prior work.}
+Data Civilizer 2.0 supports interactive preparation workflows~\cite{civilizer}. HoloClean combines constraints and external information in probabilistic repairs~\cite{holo}. LOTUS formalizes semantic operations and optimizes their execution under accuracy requirements~\cite{lotus}. In text-to-SQL, CHESS uses retrieval, candidate generation and tests to narrow the space of programs~\cite{chess}. These approaches offer useful mechanisms for proposing, composing or filtering operations. Our question is what evidence remains available to distinguish accepted plans once a particular computation has succeeded.
+
+\boldlead{Contributions.}
+First, we describe an implemented architecture that records access scope, source versions, field roles and the checks used to release a derived table. It supports local, read-only analysis and a separate service for governed delivery. Second, we derive a diagnostic for two roles sharing a reference domain. It measures the disagreement that is lost under aggregation and controls for the group sizes when testing whether context recovers evidence. Third, we evaluate the system using eight benchmarks and interventions on three public sources. We connect the experimental results to a specific choice of scoring unit, cost and comparator, and identify cases where apparent advantages do not survive a different test.
+
+\input{fig-system}

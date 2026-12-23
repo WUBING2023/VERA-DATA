@@ -24,16 +24,16 @@
 <main id="intro">
   <div class="wrap hero">
     <div>
-      <div class="label"><span class="dot"></span> Research software &nbsp; / &nbsp; v0.10.0</div>
+      <div class="label"><span class="dot"></span> Research edition &nbsp; / &nbsp; 23 Dec 2026</div>
       <h1>VERA-DATA</h1>
       <p class="lead">Build datasets you can<br> <em>trace and verify.</em></p>
       <p>Which records belong together? Nexus connects data across systems, checks what each field means and tracks every released result back to its sources.</p>
       <div class="actions">
-        <a class="primary" href="https://github.com/WUBING2023/VERA-DATA/blob/main/Report/VERA-DATA-v0.10.0.pdf">Technical report ↗</a>
+        <a class="primary" href="../Report/VERA-DATA-Research-20261223.pdf">Technical report ↗</a>
         <a href="#case">Explore the case ↓</a>
       </div>
       <a class="chinese" lang="zh-CN" href="https://github.com/WUBING2023/VERA-DATA/blob/main/README.zh-CN.md">中文介绍</a>
-      <a class="chinese" lang="zh-CN" href="https://github.com/WUBING2023/VERA-DATA/blob/main/Report/VERA-DATA-v0.10.0-zh.pdf">中文技术报告 ↗</a>
+      <a class="chinese" lang="zh-CN" href="../Report/VERA-DATA-Research-20261223-zh.pdf">中文技术报告 ↗</a>
     </div>
     <figure class="weave">
       <div class="label">Fig. 1 &nbsp; / &nbsp; Source lineage<span> NEXUS</span></div>
@@ -49,15 +49,31 @@
       <article><h3>02 &nbsp; Test the links</h3><p>A plan can combine key discovery, normalization and grouping. If two plausible links assign a batch to different factories, the owner can review the choice.</p></article>
       <article><h3>03 &nbsp; Verify the release</h3><p>Nexus checks totals, individual values and source versions. In a governed deployment, a separate approver authorizes a specific version for a recipient and purpose.</p></article>
     </div>
+    <figure class="method-figure">
+      <picture>
+        <source media="(max-width: 760px)" srcset="../docs/figures/engine-mobile-en.svg">
+        <img src="../docs/figures/engine-en.svg" alt="Permitted inputs feed planning, execution and verification. Local candidates and approved releases take separate paths.">
+      </picture>
+      <figcaption>Source versions and field roles travel with the plan. A separate decision controls release.</figcaption>
+    </figure>
     <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/engine.md">Architecture and execution modes ↗</a>
   </section>
   <section id="studies" class="wrap">
     <div class="label">02 &nbsp; / &nbsp; Research results</div>
-    <h2>Eight operations, eight comparisons.</h2>
-    <p>Open a row to inspect the population, reference implementation and adapter. The studies span research builds and include development on public tasks. Each row has its own evaluation conditions. These results carry no official ranking.</p>
+    <h2>Where do the results stand?</h2>
+    <p>Two public score lists provide context for local research runs. We checked the score lists on 23 December 2026. Neither local result is officially ranked.</p>
+    <div class="contexts" id="contexts"></div>
+    <h3>Eight studies</h3>
+    <p>Expand a result for its scope and reference. Switch the first two rows to review the earlier request-budget experiments. The other six studies keep their original protocols.</p>
+    <div class="switcher" role="group" aria-label="Comparison for DataAgentBench and BIRD">
+      <button type="button" data-arm="report" aria-pressed="true">Report references</button>
+      <button type="button" data-arm="control" aria-pressed="false">Budget controls</button>
+    </div>
+    <p class="note" id="viewnote" aria-live="polite"></p>
     <div id="results"><noscript>See the complete results in the evaluation guide below.</noscript></div>
-    <p class="note">Differences use unrounded values. The gap is in percentage points (pp) except for Pearson r. The agent’s workspace tools and the research adapters have separate entry points.</p>
-    <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/evaluation.md">Scoring and submission limits ↗</a>
+    <p class="note">Public gaps use the displayed precision. Other gaps use unrounded scores. Differences are in percentage points (pp), except for Pearson r.</p>
+    <a class="link" href="../docs/report-results.csv" download>Download all eight comparisons (CSV) ↓</a>
+    <a class="link" href="../Report/VERA-DATA-Research-20261223.pdf#page=5">Scoring and submission limits ↗</a>
   </section>
   <div class="band">
     <section id="case" class="wrap">
@@ -82,7 +98,7 @@
       <noscript>Queens to Manhattan recorded 150,203 trips. The reverse direction recorded 76,535.</noscript>
       <p class="note">The original run used a fixed plan with mapping review and zero model calls. An independent reader checked 8,893,872 cells and found zero mismatched trips. The swapped view is a counterfactual computed from aggregates. No trip records are loaded here.</p>
       <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/taxi.md">Reproduce the field check ↗</a>
-      <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/taxi-result.json">View the recorded counts ↗</a>
+      <a class="link" href="../docs/taxi-result.json">View the recorded counts ↗</a>
     </section>
   </div>
   <section class="wrap" id="start">
@@ -90,15 +106,15 @@
     <h2>Try it on your machine.</h2>
     <div class="start">
       <div>
-        <p>Use Python 3.11+ in a fresh virtual environment. The first Python command recalculates all eight comparisons offline. After installation, the synthetic visit example checks seven values without a model or API key.</p>
+        <p>Use the source accompanying this report with Python 3.11+. Recalculate the scores offline, then install to check a synthetic example and the taxi aggregates. The earlier v0.10.0 release predates these research commands.</p>
         <a class="link" href="https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0">Download v0.10.0 ↗</a>
         <a class="link" href="https://github.com/WUBING2023/VERA-DATA/blob/main/docs/reproduction.md">Installation and tests ↗</a>
       </div>
-      <pre tabindex="0"><code>git clone --branch v0.10.0 https://github.com/WUBING2023/VERA-DATA.git
-cd VERA-DATA
-python -m vera_data scores
+      <pre tabindex="0"><code>python -m vera_data standings
+python Report/paper/recalculate.py
 python -m pip install .
-python -m vera_data demo</code></pre>
+python -m vera_data demo
+python -m vera_data roles examples/tlc-borough-pairs.csv --left pickup --right dropoff --count trips</code></pre>
     </div>
   </section>
 </main>

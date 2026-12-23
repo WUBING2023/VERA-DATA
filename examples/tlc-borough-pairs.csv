@@ -1,0 +1,61 @@
+pickup,dropoff,trips
+Bronx,Bronx,2596
+Bronx,Brooklyn,636
+Bronx,EWR,3
+Bronx,Manhattan,3032
+Bronx,N/A,35
+Bronx,Queens,590
+Bronx,Staten Island,1
+Bronx,Unknown,12
+Brooklyn,Bronx,603
+Brooklyn,Brooklyn,13126
+Brooklyn,EWR,32
+Brooklyn,Manhattan,8219
+Brooklyn,N/A,67
+Brooklyn,Queens,3124
+Brooklyn,Staten Island,29
+Brooklyn,Unknown,58
+EWR,EWR,263
+EWR,Manhattan,4
+EWR,N/A,13
+EWR,Queens,1
+EWR,Staten Island,1
+EWR,Unknown,13
+Manhattan,Bronx,8262
+Manhattan,Brooklyn,52145
+Manhattan,EWR,6462
+Manhattan,Manhattan,2492571
+Manhattan,N/A,2848
+Manhattan,Queens,76535
+Manhattan,Staten Island,240
+Manhattan,Unknown,7885
+N/A,Bronx,27
+N/A,Brooklyn,88
+N/A,EWR,57
+N/A,Manhattan,127
+N/A,N/A,1144
+N/A,Queens,167
+N/A,Staten Island,7
+N/A,Unknown,41
+Queens,Bronx,6237
+Queens,Brooklyn,41086
+Queens,EWR,344
+Queens,Manhattan,150203
+Queens,N/A,7849
+Queens,Queens,66343
+Queens,Staten Island,340
+Queens,Unknown,726
+Staten Island,Bronx,1
+Staten Island,Brooklyn,18
+Staten Island,EWR,2
+Staten Island,Manhattan,5
+Staten Island,N/A,3
+Staten Island,Queens,2
+Staten Island,Staten Island,41
+Unknown,Bronx,25
+Unknown,Brooklyn,119
+Unknown,EWR,13
+Unknown,Manhattan,2589
+Unknown,N/A,8
+Unknown,Queens,225
+Unknown,Unknown,7381
