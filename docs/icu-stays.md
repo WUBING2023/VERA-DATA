@@ -1,6 +1,6 @@
 # Lab records by unit stay · 入科首日检验归属
 
-[中文报告 · 第 9 页](../Report/VERA-DATA-Research-20261223-zh.pdf#page=9) · [English paper · p. 10](../Report/VERA-DATA-Research-20261223.pdf#page=10) · [Source](../examples/icu_stays.py) · [Aggregate receipt](icu-stays.json) · [Figure 7](../Report/paper/fig/icu-stays.svg)
+[中文报告 · 第 9 页](../Report/VERA-DATA-Research-20261223-zh.pdf) · [English paper · p. 10](../Report/VERA-DATA-Research-20261223.pdf) · [Source](../examples/icu_stays.py) · [Aggregate receipt](icu-stays.json) · [Figure 7](../Report/paper/fig/icu-stays.svg)
 
 在 2,508 次可评价的入住中，2,284 次在入科后 24 小时内、且出科前有采样记录，占 91.07%。这是公开样本在指定口径下的记录覆盖率，不能用来评价医疗质量。按整次住院共享记录会多计 101 次，忽略提前出科会多计 59 次。这两项对照有 30 次重叠。左图为口径示意，右图为实测汇总。该实验与原规模验证使用同一批检验记录，不增加基准数量或已处理数据规模。
 
