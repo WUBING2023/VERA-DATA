@@ -22,6 +22,7 @@ sys.path.insert(0, str(ROOT))
 from vera_data import scores, standings
 
 PINS = {
+    "icu-stays.json": "762e4f591d6d6f8618a9fa4f3f170b2b30ba722286aa3732abd69313b0c5626c",
     "fixture-roles.json": "b69e335684eda91c9f0b116389e40115972410bd5bb5ce58ed298e85b141ccd6",
     "decision-flows.json": "6e1eca393fcb61b8026d68c3382b614d2855911c4288df68f20f836b689d4478",
     "paired.json": "5b1024ffa25bf004f270068664894e99edd46c5ff329baec702dbb47fdaf1cef",
@@ -314,6 +315,32 @@ def fixture(data):
                 goal_cells=[data["home_goal_cells_changed"], data["league_team_seasons"]])
 
 
+def icu(d):
+    """Check counts on the same unit-stay denominator. No record data required."""
+    n = d["eligible"]
+    observed = d["stays_with_record"]
+    a, b = d["without_exit_excess"], d["pooled_excess"]
+    ex, check = d["excluded_rows"], d["audit"]
+    require(n == d["independently_checked_stays"] and 0 < n <= d["stays"], "unit roster")
+    require(0 < d["multi_admissions"] <= d["admissions"] <= n and
+            d["admissions"] - d["multi_admissions"] == n-d["stays_in_multi"], "admissions")
+    require(0 <= d["affected_admissions"] <= b <= d["stays_in_multi"] and
+            0 <= d["common_excess"] <= min(a, b) and observed+a+b-d["common_excess"] <= n,
+            "overlap in stay flags")
+    require(observed+a == d["without_exit_stays"] and observed+b == d["pooled_stays"] and
+            0 <= d["stays_without_lab"] <= n-observed, "counterfactual stay totals")
+    require(sum(ex.values())+d["in_window_rows"] == d["lab_rows"] == check["lineage_rows"] and
+            d["checked_cells"] == 5*d["lab_rows"] and d["in_window_rows"] >= observed,
+            "lab audit")
+    require(check["replay_matches"] and check["metadata_and_payload_hashes_checked"] and
+            check["model_calls"] == 0 and check["state"] == "released" and
+            check["denied"] == {name:403 for name in ("before_approval","requester_approval",
+                                                      "other_reader","other_purpose")}, "local approvals")
+    return {**d, "no_record": n-observed, "zero_duration": d["stays"]-n,
+            "percent": [100*k/n for k in (observed, observed+a, observed+b)],
+            "overcounts_pp": [100*a/n, 100*b/n]}
+
+
 def run():
     sp = read(HERE/"supplement.json")
     paired = read(HERE/"paired.json")
@@ -349,6 +376,7 @@ def run():
                 scripted_negative=sum(sp["scripted_facts"]["withheld"]),
                 first_attempts=list(map(sum, zip(*fresh.values()))), roles=roles,
                 soccer=fixture(read(ROOT/"docs/fixture-roles.json")),
+                icu=icu(read(ROOT/"docs/icu-stays.json")),
                 input_rows=sum(r["n"] for r in roles), historical_token_and_micro_cny=sp["budget"])
 
 
@@ -372,6 +400,9 @@ def main():
     print("AutoDC: extra exact cells:", result["auto"]["net_exact_cells"])
     print("KGI: higher fact / entity F1:", *[v["higher"] for v in result["kgi"].values()])
     print("ELT: pipeline passes (single / multi):", result["elt"]["single"], result["elt"]["multiple"])
+    d = result["icu"]
+    print("eICU: unit stays with draws / eligible:", d["stays_with_record"], "/", d["eligible"],
+          "| added flags ignoring exit / pooling:", d["without_exit_excess"], "/", d["pooled_excess"])
     print("Soccer: matches, excess over round-size control (pp):", result["soccer"]["n"], result["soccer"]["excess_pp"])
     print("TLC: trips in two files:", result["input_rows"], "| separate fixed-plan rows:", result["fixed_plans"])
 

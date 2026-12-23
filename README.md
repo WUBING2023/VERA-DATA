@@ -82,7 +82,7 @@ nexus-local open
 
 ## Benchmark comparisons
 
-[Research report](Report/VERA-DATA-Research-20261223.pdf) · [Report results CSV](docs/report-results.csv) · [Public comparisons and scoring](docs/standings.md) · [Budget controls CSV](docs/benchmark-results.csv)
+[Research report](Report/VERA-DATA-Research-20261223.pdf) · [Hospital study](docs/icu-stays.md) · [Report results CSV](docs/report-results.csv) · [Public comparisons and scoring](docs/standings.md) · [Budget controls CSV](docs/benchmark-results.csv)
 
 Neither local result was listed on 23 December 2026. **Positions below show where a local value would fall if inserted into the stated cohort.**
 

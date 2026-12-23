@@ -58,7 +58,18 @@ def run(rebuilt):
         for key in ("R19.34", "R47", "25,979", "31.58", "7,693", "1,054", "8,893,872"):
             if key not in text:
                 raise ValueError(f"Missing rendered evidence {key} in {lang}")
-        print(lang, "8 studies, 16 values and 8 references verified from the PDF")
+        pages = [x for x in text.split("\f") if "examples.icu_stays" in x]
+        if len(pages) != 1:
+            raise ValueError("The hospital application must occupy one identifiable page")
+        from recalculate import icu, read
+        d = icu(read(ROOT/"docs/icu-stays.json"))
+        values = [f"{d[k]:,}" for k in ("eligible", "stays_with_record", "pooled_stays",
+                  "without_exit_stays", "lab_rows", "in_window_rows", "checked_cells")]
+        values.extend(f"{n:,}" for n in d["excluded_rows"].values())
+        values.extend(f"{v:.2f}%" for v in d["percent"])
+        if not all(s in pages[0] for s in values):
+            raise ValueError(f"Missing unit-stay counts or percentages in {lang}")
+        print(lang, "8 studies, 16 values, 8 references and eICU application verified from the PDF")
 
 
 if __name__ == "__main__":

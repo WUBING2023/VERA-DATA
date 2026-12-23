@@ -82,7 +82,7 @@ nexus-local open
 
 ## 实测对照
 
-[技术报告](Report/VERA-DATA-Research-20261223-zh.pdf) · [报告主表 CSV](docs/report-results.csv) · [两项公开参照与计分方法](docs/standings.md) · [旧版预算对照 CSV](docs/benchmark-results.csv)
+[技术报告](Report/VERA-DATA-Research-20261223-zh.pdf) · [医疗案例](docs/icu-stays.md) · [报告主表 CSV](docs/report-results.csv) · [两项公开参照与计分方法](docs/standings.md) · [旧版预算对照 CSV](docs/benchmark-results.csv)
 
 2026 年 12 月 23 日核对的两张官方榜单均未收录本地版本。**下列位置是将本地结果按显示分数插入指定范围后的数值位置。**
 

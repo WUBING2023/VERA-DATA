@@ -5,7 +5,7 @@ Bin Wu · VERA AI · 23 December 2026
 
 [English PDF](VERA-DATA-Research-20261223.pdf) · [中文 PDF](VERA-DATA-Research-20261223-zh.pdf) · [LaTeX](paper) · [Architecture](../docs/figures/engine-en.svg) · [Evidence](../docs/standings.md) · [Report CSV](../docs/report-results.csv)
 
-The report studies which data integration errors remain detectable after aggregation. It connects a quantitative test of reversed field roles on 5,972,150 public taxi records and 25,979 matches to eight specialist studies and a separate set of workflow checks. The two editions share tables and figures. The study is a technical report, with no claim of peer review, official leaderboard acceptance or a new benchmark submission.
+The report studies which data integration errors remain detectable after aggregation. It connects a quantitative test of reversed field roles on 5,972,150 public taxi records and 25,979 matches to a unit-stay audit of 434,660 eICU lab records, eight specialist studies and a separate set of workflow checks. The two editions share tables and figures. The study is a technical report, with no claim of peer review, official leaderboard acceptance or a new benchmark submission.
 
 | What to inspect | English pages | 中文页码 |
 |---|---:|---:|
@@ -13,8 +13,9 @@ The report studies which data integration errors remain detectable after aggrega
 | Score definitions, public context, DAB and BIRD | 4–7 | 4–6 |
 | LakeBench, AutoDCWorkflow, MaDI and KGI | 7–8 | 6–7 |
 | ELT, DataPrep, workflow delivery and limitations | 8–9 | 7–8 |
-| Paired results, original submissions, budgets and four incomplete studies | 10–11 | 9 |
-| References | 11 | 10 |
+| [Hospital application: assigning laboratory records to unit stays](../docs/icu-stays.md) | 10 | 9 |
+| Paired results, original submissions, budgets and four incomplete studies | 11–12 | 10 |
+| References | 12 | 11 |
 
 ## Verify the arithmetic
 
@@ -27,7 +28,7 @@ python Report/paper/paired_tables.py --check
 python -m website.export --check
 ```
 
-[Public score verification](../docs/standings.md) records the pinned external sources. [Role reversal](../docs/taxi.md) gives input hashes, a small standalone example and a full run using the public raw files. [Fixture rounds](../docs/role-context.md) gives the second source, controls and independently checked counts. [Archive notes](paper/README.md) specify which parts can be checked without private records.
+[Public score verification](../docs/standings.md) records the pinned external sources. [Role reversal](../docs/taxi.md) gives input hashes, a small standalone example and a full run using the public raw files. [Fixture rounds](../docs/role-context.md) gives the second source, controls and independently checked counts. [Hospital records](../docs/icu-stays.md) explains how to verify the join, compare three definitions on the same 2,508 stays and rerun from the two public eICU Demo files. [Archive notes](paper/README.md) specify which parts can be checked without private records.
 
 ## Build the PDFs
 

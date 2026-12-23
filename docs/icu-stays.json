@@ -1,0 +1,45 @@
+{
+  "source": "eICU-CRD Demo 2.0.1",
+  "inputs": {
+    "patient.csv.gz": "15e1eb52169828e3cfff3b67132a087298de4d0365bbb31bb294f6043bffd474",
+    "lab.csv.gz": "e06852850abeb65211bc22ac43f17121ba41b14656fac862396449af84d8273a"
+  },
+  "audit": {
+    "plan": "fixed",
+    "initial_state": "needs_mapping_review",
+    "state": "released",
+    "denied": {
+      "before_approval": 403,
+      "requester_approval": 403,
+      "other_reader": 403,
+      "other_purpose": 403
+    },
+    "metadata_and_payload_hashes_checked": true,
+    "lineage_rows": 434660,
+    "replay_matches": true,
+    "model_calls": 0
+  },
+  "stays": 2520,
+  "eligible": 2508,
+  "admissions": 2174,
+  "multi_admissions": 273,
+  "stays_in_multi": 607,
+  "stays_without_lab": 69,
+  "lab_rows": 434660,
+  "excluded_rows": {
+    "zero_duration": 307,
+    "before_entry": 97368,
+    "after_day": 238224,
+    "after_exit_within_day": 3831
+  },
+  "in_window_rows": 94930,
+  "stays_with_record": 2284,
+  "pooled_stays": 2385,
+  "pooled_excess": 101,
+  "affected_admissions": 97,
+  "without_exit_stays": 2343,
+  "without_exit_excess": 59,
+  "common_excess": 30,
+  "checked_cells": 2173300,
+  "independently_checked_stays": 2508
+}

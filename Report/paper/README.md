@@ -10,6 +10,7 @@ Use [the report guide](../README.md) for compilation and [the scoring guide](../
 | [decision-flows.json](decision-flows.json) | Counted execution routes, partitioned BIRD changes and source revisions | First-query arithmetic and the concentration of changes in exposed development examples |
 | [supplement.json](supplement.json) | Secondary measures, published references, input SHA-256 and historical costs | P4 agreement on all tasks, exact differences, controls, fixed plans and input scope. The budget arrays contain input tokens, output tokens and micro-CNY. |
 | [role-impact.json](../../docs/role-impact.json) | Counts and raw-file hashes from two months | The three discrepancy numerators per resolution, each checked with a second SQL implementation |
+| [icu-stays.json](../../docs/icu-stays.json) | eICU unit-stay counts, source hashes and local API audit | [Three aggregation rules](../../docs/icu-stays.md) and two independent readers. The 434,660 lab rows overlap the historical scale run. |
 | [fixture-roles.json](../../docs/fixture-roles.json) | Verified counts and sufficient frequency tables for the second source | Observed role changes, conservation of totals and exact mean distances under fixed group sizes |
 | [recalculate.py](recalculate.py) | Offline arithmetic | Rejects drift in pinned inputs. `--json` emits the details used in the paper. |
 | [check_pdfs.py](check_pdfs.py) | Typeset PDF cross-check | Checks all eight rows in both languages against the computed reference pairs |

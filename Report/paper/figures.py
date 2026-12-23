@@ -673,6 +673,67 @@ def sensitivity_figure():
     return c
 
 
+def clinical():
+    from recalculate import icu, read
+    d = icu(read(REPO/"docs/icu-stays.json"))
+    c = Art(1240, 350, "Lab records in the first day of a unit stay",
+            "Left: schematic, not patient records. Right: three rules for counting unit stays "
+            "with at least one qualifying laboratory row in the eICU-CRD Demo.")
+    c.title(4, 28, "a", "Two stays in one admission")
+    c.title(611, 28, "b", "Stays with a recorded draw")
+    c.right(1234, 28, f'eICU  ·  n = {d["eligible"]:,}', 20, N)
+    c.line(4, 43, 578, 43, I, 1.8)
+    c.line(611, 43, 1236, 43, I, 1.8)
+    c.label(6, 76, "Illustration", 19, N, True)
+    c.right(568, 76, "Hours from each unit entry", 19, N)
+    xh = lambda h: 117+18*h
+    for hour in (0, 8, 16, 24):
+        x = xh(hour)
+        c.line(x, 114, x, 277, G, 1.4, "4 5")
+        c.mid(x, 105, str(hour), 19, N)
+    for y, name, hours in ((162, "Stay A", 24), (241, "Stay B", 8)):
+        c.label(6, y+6, name, 22, I, True)
+        c.line(xh(0), y, xh(24), y, G, 2)
+        c.box(xh(0), y-9, 18*hours, 18, M)
+        c.line(xh(0), y, xh(hours), y, T, 3.5)
+        c.line(xh(hours), y-12, xh(hours), y+12, T, 3)
+    c.dot(xh(6), 162, 8.5, T, W, 2)
+    c.mid(xh(6), 140, "Draw at 6 h", 19.5, T, True)
+    c.right(xh(24), 140, "24 h limit", 18.5, N)
+    c.mid(xh(8), 218, "Exit at 8 h", 19.5, T, True)
+    c.line(xh(14)-7,234,xh(14)+7,248,R,3.8)
+    c.line(xh(14)-7,248,xh(14)+7,234,R,3.8)
+    c.label(xh(14)+15, 248, "Draw at 14 h", 19.5, R, True)
+    c.box(4,296,572,48,S,rad=5)
+    c.label(17,327,"A qualifies. The draw in B falls after exit.",20.5,I,True)
+    c.label(613,83,"Counting rule",19,N,True)
+    c.right(881,83,"Stays",19,N,True)
+    c.right(1234,83,"Share",19,N,True)
+    x = lambda v: 923 + (v-90)*34
+    for v in (90,92,94,96):
+        c.line(x(v),106,x(v),273,G,1.5,"4 5")
+        c.mid(x(v),83,str(v),18.7,N)
+    rows = [("By stay, before exit", d["stays_with_record"]),
+            ("Ignore early exit", d["without_exit_stays"]), ("Pool by admission", d["pooled_stays"])]
+    for i,(name,numerator) in enumerate(rows):
+        y=133+i*60
+        color=T if i==0 else R
+        c.label(613,y+7,name,20.7,T if i==0 else I,i==0)
+        c.right(881,y+7,f"{numerator:,}",21.3,I,True)
+        c.line(x(90),y,x(96),y,G,1.5)
+        v = d["percent"][i]
+        if i==0:
+            c.line(x(v),y,x(v),263,T,1.6,"4 5")
+            c.diamond(x(v),y,9,T)
+        else:
+            c.line(x(d["percent"][0]),y,x(v),y,R,2.8)
+            c.dot(x(v),y,7,W,R,3.2)
+        c.right(1234,y+7,f"{v:.2f}%",21.8,color,True)
+    c.box(611,296,625,48,M,rad=5)
+    c.label(624,327,f'Pooling adds {d["pooled_excess"]} stays across {d["affected_admissions"]} admissions.',20.5,T,True)
+    return c
+
+
 def render(paths):
     import subprocess
     from svglib.fonts import register_font
@@ -703,6 +764,7 @@ def main():
                   fixtures().save("fixture-rounds"),matrix_fig().save("domains")])
     sys.path.insert(0, str(HERE))
     paths.append(sensitivity_figure().save("sensitivity"))
+    paths.append(clinical().save("icu-stays"))
     if args.pdf:
         render(paths)
 
