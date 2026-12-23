@@ -12,14 +12,14 @@
 </p>
 
 <p align="center">
-  <a href="Report/VERA-DATA-v0.10.0-zh.pdf"><strong>技术报告</strong></a> · <a href="#快速使用">快速使用</a> · <a href="src/nexus">源码</a> · <a href="#实测对照">评测</a>
+  <a href="Report/VERA-DATA-Research-20261223-zh.pdf"><strong>技术报告</strong></a> · <a href="#快速使用">快速使用</a> · <a href="src/nexus">源码</a> · <a href="#实测对照">评测</a>
 </p>
 
 <h2 align="center">VERA-DATA 如何工作</h2>
 
-同一批货，采购系统记的是供应商，收货单记的是到货地点，质检报告上只有批次号。要统计各工厂的不合格率，这批不合格品该算在哪家工厂？
+系统先确定一行数据代表什么，再检查每个字段来自哪里、关联到了谁，以及哪些记录会在清洗和汇总中消失。
 
-VERA-DATA 的引擎 **Nexus** 会找出能互相印证的记录，比较不同关联方式会把哪些批次分到不同工厂。如果记录无法区分供应商集团和实际供货工厂，系统会保留两种方案，请业务负责人明确统计口径。工作区先给出可核对的预览。正式交付时，还要单独批准接收人、用途和数据版本。
+执行引擎 **Nexus** 在获准的数据范围内建立候选计划，比较不同解释对结果的影响。来源证据不足时，业务人员可以补充事实。工作区提供预览，治理服务把交付单独绑定到接收人、用途和数据版本。
 
 <p align="center">
   <a href="docs/figures/engine-en.svg">
@@ -82,32 +82,43 @@ nexus-local open
 
 ## 实测对照
 
-[八项实测数据 CSV](docs/benchmark-results.csv) · [引用范围和榜单提交说明](docs/evaluation.md#reporting-and-submissions)
+[技术报告](Report/VERA-DATA-Research-20261223-zh.pdf) · [报告主表 CSV](docs/report-results.csv) · [两项公开参照与计分方法](docs/standings.md) · [旧版预算对照 CSV](docs/benchmark-results.csv)
 
-每列都列出了具体基准、任务范围、指标和对照对象。对照包括作者公开结果的复评、论文数值、本地迁移实现和内部方法。点击[中文技术报告](Report/VERA-DATA-v0.10.0-zh.pdf)首页图中的基准名，可跳到相应实验和反例。
+2026 年 12 月 23 日核对的两张官方榜单均未收录本地版本。**下列位置是将本地结果按显示分数插入指定范围后的数值位置。**
+
+- **DataAgentBench** 的 54 题各运行五次，267/270 次正确，按 12 个数据集等权得到 **98.33%**。在包含调优配置的 75 条公开记录中，只有 DataGallery + 语义层（Qwen3.8-Max，99.17%）更高。按分数插入为 2/76。这一版本用过官方提示和公开题反馈，不具备当前通用组的提交资格。
+- **BIRD-SQL** 的冻结候选选优在 Dev 20251106 上通过 1,054/1,534 题，**68.71%**。11 条明确标为同版的记录中有 5 条更高，最高为 RS 的 72.69%。按分数插入为 6/12。若计入版本混杂的全部 134 条 Dev 数值，有 61 条更高。没有隐藏 Test 分数。
 
 <p align="center">
   <a href="docs/figures/benchmarks-en.svg">
     <picture>
       <source media="(max-width: 760px)" srcset="docs/figures/benchmarks-mobile-en.svg">
-      <img src="docs/figures/benchmarks-en.svg" width="100%" alt="八项分列实测中，七项数值高于图中指定参照。BIRD 为 62.78%，低于 CHESS 双模板迁移版的 66.36%。最后一列为相关系数。">
+      <img src="docs/figures/benchmarks-en.svg" width="100%" alt="八项研究的独立对照。DAB 为 98.33%，最高公开记录为 99.17%。BIRD 为 68.71%，同版标记的最高公开分为 72.69%。">
     </picture>
   </a>
 </p>
 
 - **找表与融合。** LakeBench 的前十个推荐位置合计多命中 711 次。MaDI 比作者 P4 公开表复评分数高 5.23 个百分点。给作者分组也用上同一种取值算法后，差距缩到 0.15 个百分点。
 - **清洗与图谱更新。** 限定清洗范围后，答案 F1 相同，其他位置却净多保留了 7,693 个正确值。KGI 的 93.92% 对应纯 RDF 输入，另一组纯文本实验只有 16.12%。
-- **跨库核算与查库。** DataAgentBench 对照中，双方每次作答最多请求一次 DeepSeek Flash。BIRD 上，CHESS 双模板迁移版比 Nexus 多答对 55 题。
+- **受控对照。** 单请求 DAB 实验为 84.16% 对 65.99%，后者只迁移了 Phoenix 的查询工具。冻结评分库上，原始双候选 BIRD 为 61.99%，AskData 迁移版 65.65%，CHESS 双模板 65.38%。
 - **制表与选材。** ELT 多做对 11 张表，但双方都只做完了 100 条管道中的 22 条。DataPrep 展示九个相关系数的均值，对照使用本地特征。
 
-离线命令会从[分组计数与任务摘要](vera_data/evidence.json)重新计算八项主要对照。原始实验跨多个研发版本，部分使用了公开题反馈。复算不重新调用模型。表中分数没有官方排名含义，也不能直接预测本发行版接入新组织后的正确率。
+在本报告源码根目录运行以下命令。前两项使用 Python 标准库复算公开参照与历史证据。最后一项需安装当前源码，可改用自己的授权 CSV。旧版 v0.10.0 下载包仅保留早期试用入口和原始对照。
 
-[全部十二项研究范围与对照](docs/evaluation.md) · [复算代码](vera_data/scores.py) · [专项评测适配器](src/nexus/bench) · [DAB 和 BIRD 的提交限制](docs/evaluation.md#before-using-a-historical-result) · [中文方法与局限](Report/VERA-DATA-v0.10.0-zh.pdf)
+```bash
+python -m vera_data standings
+python Report/paper/recalculate.py
+python -m vera_data roles examples/tlc-borough-pairs.csv --left pickup --right dropoff --count trips
+```
+
+**另一种数据也有同样的风险。** 交换主客队编号之后，25,979 场比赛仍全部匹配，总数仍为 40,127 球。按球队、赛季和联赛统计，1,481 个主场进球合计中却有 1,425 个改变。[用 `--by` 保留比赛轮次，查看计算与对照](docs/role-context.md)。
+
+[全部十二项研究范围与对照](docs/evaluation.md) · [复算代码](vera_data/scores.py) · [专项评测适配器](src/nexus/bench) · [DAB 和 BIRD 的提交限制](docs/evaluation.md#before-using-a-historical-result) · [中文方法与局限](Report/VERA-DATA-Research-20261223-zh.pdf)
 
 ## 复现与验证
 
 - [安装与测试](docs/reproduction.md)。源码包含运行引擎、测试、独立核验程序、合成示例、技术图生成程序和报告源文件。外部数据集、私有轨迹和模型凭据不随包发布。
-- [中文报告](Report/VERA-DATA-v0.10.0-zh.pdf) · [英文报告](Report/VERA-DATA-v0.10.0.pdf) · [用 XeLaTeX 编译](Report/README.md)
+- [中文报告](Report/VERA-DATA-Research-20261223-zh.pdf) · [英文报告](Report/VERA-DATA-Research-20261223.pdf) · [用 XeLaTeX 编译](Report/README.md)
 - [版本说明](CHANGELOG.md) · [SHA-256 校验清单](https://github.com/WUBING2023/VERA-DATA/releases/download/v0.10.0/SHA256SUMS) · [安全说明](SECURITY.md)
 - [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/WUBING2023/VERA-DATA/issues)
 

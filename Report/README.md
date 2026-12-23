@@ -1,32 +1,46 @@
 # VERA-DATA research report
 
-**Data Governance and Verifiable Dataset Construction**<br>
-Bin Wu · VERA AI · 22 December 2026
+**Semantic Verification and Traceable Delivery in Data Integration**<br>
+Bin Wu · VERA AI · 23 December 2026
 
-[English PDF](VERA-DATA-v0.10.0.pdf) · [中文 PDF](VERA-DATA-v0.10.0-zh.pdf) · [Source](tex) · [Scoring units and code](../docs/evaluation.md)
+[English PDF](VERA-DATA-Research-20261223.pdf) · [中文 PDF](VERA-DATA-Research-20261223-zh.pdf) · [LaTeX](paper) · [Architecture](../docs/figures/engine-en.svg) · [Evidence](../docs/standings.md) · [Report CSV](../docs/report-results.csv)
 
-| Pages | Question |
-|---|---|
-| 1–5 | A candidate join covers every inspection. How can it still identify the wrong factory? |
-| 6–9 | What changes when we rank sources, restrict cleaning, choose a value and update a graph? |
-| 10–13 | Which comparisons change with price, the task mix or the definition of success? |
-| 14–16 | Can a confirmed definition survive a new batch? What breaks when the sources are unfamiliar? |
-| 17–19 | Which four studies have limited coverage, and what are the remaining limitations? |
-| 20–21 | Which operations are available to users? How do request budgets and scoring rules affect interpretation? |
+The report studies which data integration errors remain detectable after aggregation. It connects a quantitative test of reversed field roles on 5,972,150 public taxi records and 25,979 matches to eight specialist studies and a separate set of workflow checks. The two editions share tables and figures. The study is a technical report, with no claim of peer review, official leaderboard acceptance or a new benchmark submission.
 
-The two editions share the English figure set, numerical comparisons and references. The technical report covers multiple research versions. The downloads for this release supply code for the product, arithmetic for eight study contrasts and two independently checked workflows. The paper is a project technical report. It has no claim of peer review.
+| What to inspect | English pages | 中文页码 |
+|---|---:|---:|
+| Research question, system and role tests | 1–4 | 1–4 |
+| Score definitions, public context, DAB and BIRD | 4–7 | 4–6 |
+| LakeBench, AutoDCWorkflow, MaDI and KGI | 7–8 | 6–7 |
+| ELT, DataPrep, workflow delivery and limitations | 8–9 | 7–8 |
+| Paired results, original submissions, budgets and four incomplete studies | 10–11 | 9 |
+| References | 11 | 10 |
 
-## Build both editions
+## Verify the arithmetic
 
-Use a full TeX Live installation with XeLaTeX, TikZ, `xeCJK`, `unicode-math`, Fandol, Fira Sans, TeX Gyre Pagella and Inconsolata. [common.tex](tex/common.tex) lists the font files and LaTeX packages. The sources require no shell escape or external plotting tool. At the root of a clean source checkout, create a new directory and compile each edition twice. Output is kept separate from the published PDFs.
+Use Python 3.11+ from the source tree accompanying this report. No model, credentials or network are used. The audit consumes per-task counts, aggregated decisions and identified prior runs. It does not reconstruct hidden answers or run third-party agents.
 
 ```bash
-cd Report/tex
-mkdir preview
-xelatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=preview paper-en.tex
-xelatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=preview paper-en.tex
-xelatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=preview paper-zh.tex
-xelatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory=preview paper-zh.tex
+python -m vera_data standings
+python Report/paper/recalculate.py
+python Report/paper/paired_tables.py --check
+python -m website.export --check
 ```
 
-Check `preview/paper-en.pdf` and `preview/paper-zh.pdf`. Each published edition contains 21 A4 pages. Tool versions, font metrics and PDF metadata can affect build output. Compare the release hashes with downloaded files only. The report's vector figures live in [tex/fig](tex/fig). The responsive README drawings have their own [generator](../tools/figures.py).
+[Public score verification](../docs/standings.md) records the pinned external sources. [Role reversal](../docs/taxi.md) gives input hashes, a small standalone example and a full run using the public raw files. [Fixture rounds](../docs/role-context.md) gives the second source, controls and independently checked counts. [Archive notes](paper/README.md) specify which parts can be checked without private records.
+
+## Build the PDFs
+
+The checked-in vector plots suffice for typesetting. With a full TeX Live installation, use XeLaTeX, Libertinus, Inconsolata, Lato, Fandol and xeCJK. From the repository root run the following command. It writes only to a new build directory in the source tree and exits on an unresolved citation, missing glyph or layout overflow. The check uses Python's standard library.
+
+```bash
+python Report/paper/build.py
+```
+
+The resulting `Report/paper/build/paper-en.pdf` and `paper-zh.pdf` are rebuilds. The released PDFs above have their own hashes. Check equations, captions and values when fonts or TeX versions differ. Rebuild the SVGs with `python tools/figures.py`. To recreate the vector PDF figures too, use `python Report/paper/figures.py --pdf` in an environment with ReportLab, svglib and the Lato fonts visible through TeX.
+
+To verify that the two final PDFs actually display the expected reference names and 16 scores, install `pdftotext` (Poppler or TeX Live) and run `python Report/paper/check_pdfs.py`. Use `--rebuilt` after typesetting. The script reads the PDF text as laid out. It catches a shifted label, a reversed comparison and a stale CSV independently of the LaTeX tables.
+
+## Prior edition
+
+The [22 December release paper](VERA-DATA-v0.10.0.pdf), [中文发行版](VERA-DATA-v0.10.0-zh.pdf), [source](tex) and [original comparison CSV](../docs/benchmark-results.csv) remain available. The new report identifies the highest versioned public references for DAB and BIRD and keeps those separate from the earlier request-limited ports. It adds a two-month role diagnostic, a second-source test with a group-size control, and a comparison with each dataset left out in turn. It does not change the original run records or the v0.10.0 release.

@@ -12,14 +12,14 @@
 </p>
 
 <p align="center">
-  <a href="Report/VERA-DATA-v0.10.0.pdf"><strong>Report</strong></a> · <a href="#quick-start">Quick&nbsp;start</a> · <a href="src/nexus">Code</a> · <a href="#benchmark-comparisons">Results</a>
+  <a href="Report/VERA-DATA-Research-20261223.pdf"><strong>Report</strong></a> · <a href="#quick-start">Quick&nbsp;start</a> · <a href="src/nexus">Code</a> · <a href="#benchmark-comparisons">Results</a>
 </p>
 
 <h2 align="center">How VERA-DATA works</h2>
 
-A delivery appears in three systems. Purchasing identifies the supplier, the receiving desk records a site, and inspection refers to a shipment. Which factory should get the defect count?
+The system checks what each output row represents, traces its input fields and tests which records would change ownership or disappear during integration.
 
-**Nexus**, the engine in VERA-DATA, looks for records that can be linked, checks where the proposed links disagree and keeps the source of each decision. If the records support more than one business definition, the owner can clarify which one applies. A local result stays a preview until a separate release decision binds it to a recipient, purpose and version.
+The **Nexus** engine compares candidate plans on authorized data. If the source evidence cannot settle a business definition, its owner can supply the missing fact. A local preview and an approved release are separate outcomes. Only the latter binds the result to a recipient, purpose and version.
 
 <p align="center">
   <a href="docs/figures/engine-en.svg">
@@ -82,32 +82,43 @@ nexus-local open
 
 ## Benchmark comparisons
 
-[Download the eight comparisons as CSV](docs/benchmark-results.csv) · [Study scope and submission rules](docs/evaluation.md#reporting-and-submissions)
+[Research report](Report/VERA-DATA-Research-20261223.pdf) · [Report results CSV](docs/report-results.csv) · [Public comparisons and scoring](docs/standings.md) · [Budget controls CSV](docs/benchmark-results.csv)
 
-Each column compares one research build of Nexus with its named reference. Scores come from different experiments. Some use published tables or a paper value, others use local ports. Select a benchmark in the [technical report](Report/VERA-DATA-v0.10.0.pdf) for the method, evaluation scope and counterexamples.
+Neither local result was listed on 23 December 2026. **Positions below show where a local value would fall if inserted into the stated cohort.**
+
+- **DataAgentBench** reached **98.33%** stratified Pass@1 from 267/270 trials across 12 equally weighted datasets. One of 75 entries in the expanded list scored higher, DataGallery with a semantic layer and Qwen3.8-Max (99.17%). The numerical position would be 2/76. The local run used hints and benchmark feedback. It is ineligible for the current general-purpose board.
+- **BIRD-SQL** reached **68.71%** on Dev 20251106 from 1,054/1,534 exported predictions using prior candidates. Five of 11 explicitly marked Dev entries scored higher, led by RS at 72.69%. The numerical position would be 6/12. Across all 134 numeric Dev values, including other versions, 61 are higher. We have no hidden Test result.
 
 <p align="center">
   <a href="docs/figures/benchmarks-en.svg">
     <picture>
       <source media="(max-width: 760px)" srcset="docs/figures/benchmarks-mobile-en.svg">
-      <img src="docs/figures/benchmarks-en.svg" width="100%" alt="Eight comparisons. Nexus leads the indicated reference numerically in seven columns. In BIRD, Nexus scores 62.78% versus 66.36% for a two-template CHESS port. The final column is correlation.">
+      <img src="docs/figures/benchmarks-en.svg" width="100%" alt="Eight studies with named references. DAB 98.33% versus 99.17% and BIRD Dev 68.71% versus 72.69% for the highest explicitly marked entry.">
     </picture>
   </a>
 </p>
 
 - **Finding and integrating data.** In LakeBench the top ten suggestions gained 711 relevant positions. In MaDI, the 5.23-point advantage over the rescored P4 tables shrank to 0.15 points when the same value selector used the authors' clusters.
 - **Cleaning and updating.** Restricting edits preserved a net 7,693 additional correct values at the same cleaning answer F1. KGI's 93.92% applies to RDF. The separate text-only run reached 16.12%.
-- **Answering questions.** The DataAgentBench comparison allowed one DeepSeek Flash request per attempt on each side. The CHESS port on BIRD answered 55 more questions correctly than Nexus.
+- **Budget controls.** One-request DAB scored 84.16% versus 65.99% for a port of Phoenix query tools. Under the frozen BIRD judge the raw generator scored 61.99%, the AskData port 65.65% and the CHESS templates 65.38%.
 - **Building and choosing data.** Eleven more ELT tables passed, but both methods completed 22 of 100 pipelines. DataPrep reports the average of nine correlations. The reference uses local features.
 
-The offline score command recalculates the eight reported contrasts from [counts and summary statistics](vera_data/evidence.json). It does not repeat the original model runs. These are research measurements across builds, with development on public tasks. They carry no claim of official ranking or accuracy for this release on a new organization.
+From the source accompanying this report, use the first two commands to check archived arithmetic offline. The last command needs this source installed and also works with your own authorized CSV. The v0.10.0 release predates these research commands.
 
-[All twelve studies and comparators](docs/evaluation.md) · [Recalculation code](vera_data/scores.py) · [Benchmark adapters](src/nexus/bench) · [DAB and BIRD submission limits](docs/evaluation.md#before-using-a-historical-result) · [Methods and limitations](Report/VERA-DATA-v0.10.0.pdf)
+```bash
+python -m vera_data standings
+python Report/paper/recalculate.py
+python -m vera_data roles examples/tlc-borough-pairs.csv --left pickup --right dropoff --count trips
+```
+
+**A second source.** Swapping the home and away identifiers keeps all 25,979 matches linked and all 40,127 goals accounted for. It changes 1,425 of 1,481 team totals. [Retain match context with `--by`](docs/role-context.md).
+
+[All twelve studies and comparators](docs/evaluation.md) · [Recalculation code](vera_data/scores.py) · [Benchmark adapters](src/nexus/bench) · [DAB and BIRD submission limits](docs/evaluation.md#before-using-a-historical-result) · [Methods and limitations](Report/VERA-DATA-Research-20261223.pdf)
 
 ## Reproducibility
 
 - [Install and test the package](docs/reproduction.md). The source contains the runtime, tests, independent checks, synthetic examples, figure generators and report sources. External datasets, private traces and model credentials are excluded.
-- [Read the report in English](Report/VERA-DATA-v0.10.0.pdf) or [简体中文](Report/VERA-DATA-v0.10.0-zh.pdf). [Build the PDFs](Report/README.md) with XeLaTeX.
+- [Read the report in English](Report/VERA-DATA-Research-20261223.pdf) or [简体中文](Report/VERA-DATA-Research-20261223-zh.pdf). [Build the PDFs](Report/README.md) with XeLaTeX.
 - [Release notes](CHANGELOG.md) · [SHA-256 checksums](https://github.com/WUBING2023/VERA-DATA/releases/download/v0.10.0/SHA256SUMS) · [Security](SECURITY.md)
 - [Contributing](CONTRIBUTING.md) · [Report a bug](https://github.com/WUBING2023/VERA-DATA/issues)
 

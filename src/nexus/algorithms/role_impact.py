@@ -25,6 +25,9 @@ class RoleImpact:
     marginal_mass: int
 
     def __post_init__(self):
+        if any(isinstance(v, bool) or not isinstance(v, Integral)
+               for v in (self.n, self.rows_changed, self.joint_mass, self.marginal_mass)):
+            raise ValueError("Role-reversal counts must be integers")
         if not (self.n > 0 and 0 <= self.marginal_mass <= self.joint_mass <= self.rows_changed <= self.n):
             raise ValueError("Inconsistent role-reversal counts")
 
@@ -71,3 +74,55 @@ def measure_role_swap(counts: Pairs, *, groups: Mapping[Label, Label] | None = N
             balance[left] += n
             balance[right] -= n
     return RoleImpact(sum(matrix.values()), changed, joint, sum(v for v in balance.values() if v > 0))
+
+
+@dataclass(frozen=True)
+class ContextImpact:
+    """Pooled vs context-preserving discrepancy, on the very same records."""
+
+    pooled: RoleImpact
+    conditioned: RoleImpact
+    contexts: int
+
+    def __post_init__(self):
+        a, b = self.pooled, self.conditioned
+        if (type(self.contexts) is not int or not 1 <= self.contexts <= a.n
+                or (a.n, a.rows_changed) != (b.n, b.rows_changed)
+                or a.joint_mass > b.joint_mass or a.marginal_mass > b.marginal_mass):
+            raise ValueError("Incompatible role and context counts")
+
+
+def compare_role_contexts(counts: Mapping[tuple[tuple[Label, ...], Label, Label], int]) -> ContextImpact:
+    """Compare an ordered pair globally and jointly with a fixed context.
+
+    Inputs are counts indexed by ((context1, ...), left, right). Never average
+    context rates: sum integer numerators and retain the original denominator.
+    Only counts leave the function. Context selection must be independent of
+    the hypothesis, fixed on the record and authorized for this computation.
+    """
+    grouped = {}
+    pooled = Counter()
+    width = None
+    for key, n in counts.items():
+        if (not isinstance(key, tuple) or len(key) != 3 or not isinstance(key[0], tuple)
+                or not key[0] or (width is not None and len(key[0]) != width)):
+            raise ValueError("Expected contexts of equal positive width and two role labels.")
+        if not isinstance(n, Integral) or isinstance(n, bool) or n < 0:
+            raise ValueError("Counts must be non-negative integers")
+        width = len(key[0])
+        context = tuple(map(_label, key[0]))
+        pair = _label(key[1]), _label(key[2])
+        if n:
+            if context not in grouped:
+                grouped[context] = Counter()
+            grouped[context][pair] += int(n)
+            pooled[pair] += int(n)
+    overall = measure_role_swap(pooled)
+    size = changed = joint = marginal = 0
+    for part in grouped.values():
+        result = measure_role_swap(part)
+        size += result.n
+        changed += result.rows_changed
+        joint += result.joint_mass
+        marginal += result.marginal_mass
+    return ContextImpact(overall, RoleImpact(size, changed, joint, marginal), len(grouped))

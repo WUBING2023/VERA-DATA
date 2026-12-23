@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from contextlib import closing
+from dataclasses import asdict
 import csv
 import hashlib
 from itertools import zip_longest
@@ -21,6 +22,7 @@ from fastapi.testclient import TestClient
 import pyarrow as pa
 from pyarrow.parquet import ParquetFile
 
+from nexus.algorithms.role_impact import measure_role_swap
 from nexus.api import Actor, Settings, create_app
 from nexus.contracts import (AIReviewProposal, ColumnarSource, FieldRef, Link,
                              Mapping, Proposal, Source, SourceField, SourceLimits,
@@ -105,7 +107,7 @@ def check_output(folder, payload):
     labels = {int(r["LocationID"]): r["Zone"] for r in rows}
     borough = {int(r["LocationID"]): r["Borough"] for r in rows}
     require(len(rows) == len(labels) == 265, "The zone key must be unique")
-    routes = Counter()
+    zone_flows = Counter()
     n = swapped = same_key = 0
     with closing(ParquetFile(folder / TRIPS)) as raw, closing(ParquetFile(pa.BufferReader(payload))) as received:
         require(received.schema_arrow.names == ["trip", "pickup_zone", "dropoff_zone"], "Column mismatch")
@@ -116,12 +118,20 @@ def check_output(folder, payload):
             require(actual == (n, labels[pu], labels[do]), f"Trip {n} differs from the reference")
             swapped += labels[pu] != labels[do]
             same_key += pu == do
-            routes[borough[pu], borough[do]] += 1
+            zone_flows[pu, do] += 1
     require(n == 2_964_624, "Unexpected trip count")
+    fine = measure_role_swap(zone_flows)
+    coarse = measure_role_swap(zone_flows, groups=borough)
+    require(fine.n == coarse.n == n and fine.rows_changed == n-same_key,
+            "Role test disagrees with the independent scan")
+    routes = Counter()
+    for (a, b), trips in zone_flows.items():
+        routes[borough[a], borough[b]] += trips
     groups = sorted(set(borough.values()))
     return dict(trips=n, zones=len(labels), matched_zone_values=2*n, checked_cells=3*n,
                 distinct_output_ids=n, mismatched_trips=0, same_zone_id=same_key,
                 swapped_names_would_change=swapped, boroughs=groups,
+                role_impact={"zone_id": asdict(fine), "borough": asdict(coarse)},
                 by_pickup_then_dropoff=[[routes[a, b] for b in groups] for a in groups])
 
 

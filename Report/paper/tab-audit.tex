@@ -1,0 +1,50 @@
+\begin{minipage}{\textwidth}\centering
+\captionof{table}{\textbf{\bi{Regraded public answers and local generation.}{公开答案重评与本地生成对照。}}
+\bi{(a) Each row covers 270 answers. Links identify the original pull request. Listed and unlisted results are separated. Only the local review build is ours. SL denotes semantic layer. (b) Counts on each BIRD database. V, C, A, S denote our raw two-candidate generator, the CHESS, AskData and SchemaGate ports. Pool is our later selector using prior candidates. A star marks the six byte-identical databases.}{左侧每行 270 次，编号可打开作者提交。SL 为语义层。最后一行是本文主报告版本。右侧为逐库正确题数。V 为本文原始双候选，C、A、S 依次为 CHESS、AskData、SchemaGate 迁移版。末列为复用候选的后续选择器。星号标明四方生成库均与评分库逐字节相同的六个数据库。}}
+\label{tab:audit}\dense
+\begin{minipage}[t]{.48\linewidth}
+\textsf{\textbf{a\quad DataAgentBench}}\par\vspace{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+\bi{Method}{方法} & PR & \bi{Passed}{通过数} & Pass@1 (\%)\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{\bi{Listed on 23 Dec}{已收录的公开配置}}}\\
+DataGallery + SL & \href{https://github.com/ucbepic/DataAgentBench/pull/122}{122} & 268 & 99.17\\
+Phoenix v9 & \href{https://github.com/ucbepic/DataAgentBench/pull/134}{134} & 264 & 97.50\\
+Scout v2 & \href{https://github.com/ucbepic/DataAgentBench/pull/128}{128} & 262 & 96.67\\
+PromptQL / Fable & \href{https://github.com/ucbepic/DataAgentBench/pull/146}{146} & 240 & 88.99\\
+PromptQL / Astra & \href{https://github.com/ucbepic/DataAgentBench/pull/146}{146} & 231 & 86.52\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{\bi{No listed score for these versions}{以下版本未收录}}}\\
+DUO v3 & \href{https://github.com/ucbepic/DataAgentBench/pull/142}{142} & 269 & 99.58\\
+DataSwarm & \href{https://github.com/ucbepic/DataAgentBench/pull/145}{145} & 269 & 99.58\\
+DUO v2 & \href{https://github.com/ucbepic/DataAgentBench/pull/139}{139} & 261 & 96.25\\
+\midrule
+\rowcolor{Soft}\VD{} \bi{(local)}{（本地）} & --- & 267 & 98.33\\
+\bottomrule
+\end{tabular*}
+\end{minipage}\hfill
+\begin{minipage}[t]{.487\linewidth}
+\textsf{\textbf{b\quad BIRD-SQL}\quad Dev 20251106}\par\vspace{4pt}
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+\bi{Database}{数据库} & $n$ & V & C & A & S & \bi{Pool}{选优}\\
+\midrule
+Calif. schools & 89 & 28 & 31 & 32 & 26 & 35\\
+Card games$^{*}$ & 191 & 113 & 121 & 121 & 116 & 135\\
+Codebase$^{*}$ & 186 & 130 & 129 & 145 & 130 & 144\\
+Debit card$^{*}$ & 64 & 42 & 48 & 42 & 31 & 47\\
+EU football & 129 & 94 & 87 & 99 & 78 & 97\\
+Financial$^{*}$ & 106 & 27 & 28 & 27 & 14 & 29\\
+Formula 1 & 174 & 100 & 116 & 113 & 100 & 112\\
+Student club$^{*}$ & 158 & 130 & 131 & 135 & 109 & 137\\
+Superhero$^{*}$ & 129 & 111 & 109 & 108 & 109 & 117\\
+Thrombosis & 163 & 89 & 107 & 97 & 91 & 98\\
+Toxicology & 145 & 87 & 96 & 88 & 93 & 103\\
+\midrule
+\rowcolor{Soft}\bi{All}{合计} & 1534 & 951 & 1003 & 1007 & 897 & 1054\\
+\bottomrule
+\end{tabular*}
+\end{minipage}
+\end{minipage}

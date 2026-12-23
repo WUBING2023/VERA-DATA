@@ -1,0 +1,935 @@
+{
+  "archive_date": "2026-12-22",
+  "auto": {
+    "edits": {
+      "broad": [
+        962,
+        {
+          "answer_f1": 0.7713761274000307,
+          "column_ratio": 0.9084300721023544,
+          "workflow_f1": 0.7556327866187021
+        }
+      ],
+      "restricted": [
+        705,
+        {
+          "answer_f1": 0.7713761274000307,
+          "column_ratio": 0.9084300721023544,
+          "workflow_f1": 0.7461237119687825
+        }
+      ]
+    },
+    "initial": {
+      "author": [
+        98,
+        0.4241862999745048,
+        0.48182986809747375
+      ],
+      "nexus": [
+        122,
+        0.6399308415583371,
+        0.6884158486271162
+      ]
+    },
+    "scope": {
+      "broad": {
+        "non_target_damaged": 10000,
+        "non_target_preserved": 67852,
+        "non_target_reference": 78759,
+        "non_target_repaired": 614,
+        "reference": 89551,
+        "semantic_matches": 81941,
+        "strict_matches": 73797,
+        "target_reference": 10792,
+        "target_strict_matches": 7686
+      },
+      "restricted": {
+        "non_target_damaged": 1822,
+        "non_target_preserved": 76608,
+        "non_target_reference": 78759,
+        "non_target_repaired": 129,
+        "reference": 89551,
+        "semantic_matches": 85653,
+        "strict_matches": 81490,
+        "target_reference": 10792,
+        "target_strict_matches": 7686
+      }
+    }
+  },
+  "budget": {
+    "bird": {
+      "CHESS": [
+        5536083,
+        1006501,
+        42016540
+      ],
+      "Nexus": [
+        3097003,
+        597768,
+        25865044
+      ]
+    },
+    "dab": {
+      "Nexus": [
+        729553,
+        37042,
+        3780884
+      ],
+      "Phoenix": [
+        676891,
+        31556,
+        3482460
+      ]
+    },
+    "kgi": {
+      "Nexus": [
+        60478,
+        1882,
+        275024
+      ],
+      "RDF_llm": [
+        60205,
+        2116,
+        277676
+      ]
+    }
+  },
+  "dab": {
+    "build_usage": {
+      "registered": {
+        "micro_cny": 5280880,
+        "options": {
+          "max_tokens": 2400,
+          "model": "deepseek-flash",
+          "response_format": {
+            "type": "json_object"
+          },
+          "stream": false,
+          "temperature": 0,
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "totals": {
+          "calls": 518,
+          "completion_tokens": 39947,
+          "correct": 270,
+          "prompt_tokens": 1030932
+        }
+      },
+      "reviewed": {
+        "micro_cny": 5263044,
+        "options": {
+          "max_tokens": 2400,
+          "model": "deepseek-flash",
+          "response_format": {
+            "type": "json_object"
+          },
+          "stream": false,
+          "temperature": 0,
+          "thinking": {
+            "type": "disabled"
+          }
+        },
+        "totals": {
+          "calls": 520,
+          "completion_tokens": 40127,
+          "correct": 267,
+          "empty": 3,
+          "prompt_tokens": 1025253
+        }
+      }
+    },
+    "follow_up": {
+      "registered": {
+        "phrasing": [
+          54,
+          54
+        ],
+        "trials": 270
+      },
+      "reviewed": {
+        "phrasing": [
+          53,
+          54
+        ],
+        "trials": 267
+      }
+    },
+    "split": {
+      "both_fail": 51,
+      "both_pass": 171,
+      "nexus_only": 40,
+      "phoenix_only": 8
+    },
+    "validation": {
+      "registered": 74,
+      "reviewed": 76,
+      "subsequent": 75,
+      "total": 76
+    }
+  },
+  "elt": {
+    "cost": {
+      "accounted_micro_cny": 11840744,
+      "calls": 402,
+      "completion_tokens": 163146,
+      "missing_receipts": 0,
+      "prompt_tokens": 2207102,
+      "seconds": 7049.046
+    },
+    "historical_percentile_interval": [
+      -2.4038461538461537,
+      13.452914798206278
+    ],
+    "overlap_pipelines": [
+      13,
+      9,
+      9,
+      69
+    ],
+    "overlap_tables": [
+      54,
+      29,
+      18,
+      101
+    ],
+    "typed_incorrect": 105
+  },
+  "fixed_plans": {
+    "enterprise": {
+      "correct": 99441,
+      "delivered": 99441,
+      "missing": 0,
+      "replay_model_calls": 0,
+      "same_snapshot": true,
+      "sha_matches": true,
+      "unexpected": 0,
+      "wrong": 0
+    },
+    "factory": {
+      "correct": 1323000,
+      "delivered": 1323000,
+      "missing": 0,
+      "replay_model_calls": 0,
+      "same_snapshot": true,
+      "sha_matches": true,
+      "unexpected": 0,
+      "wrong": 0
+    },
+    "healthcare": {
+      "correct": 434660,
+      "delivered": 434660,
+      "missing": 0,
+      "replay_model_calls": 0,
+      "same_snapshot": true,
+      "sha_matches": true,
+      "unexpected": 0,
+      "wrong": 0
+    },
+    "transport": {
+      "correct": 2964624,
+      "delivered": 2964624,
+      "missing": 0,
+      "replay_model_calls": 0,
+      "same_snapshot": true,
+      "sha_matches": true,
+      "unexpected": 0,
+      "wrong": 0
+    }
+  },
+  "kgi": {
+    "entity_grid": [
+      [
+        "json-json-json",
+        1,
+        0.9876995550902905,
+        0.8160343593414459
+      ],
+      [
+        "json-json-json",
+        2,
+        0.9853677507170289,
+        0.8109399497299854
+      ],
+      [
+        "json-json-json",
+        3,
+        0.9831579690699809,
+        0.8069466007148788
+      ],
+      [
+        "json-rdf-text",
+        1,
+        0.9876995550902905,
+        0.423407917383821
+      ],
+      [
+        "json-rdf-text",
+        2,
+        0.8925584791877694,
+        0.6891673628515733
+      ],
+      [
+        "json-rdf-text",
+        3,
+        0.7032974578162281,
+        0.566690731883404
+      ],
+      [
+        "json-text-rdf",
+        1,
+        0.9876995550902905,
+        0.423407917383821
+      ],
+      [
+        "json-text-rdf",
+        2,
+        0.6468033186920448,
+        0.27784807699681735
+      ],
+      [
+        "json-text-rdf",
+        3,
+        0.7007148422942712,
+        0.5807728642763957
+      ],
+      [
+        "rdf-json-text",
+        1,
+        0.8126467628312648,
+        0.8655058408640071
+      ],
+      [
+        "rdf-json-text",
+        2,
+        0.8952331557357724,
+        0.7048710601719198
+      ],
+      [
+        "rdf-json-text",
+        3,
+        0.7051044242923881,
+        0.577756401447483
+      ],
+      [
+        "rdf-rdf-rdf",
+        1,
+        0.988670661825817,
+        0.9816946760178202
+      ],
+      [
+        "rdf-rdf-rdf",
+        2,
+        0.9868356899073623,
+        0.976723542755696
+      ],
+      [
+        "rdf-rdf-rdf",
+        3,
+        0.9861694026811171,
+        0.9732553130384837
+      ],
+      [
+        "rdf-text-json",
+        1,
+        0.8126467628312648,
+        0.8650436623445356
+      ],
+      [
+        "rdf-text-json",
+        2,
+        0.5559503087818022,
+        0.6146972731474348
+      ],
+      [
+        "rdf-text-json",
+        3,
+        0.7045681837443851,
+        0.5782564946944749
+      ],
+      [
+        "text-json-rdf",
+        1,
+        0.22863686244572737,
+        0.031501230516817066
+      ],
+      [
+        "text-json-rdf",
+        2,
+        0.6518873867325677,
+        0.2895682078716087
+      ],
+      [
+        "text-json-rdf",
+        3,
+        0.7020612117426609,
+        0.585320936082289
+      ],
+      [
+        "text-rdf-json",
+        1,
+        0.22863686244572737,
+        0.031501230516817066
+      ],
+      [
+        "text-rdf-json",
+        2,
+        0.5593469001419783,
+        0.6244576177962476
+      ],
+      [
+        "text-rdf-json",
+        3,
+        0.7043390173898362,
+        0.5830355720430597
+      ],
+      [
+        "text-text-text",
+        1,
+        0.22863686244572737,
+        0.012826603325415676
+      ],
+      [
+        "text-text-text",
+        2,
+        0.24023048716605552,
+        0.014118273841236016
+      ],
+      [
+        "text-text-text",
+        3,
+        0.2436453930284133,
+        0.01584529815030397
+      ]
+    ],
+    "fact_grid": [
+      [
+        "json-json-json",
+        1,
+        0.8989726197698589,
+        0.6064663463172275,
+        "JSON_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-json-json",
+        2,
+        0.9072523932670932,
+        0.6046010009518253,
+        "JSON_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-json-json",
+        3,
+        0.9128593881537205,
+        0.5998525788885121,
+        "JSON_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-rdf-text",
+        1,
+        0.8989726197698589,
+        0.32484329423446906,
+        "JRT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-rdf-text",
+        2,
+        0.9042434418107942,
+        0.49448862941145627,
+        "JRT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-rdf-text",
+        3,
+        0.7385220547318715,
+        0.4055356900375685,
+        "JRT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-text-rdf",
+        1,
+        0.8989726197698589,
+        0.3248225013653741,
+        "JTR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-text-rdf",
+        2,
+        0.6338417961644405,
+        0.23081138745372015,
+        "JTR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "json-text-rdf",
+        3,
+        0.7386880694649076,
+        0.4260614116411809,
+        "JTR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-json-text",
+        1,
+        0.9242989326838608,
+        0.6654088050314465,
+        "RJT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-json-text",
+        2,
+        0.9049460940312066,
+        0.49570583949787045,
+        "RJT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-json-text",
+        3,
+        0.7390843864361558,
+        0.405517733751498,
+        "RJT_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-rdf-rdf",
+        1,
+        0.9408346869923779,
+        0.913077624511783,
+        "RDF_llm",
+        "published_original_model_only_stronger_profile"
+      ],
+      [
+        "rdf-rdf-rdf",
+        2,
+        0.9399233464224411,
+        0.9047599157452547,
+        "RDF_llm",
+        "published_original_model_only_stronger_profile"
+      ],
+      [
+        "rdf-rdf-rdf",
+        3,
+        0.9410006542179957,
+        0.9006385640467772,
+        "RDF_llm",
+        "published_original_model_only_stronger_profile"
+      ],
+      [
+        "rdf-text-json",
+        1,
+        0.9242989326838608,
+        0.6648188192123715,
+        "RTJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-text-json",
+        2,
+        0.6354465605704844,
+        0.44524996748037976,
+        "RTJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "rdf-text-json",
+        3,
+        0.7391890165025972,
+        0.4059679969569574,
+        "RTJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-json-rdf",
+        1,
+        0.16421878016543653,
+        0.015477745754091332,
+        "TJR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-json-rdf",
+        2,
+        0.638811795456675,
+        0.2350911984535009,
+        "TJR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-json-rdf",
+        3,
+        0.7403117601514493,
+        0.42759700199699757,
+        "TJR_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-rdf-json",
+        1,
+        0.16421878016543653,
+        0.015477745754091332,
+        "TRJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-rdf-json",
+        2,
+        0.6399547857309086,
+        0.46710478681039735,
+        "TRJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-rdf-json",
+        3,
+        0.7402634580547044,
+        0.418347077251591,
+        "TRJ_base",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-text-text",
+        1,
+        0.16421878016543653,
+        0.08274517653406668,
+        "TEXT_alt",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-text-text",
+        2,
+        0.16379979655809515,
+        0.08411778069716218,
+        "TEXT_alt",
+        "matched_released_recipe_native_runtime"
+      ],
+      [
+        "text-text-text",
+        3,
+        0.16117639620272603,
+        0.08146449784260981,
+        "TEXT_alt",
+        "matched_released_recipe_native_runtime"
+      ]
+    ]
+  },
+  "lake": {
+    "base_port_hits_at_10": 12317,
+    "paired": {
+      "candidate": {
+        "empty": 0,
+        "fixed_p": 0.44216335540838486,
+        "hits": 14021,
+        "p": 0.44216335540838486,
+        "r": 0.421432376015782,
+        "returned": 31710
+      },
+      "ci95": {
+        "fixed_p": [
+          0.004533788663548477,
+          0.04834711532024262
+        ],
+        "p": [
+          0.004533788663548477,
+          0.04834711532024262
+        ],
+        "r": [
+          0.0025682030413985155,
+          0.043537077866098825
+        ]
+      },
+      "gained": 3197,
+      "hit_losses": 457,
+      "hit_ties": 1973,
+      "hit_wins": 741,
+      "lost": 2486,
+      "opponent": {
+        "empty": 0,
+        "fixed_p": 0.4197414064963716,
+        "hits": 13310,
+        "p": 0.4197414064963716,
+        "r": 0.40214258764517874,
+        "returned": 31710
+      }
+    },
+    "retrieval": {
+      "1": [
+        [
+          0.5376852727846105,
+          0.06469705097034026,
+          1705
+        ],
+        [
+          0.49195837275307475,
+          0.05493255836709175,
+          1560
+        ],
+        [
+          0.41690318511510566,
+          0.0442631675689486,
+          1322
+        ]
+      ],
+      "10": [
+        [
+          0.44216335540838486,
+          0.421432376015782,
+          14021
+        ],
+        [
+          0.4197414064963716,
+          0.40214258764517874,
+          13310
+        ],
+        [
+          0.38842636392305263,
+          0.36999568423321594,
+          12317
+        ]
+      ],
+      "20": [
+        [
+          0.3643172500788373,
+          0.6196697821107268,
+          23105
+        ],
+        [
+          0.348817407757804,
+          0.5961784054159532,
+          22122
+        ],
+        [
+          0.3381583096814879,
+          0.5778456621142212,
+          21446
+        ]
+      ]
+    },
+    "scope": {
+      "candidate_columns": 218349,
+      "candidate_tables": 13232,
+      "eligible_relation_labels": 40856,
+      "queries": 3171,
+      "query_tables": 500,
+      "regions": [
+        "CAN",
+        "UK",
+        "USA",
+        "SG"
+      ],
+      "version": "current published four-region OpenData Join catalog, frozen December 2–3, 2026",
+      "zero_label_queries": 68
+    }
+  },
+  "madi": {
+    "author_strict": {
+      "P1": {
+        "companies/base": 0.6046643109540636,
+        "games/base": 0.5329268292682927,
+        "music/base": 0.4501706970128023,
+        "papers/base": 0.911062906724512,
+        "products/base": 0.7111764705882353
+      },
+      "P2": {
+        "companies/base": 0.6639344262295082,
+        "companies/easy": 0.4918032786885246,
+        "companies/hard": 0.4064590163934426,
+        "companies/medium": 0.5852459016393443,
+        "games/base": 0.6569987389659521,
+        "games/easy": 0.626733921815889,
+        "games/hard": 0.4902143757881463,
+        "games/medium": 0.6242118537200504,
+        "music/base": 0.8140495867768595,
+        "music/easy": 0.7520661157024794,
+        "music/hard": 0.5385674931129476,
+        "music/medium": 0.6101928374655647,
+        "papers/base": 0.9023861171366594,
+        "papers/easy": 0.8796095444685466,
+        "papers/hard": 0.601822125813449,
+        "papers/medium": 0.8524945770065075,
+        "products/base": 0.7930622009569378,
+        "products/easy": 0.8157894736842105,
+        "products/hard": 0.5441746411483253,
+        "products/medium": 0.7392344497607656
+      },
+      "P3": {
+        "companies/base": 0.7573770491803279,
+        "companies/easy": 0.5262295081967213,
+        "companies/hard": 0.5114754098360655,
+        "companies/medium": 0.6278688524590164,
+        "games/base": 0.733921815889029,
+        "games/easy": 0.7276166456494325,
+        "games/hard": 0.583203026481715,
+        "games/medium": 0.699873896595208,
+        "music/base": 0.7011019283746557,
+        "music/easy": 0.6914600550964187,
+        "music/hard": 0.5318181818181817,
+        "music/medium": 0.6487603305785123,
+        "papers/base": 0.7841648590021691,
+        "papers/easy": 0.7212581344902386,
+        "papers/hard": 0.4873644251626898,
+        "papers/medium": 0.6984815618221258,
+        "products/base": 0.6148325358851675,
+        "products/easy": 0.6913875598086124,
+        "products/hard": 0.37032296650717705,
+        "products/medium": 0.5490430622009569
+      },
+      "P4": {
+        "companies/base": 0.819672131147541,
+        "companies/easy": 0.8147540983606557,
+        "companies/hard": 0.7118181818181819,
+        "companies/medium": 0.7983606557377049,
+        "games/base": 0.7780580075662042,
+        "games/easy": 0.8108448928121059,
+        "games/hard": 0.7579490445859873,
+        "games/medium": 0.7162673392181589,
+        "music/base": 0.8663911845730028,
+        "music/easy": 0.7975206611570248,
+        "music/hard": 0.7203856749311295,
+        "music/medium": 0.8140495867768595,
+        "papers/base": 0.8557483731019523,
+        "papers/easy": 0.8481561822125814,
+        "papers/hard": 0.7158351409978309,
+        "papers/medium": 0.8177874186550976,
+        "products/base": 0.8277511961722488,
+        "products/easy": 0.8588516746411483,
+        "products/hard": 0.7472350791717417,
+        "products/medium": 0.751985111662531
+      }
+    },
+    "fixed_selector": {
+      "published_clusters": {
+        "complete": 20,
+        "correct": 13161,
+        "strict": 0.8422737373392097
+      },
+      "transfer": {
+        "complete": 20,
+        "correct": 13033,
+        "strict": 0.8350950500305104
+      }
+    },
+    "initial": {
+      "nexus": {
+        "completed": 20,
+        "entity_f1": 0.64871735,
+        "strict_fusion": 0.6507211033738979
+      },
+      "p4": {
+        "completed": 20,
+        "entity_f1": 0.8950575000000001,
+        "strict_fusion": 0.7767698247262521
+      }
+    }
+  },
+  "prep": {
+    "author_MMD_means": {
+      "math": -0.86,
+      "medicine": -0.77,
+      "science": -0.72
+    },
+    "n_sources": {
+      "math": 10,
+      "medicine": 8,
+      "science": 9
+    }
+  },
+  "public_sources": {
+    "auto-paper.pdf": {
+      "sha256": "88fcb971fd1817c40ea3ec66cd9ef63832ff9ce7fae6f80178b6d49788ff2317",
+      "url": "https://aclanthology.org/2025.findings-emnlp.410.pdf"
+    },
+    "dab-rules.md": {
+      "sha256": "cbfc9064ef2a1b095c966fa0f2211f66823c023be34be70fc56690db9e35e9bc",
+      "url": "https://raw.githubusercontent.com/ucbepic/DataAgentBench/01567f48bfcefa108e0596b3de50bccfc6ad6d26/SUBMISSION_RUBRIC.md"
+    },
+    "dab-ui.js": {
+      "sha256": "a65510174c37a5ec69cb848198aa24f822fc627b1ebcbfac7af6f1c64d55b6c1",
+      "url": "https://raw.githubusercontent.com/ucbepic/DataAgentBench/01567f48bfcefa108e0596b3de50bccfc6ad6d26/docs/app.js"
+    },
+    "dab.md": {
+      "sha256": "de8df211ea7b4a74d30d028245669daa94c12587731fa27c7e4666f2a931d3f2",
+      "url": "https://raw.githubusercontent.com/ucbepic/DataAgentBench/01567f48bfcefa108e0596b3de50bccfc6ad6d26/README.md"
+    },
+    "elt-protocol.md": {
+      "sha256": "d7a80982c12f24e7c6eb8364b4d877c91175635312b5ec44cb6636854970aac2",
+      "url": "https://raw.githubusercontent.com/uiuc-kang-lab/ELT-Bench/dd8139a30c34fa0fb654bfa1474d0a21f2e1d7d2/REPRODUCE.md"
+    },
+    "kg-paper.pdf": {
+      "sha256": "92eefcf087fbfe21421bc268705678114b31cd3238068ce49bdad31b19e9d3cb",
+      "url": "https://arxiv.org/pdf/2605.22304"
+    },
+    "lake-paper.pdf": {
+      "sha256": "7bf80703d9a4884465b2f2bf34b43cc93673b80f3f2242d49fd004325395924a",
+      "url": "https://www.vldb.org/pvldb/vol17/p1925-chai.pdf"
+    },
+    "madi-cc_results.json": {
+      "sha256": "6b4ee8f180cf1017856396703b9cbf39a75a1c4e6a4ba2d4d9102a7cc7c0e8b2",
+      "url": "https://raw.githubusercontent.com/wbsg-uni-mannheim/MaDI-Bench/062058d09c8abd97026e6d4e9908b433753f58d3/results/claude%20code/scores/cc_results.json"
+    },
+    "madi-v2.json": {
+      "sha256": "552528118d756eb1c73407fbb043caaf65cb757e1a7c343c7f00fad4fedd0271",
+      "url": "https://raw.githubusercontent.com/wbsg-uni-mannheim/MaDI-Bench/062058d09c8abd97026e6d4e9908b433753f58d3/results/scores_v2.json"
+    },
+    "prep-page.html": {
+      "sha256": "856d7b947405a85b4e8ed0dcd5f7e01f6c197860ae6bf7d977abdd22644c127c",
+      "url": "https://datapreparationbench.github.io/"
+    }
+  },
+  "schema": 1,
+  "scripted_facts": {
+    "delivered": [
+      11,
+      10,
+      9
+    ],
+    "withheld": [
+      2,
+      2,
+      2
+    ]
+  },
+  "transfer_38": {
+    "build": [
+      2,
+      6
+    ],
+    "clean": [
+      3,
+      5
+    ],
+    "curate": [
+      3,
+      4
+    ],
+    "fuse": [
+      4,
+      4
+    ],
+    "investigate": [
+      1,
+      6
+    ],
+    "link": [
+      2,
+      4
+    ],
+    "query": [
+      2,
+      5
+    ],
+    "seek": [
+      3,
+      4
+    ]
+  }
+}

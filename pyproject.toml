@@ -72,7 +72,7 @@ packages = ["nexus", "nexus.algorithms", "nexus.bench", "nexus.harness", "nexus.
 include-package-data = false
 
 [tool.setuptools.package-data]
-vera_data = ["evidence.json"]
+vera_data = ["evidence.json", "standings.json"]
 nexus = ["algorithms/discovery_trees.json", "algorithms/fictional_desks.json", "harness/walkthrough.html", "web/*.html", "web/*.css", "web/*.js", "web/*.svg", "web/vendor/*", "studio/skills/nexus-data/SKILL.md", "studio/skills/nexus-data/agents/*.yaml"]
 
 [tool.pytest.ini_options]

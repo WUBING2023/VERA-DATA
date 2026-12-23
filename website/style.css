@@ -112,3 +112,43 @@ footer {border-top:1px solid var(--rule);gap:18px;flex-wrap:wrap}
   .primary {padding:12px 14px}
   footer {display:grid;gap:8px}
 }
+
+/* The controls switch experiments, never just the comparator on the same run. */
+.method-figure{margin:22px 0;padding:clamp(12px,2vw,25px);background:white;border:1px solid var(--rule)}
+.method-figure img{display:block;width:100%;max-width:1100px;margin:0 auto}
+.method-figure figcaption{font:normal 0.94rem/1.5 Georgia,serif;margin:14px 0 0;color:var(--muted)}
+.contexts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,5vw,76px);margin:36px 0 54px}
+.contexts article{display:flex;flex-direction:column;border-top:2px solid var(--ink);padding-top:18px}
+.contexts article h3{margin:0;font-size:1.3rem}
+.contexts ul{list-style:none;padding:0;margin:0 0 20px;font-variant-numeric:tabular-nums}
+.contexts li{display:grid;grid-template-columns:1.35fr 1fr 66px;gap:10px;align-items:center;padding:9px 5px;
+  border-bottom:1px solid var(--rule);font-size:.86rem;min-height:46px;line-height:1.26}
+.contexts li b{text-align:right}
+.contexts li.local{background:#dff0eb;font-weight:700;color:#045b50}
+.track{background:#dce4e1;height:7px}
+.track i{display:block;background:#768f96;height:100%}
+.local .track i{background:#007364}
+.contexts .note{margin:5px 0 14px}
+.contexts a{margin-top:auto}
+.switcher{display:flex;gap:0;margin:10px 0 12px}
+.switcher button{padding:11px 16px!important;border:1px solid var(--ink);border-radius:0;background:transparent;
+  color:var(--ink);font:600 .86rem/1.3 Arial,sans-serif;cursor:pointer;white-space:normal}
+.switcher button+button{border-left:0}
+.switcher button[aria-pressed="true"]{background:var(--ink);color:white}
+.switcher button:focus-visible{outline-offset:3px}
+#viewnote{margin-bottom:0}
+#results{margin-top:15px}
+.start pre{min-width:0;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:960px){
+  .contexts{grid-template-columns:1fr}
+  .contexts li{min-height:42px;grid-template-columns:1fr 1fr 64px}
+}
+@media(max-width:760px){
+  .method-figure img{max-width:390px}
+  .contexts li{grid-template-columns:minmax(0,1.35fr) minmax(24px,1fr) 63px;gap:5px;font-size:.82rem}
+  .switcher button{padding:10px 9px!important;font-size:.8rem}
+  .contexts{margin:24px 0 42px}
+}
+
+.contexts .position{color:var(--muted);font-size:.92rem}
+.switcher button{height:auto;min-height:44px}

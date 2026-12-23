@@ -1,0 +1,44 @@
+[
+  {
+    "inputs": {
+      "yellow_tripdata_2024-01.parquet": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "taxi_zone_lookup.csv": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+    },
+    "categories": 265,
+    "distinct_pairs": 26335,
+    "zone_id": {
+      "n": 2964624,
+      "rows_changed": 2803858,
+      "joint_mass": 679122,
+      "marginal_mass": 418733
+    },
+    "borough": {
+      "n": 2964624,
+      "rows_changed": 381159,
+      "joint_mass": 190271,
+      "marginal_mass": 126141
+    },
+    "independent_sql_agrees": true
+  },
+  {
+    "inputs": {
+      "yellow_tripdata_2024-02.parquet": "c76c43c18c6c6664080dd920baab4928988d5786a6b65980792ca7cd796f9f20",
+      "taxi_zone_lookup.csv": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed"
+    },
+    "categories": 265,
+    "distinct_pairs": 26576,
+    "zone_id": {
+      "n": 3007526,
+      "rows_changed": 2851061,
+      "joint_mass": 668679,
+      "marginal_mass": 408407
+    },
+    "borough": {
+      "n": 3007526,
+      "rows_changed": 372202,
+      "joint_mass": 178836,
+      "marginal_mass": 113986
+    },
+    "independent_sql_agrees": true
+  }
+]
