@@ -20,16 +20,18 @@ Nexus can inspect structure, measure collisions and check output values. A table
 
 The [router](../src/nexus/algorithms/routing.py) provides hints. Eligible tools depend on the workspace and the task. [Local plans](../src/nexus/harness/local.py) operate on registered handles and permitted fields. The [ordinary execution path](../src/nexus/harness/ordinary.py) also handles typed user requests without loading research cases.
 
-| Operation | Example of an executed calculation | What to verify |
-|---|---|---|
-| Seek | Rank a tracking number against shipment IDs | How many IDs overlap, which scope the key covers, and whether it is unique |
-| Clean | Parse a quantity such as `1,250.00` | Sign, precision, unit and the scope of the edits |
-| Fuse | Reconcile three inspection labels | A disagreement without a majority should remain unresolved |
-| Link | Match entities across two batches | Name alone can be insufficient. Check types and distinct identifiers |
-| Investigate | Combine received purchases with a regional lookup | Missing and duplicate records, lookup identity and per-region totals |
-| Query | Rank stores by sales | Keep tied winners and use the requested grouping |
-| Build | Compare synchronization runs | Missing jobs, failed jobs and pending jobs require different results |
-| Curate | Compare source coverage against example target questions | State the proxy and the downstream population it represents |
+| Operation | Example of an executed calculation | What to verify | Related study and adapter |
+|---|---|---|---|
+| Seek | Rank a tracking number against shipment IDs | How many IDs overlap, which scope the key covers, and whether it is unique | [LakeBench](../src/nexus/bench/seek.py) |
+| Clean | Parse a quantity such as `1,250.00` | Sign, precision, unit and the scope of the edits | [AutoDCWorkflow](../src/nexus/bench/clean.py) |
+| Fuse | Reconcile three inspection labels | A disagreement without a majority should remain unresolved | [MaDI-Bench](../src/nexus/bench/fuse.py) |
+| Link | Match entities across two batches | Name alone can be insufficient. Check types and distinct identifiers | [KGI-Bench](../src/nexus/bench/link.py) |
+| Investigate | Combine received purchases with a regional lookup | Missing and duplicate records, lookup identity and per-region totals | [DataAgentBench](../src/nexus/bench/investigate.py) |
+| Query | Rank stores by sales | Keep tied winners and use the requested grouping | [BIRD Dev](../src/nexus/bench/query.py) |
+| Build | Compare synchronization runs | Missing jobs, failed jobs and pending jobs require different results | [ELT-Bench++](../src/nexus/bench/build.py) |
+| Curate | Compare source coverage against example target questions | State the proxy and the downstream population it represents | [DataPrep-Bench](../src/nexus/bench/curate.py) |
+
+The last column links to [research profiles](../src/nexus/bench/__main__.py) with their own inputs and scoring processes. A workspace plan can combine operations across rows. Its tools come from the [operation catalog](../src/nexus/algorithms/routing.py) and workspace permissions. The agent has no access to the specialist profiles through that catalog. See the [eight comparisons](evaluation.md#recalculate-the-comparisons) for their study conditions.
 
 Run `python -m examples.operations` from the installed source tree. The [nine synthetic examples](../examples/operations.py) supply explicit plans, run real operators, verify the results and check that sources are unchanged. The last example cleans quantities before comparing vendor totals. This checks how the tools compose. It does not evaluate a model's choice of tools. Individual research systems may require additional indexes, classification features or models.
 

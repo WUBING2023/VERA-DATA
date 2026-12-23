@@ -30,7 +30,7 @@ A delivery appears in three systems. Purchasing identifies the supplier, the rec
   </a>
 </p>
 
-[Engine and operating modes](docs/engine.md) · [Routing](src/nexus/algorithms/routing.py) · [Execution](src/nexus/harness/ordinary.py) · [Approval API](src/nexus/api.py)
+[Eight operations and their benchmarks](docs/engine.md#eight-operations) · [Engine and operating modes](docs/engine.md) · [Routing](src/nexus/algorithms/routing.py) · [Execution](src/nexus/harness/ordinary.py) · [Approval API](src/nexus/api.py)
 
 <h2 align="center">A correct join can still reverse a journey</h2>
 
@@ -82,6 +82,8 @@ nexus-local open
 
 ## Benchmark comparisons
 
+[Download the eight comparisons as CSV](docs/benchmark-results.csv) · [Study scope and submission rules](docs/evaluation.md#reporting-and-submissions)
+
 Each column compares one research build of Nexus with its named reference. Scores come from different experiments. Some use published tables or a paper value, others use local ports. Select a benchmark in the [technical report](Report/VERA-DATA-v0.10.0.pdf) for the method, evaluation scope and counterexamples.
 
 <p align="center">
@@ -107,6 +109,7 @@ The offline score command recalculates the eight reported contrasts from [counts
 - [Install and test the package](docs/reproduction.md). The source contains the runtime, tests, independent checks, synthetic examples, figure generators and report sources. External datasets, private traces and model credentials are excluded.
 - [Read the report in English](Report/VERA-DATA-v0.10.0.pdf) or [简体中文](Report/VERA-DATA-v0.10.0-zh.pdf). [Build the PDFs](Report/README.md) with XeLaTeX.
 - [Release notes](CHANGELOG.md) · [SHA-256 checksums](https://github.com/WUBING2023/VERA-DATA/releases/download/v0.10.0/SHA256SUMS) · [Security](SECURITY.md)
+- [Contributing](CONTRIBUTING.md) · [Report a bug](https://github.com/WUBING2023/VERA-DATA/issues)
 
 ## License and citation
 

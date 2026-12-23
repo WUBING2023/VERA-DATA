@@ -45,3 +45,21 @@ def test_checksum_list_has_one_digest_per_asset():
     assert manifest(line) == {"product-0.10.0.zip": "1"*64}
     with pytest.raises(ValueError):
         manifest(line+line)
+
+
+def test_public_csv_matches_reported_comparisons():
+    import csv
+    from vera_data import scores
+
+    with (ROOT / "docs/benchmark-results.csv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f))
+    comparisons = scores.run()["comparisons"]
+    assert sorted(row["benchmark"] for row in rows) == sorted(comparisons)
+    for row in rows:
+        result = comparisons[row["benchmark"]]
+        for key in ("metric", "unit", "reference"):
+            assert row[key] == result[key]
+        decimals = 4 if result["unit"] == "r" else 2
+        for key in ("nexus", "comparator", "difference"):
+            assert row[key] == f"{result[key]:.{decimals}f}"
+        assert (ROOT / "src/nexus/bench" / (row["operation"] + ".py")).is_file()

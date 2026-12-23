@@ -30,7 +30,7 @@ VERA-DATA 的引擎 **Nexus** 会找出能互相印证的记录，比较不同�
   </a>
 </p>
 
-[引擎与运行模式](docs/engine.md) · [操作选择](src/nexus/algorithms/routing.py) · [执行与核验](src/nexus/harness/ordinary.py) · [审批接口](src/nexus/api.py)
+[八项操作与评测映射](docs/engine.md#eight-operations) · [引擎与运行模式](docs/engine.md) · [操作选择](src/nexus/algorithms/routing.py) · [执行与核验](src/nexus/harness/ordinary.py) · [审批接口](src/nexus/api.py)
 
 <h2 align="center">每个编号都能对上，行程方向却可能反了</h2>
 
@@ -82,6 +82,8 @@ nexus-local open
 
 ## 实测对照
 
+[八项实测数据 CSV](docs/benchmark-results.csv) · [引用范围和榜单提交说明](docs/evaluation.md#reporting-and-submissions)
+
 每列都列出了具体基准、任务范围、指标和对照对象。对照包括作者公开结果的复评、论文数值、本地迁移实现和内部方法。点击[中文技术报告](Report/VERA-DATA-v0.10.0-zh.pdf)首页图中的基准名，可跳到相应实验和反例。
 
 <p align="center">
@@ -107,6 +109,7 @@ nexus-local open
 - [安装与测试](docs/reproduction.md)。源码包含运行引擎、测试、独立核验程序、合成示例、技术图生成程序和报告源文件。外部数据集、私有轨迹和模型凭据不随包发布。
 - [中文报告](Report/VERA-DATA-v0.10.0-zh.pdf) · [英文报告](Report/VERA-DATA-v0.10.0.pdf) · [用 XeLaTeX 编译](Report/README.md)
 - [版本说明](CHANGELOG.md) · [SHA-256 校验清单](https://github.com/WUBING2023/VERA-DATA/releases/download/v0.10.0/SHA256SUMS) · [安全说明](SECURITY.md)
+- [参与贡献](CONTRIBUTING.md) · [反馈问题](https://github.com/WUBING2023/VERA-DATA/issues)
 
 ## 许可与引用
 

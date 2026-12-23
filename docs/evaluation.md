@@ -60,6 +60,20 @@ The higher-budget DAB results below form separate experiments. The later systems
 
 An earlier question-dependent program is excluded from the general comparison. No local result here constitutes a submission. On unrelated synthetic workspaces, the ordinary path passed 20/38 first attempts across builds. The report also describes 30/36 completions with scripted business clarifications. Those exercises have different tasks and denominators. They cannot measure an improvement caused by a person. See pp. 14–15 and 21.
 
+## Reporting and submissions
+
+The [CSV](benchmark-results.csv) pairs each displayed result with its reference, population, conditions and [operation](engine.md#eight-operations). It covers the eight main comparisons in the [v0.10.0 report](../Report/VERA-DATA-v0.10.0.pdf). The version identifies the report. Experiments span multiple research builds. Differences are calculated before rounding, in percentage points for percentages and in correlation units for Pearson r.
+
+When citing a row, keep the scope and budget with the score. For example, “On ELT-Bench++ v5, Nexus passed 83 of 202 tables (41.09%) under the local judge. Both systems completed 22 of 100 pipelines.” Reporting only the table rate would hide the pipeline outcome.
+
+| Studies | What the public evidence supports |
+|---|---|
+| [LakeBench](https://github.com/BIT-DataLab/LakeBench), [AutoDCWorkflow](https://github.com/LanLi2017/LLM4DC), [MaDI](https://github.com/wbsg-uni-mannheim/MaDI-Bench), [KGI](https://github.com/ScaDS/KGI-Bench), [DataPrep](https://github.com/OpenDCAI/Data-Preparation-Bench), [ELT](https://github.com/uiuc-kang-lab/ELT-Bench) | Cite the six scoped research results above. As of 22 December 2026 we could not confirm a public score-only submission route in these project READMEs. A local evaluator can require files even when a paper reports one number. Check with the respective maintainers before claiming a listing. |
+| [DataAgentBench](https://github.com/ucbepic/DataAgentBench#readme) | The project excludes benchmark-tuned submissions. Check eligibility and the [artifact requirements](https://github.com/ucbepic/DataAgentBench/blob/main/SUBMISSION_RUBRIC.md) for the exact run. The tuned historical run below is excluded. |
+| [BIRD](https://bird-bench.github.io/) | Both local numbers are for Dev. Follow the organizers’ [Test instructions](https://docs.google.com/document/d/1Rs6d_pcs2vfqW4Ymub7Wb1XtBNlrc-WfH3T7U1ktuBo/edit?usp=sharing) for a separate evaluation on hidden data. |
+
+For a reproducible citation, record the revision of this repository and the study reference. Keep raw model messages, credentials and third-party records out of public reports. An official rank requires a link to the organizer's entry.
+
 ## Before using a historical result
 
 **DataAgentBench.** The 98.33% code review run used official hints and benchmark tuning. It passed 267 of 270 attempts. All three empty answers remain in the denominator. One dataset scored 80% and the other eleven scored 100%, giving 98.33% when each dataset has equal weight. Treat this as a local result. [DataAgentBench currently excludes benchmark-tuned submissions](https://github.com/ucbepic/DataAgentBench#readme). The one-request comparison above has a different budget.
