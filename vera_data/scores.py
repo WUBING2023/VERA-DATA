@@ -134,7 +134,13 @@ def compute(record):
 
 
 def run():
-    return compute(load())
+    from .bird_dev import summarize
+
+    evidence = load()
+    result = compute(evidence)
+    roster = {db: sum(row) for db, row in evidence["comparisons"]["BIRD"].items()}
+    result["separate_conditions"]["bird_dev1106_review"] = summarize(roster)
+    return result
 
 
 def show(data):
@@ -146,3 +152,7 @@ def show(data):
               f"{r['difference']:>+10.{p}f}  {r['reference']}")
     print("Percentages and percentage-point gaps, except Pearson r. Gaps precede rounding.")
     print("Scope: 8 comparisons. See --json and docs/evaluation.md for separate conditions.")
+    if "bird_dev1106_review" in data["separate_conditions"]:
+        from .bird_dev import show as show_bird
+
+        show_bird(data["separate_conditions"]["bird_dev1106_review"])

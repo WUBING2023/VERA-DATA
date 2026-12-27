@@ -33,7 +33,7 @@ def tasks(selector, directory):
     require(set(dev) == set(range(1534)), "Different BIRD dev revision")
     if selector == "default":
         return [dev[0]]
-    if selector in ("all", "r47"):
+    if selector in ("all", "r47", "r48", "r49", "r51", "r53"):
         return [dev[i] for i in range(1534)]
     if selector in {f"batch-{i}" for i in range(1, 7)}:
         start = (int(selector[-1])-1)*256
@@ -110,6 +110,12 @@ def _propose(row, meta, model, engine, spare, protect=None):
 
 
 def solve(job):
+    if job.case in ("r49", "r51", "r53"):
+        from .bird_portfolio import solve as portfolio
+        return portfolio(job)
+    if job.case == "r48":
+        from .bird_grounded import solve as grounded
+        return grounded(job)
     if job.case == "r47":
         from .bird_candidates import solve as candidates
         return candidates(job)
@@ -144,7 +150,7 @@ def solve(job):
 
 
 def grade(job, seal):
-    return evaluate(job, job.pred/"predict_dev.json", frozen=job.case == "r47")
+    return evaluate(job, job.pred/"predict_dev.json", frozen=job.case in {"r47", "r48", "r49", "r51", "r53"})
 
 
 def evaluate(job, path, *, frozen=False):

@@ -80,6 +80,12 @@ nexus-local open
 
 [Use your own files](docs/quickstart.md) · [Connect a local agent](docs/agent.md) · [Try all eight operations](examples/operations.py) · [Python interfaces](docs/engine.md#interfaces)
 
+## BIRD Dev 1106 update
+
+On 1,534 public development questions, reviewing stored candidates with a selector previously fitted on other Dev databases reached **73.14%** (1,122 correct). Reviewing up to nine drafts without that selector reached **70.99%**. Replaying recorded model responses from the questions reached **69.62%**. None is a hidden Test score.
+
+Run `python -m vera_data scores` from this checkout to check the counts. [See the three runs, their inputs and the handoff guide](docs/bird-dev1106.md). The original request-matched comparison below is unchanged.
+
 ## Benchmark comparisons
 
 [Download the eight comparisons as CSV](docs/benchmark-results.csv) · [Study scope and submission rules](docs/evaluation.md#reporting-and-submissions)
