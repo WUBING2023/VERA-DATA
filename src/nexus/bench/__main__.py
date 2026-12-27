@@ -43,6 +43,9 @@ def engine(spec):
     if spec.key == "query":
         paths.append(root/"bench"/"bird_candidates.py")
         paths.append(root/"bench"/"identity_adapter.py")
+        paths.append(root/"bench"/"bird_grounded.py")
+        paths.append(root/"bench"/"bird_portfolio.py")
+        paths.extend((root/"algorithms"/"sql_grounding").glob("*.py"))
     if spec.key == "build":
         paths += [root/"bench"/name for name in ("elt_sources.py", "elt_rest.py", "duckdb_repair.py",
                                                  "elt_contract.py")]
@@ -58,7 +61,7 @@ def engine(spec):
 
 def run_mode(job):
     method = PROFILES[job.spec.key][1]
-    if job.spec.key == "query" and job.case == "r47":
+    if job.spec.key == "query" and job.case in {"r47", "r48", "r49", "r51", "r53"}:
         method = "frozen_candidates"
     if job.spec.key == "build" and job.case in {"rest", "rest-stock"}:
         method = "rest_source_only"
@@ -145,14 +148,14 @@ def main(argv=None):
     parser.add_argument("--out", type=Path)
     parser.add_argument("--data", type=Path, help="Separate precomputed feature root, e.g. MaDI")
     parser.add_argument("--case", default="default",
-                        help="Public case(s). Examples: investigate evidence, build audit@frozen, query r47 or batch-1, "
+                        help="Public case(s). Examples: investigate evidence, build audit@frozen, query r47, r48, r49, r51, r53 or batch-1, "
                              "curate specialist, fuse games/base, build student_loan or rest, link ontology")
     parser.add_argument("--live", action="store_true", help="Enable a bounded, metered benchmark solver")
     parser.add_argument("--max-calls", type=int, default=4)
     args = parser.parse_args(argv)
     if args.command == "list":
         for item in ALGORITHMS:
-            offline = {"query": "r47", "build": "rest, rest-stock", "link": "ontology"}.get(item.key)
+            offline = {"query": "r47, r48, r49, r51, r53", "build": "rest, rest-stock", "link": "ontology"}.get(item.key)
             extra = [f"offline --case {offline}"] if offline else []
             print(item.key, item.benchmark, *PROFILES[item.key], *extra, sep=" | ")
         return 0

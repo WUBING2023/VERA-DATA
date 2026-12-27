@@ -80,6 +80,12 @@ nexus-local open
 
 [接入自己的数据](docs/quickstart.zh-CN.md) · [连接本地 Agent](docs/agent.md) · [试用八项操作](examples/operations.py) · [Python 接口](docs/engine.md#interfaces)
 
+## BIRD Dev 1106 最新进展
+
+在 1,534 道公开开发题上，复核历史候选答对 **1,122 题（73.14%）**。这条流程沿用了在其他开发库上拟合的选择器。去掉它、每题复核最多九份草稿，准确率为 **70.99%**。从问题开始回放已有模型回复，准确率为 **69.62%**。三项均为本地结果，没有隐藏测试集成绩。
+
+在这份源码的根目录运行 `python -m vera_data scores` 即可复算。[查看三种条件和交接说明](docs/bird-dev1106.md#中文交接)。下方保留原来请求次数相同的对照。
+
 ## 实测对照
 
 [八项实测数据 CSV](docs/benchmark-results.csv) · [引用范围和榜单提交说明](docs/evaluation.md#reporting-and-submissions)
