@@ -1,0 +1,59 @@
+\section{Evaluation design}
+\label{sec:design}
+We ask which systems solve the same tasks well, which differences can be attributed to the method under a tighter resource constraint, and which improvements survive a change of evaluation unit. \tab{tab:overview} defines the eight studies. The experiments cover several research builds. None of the following comparisons treats a successful run of one operator as a successful end-to-end deployment.
+
+\input{tab-overview}
+\boldlead{Evidence hierarchy.}
+A leaderboard supplies observations about submitted systems. An archived answer file can be regraded without reproducing the agent that generated it. A port to the same model service narrows a different source of variation, but may omit tools that drive performance in the original system. We report the strongest available public systems alongside the local controls and identify what each comparison can support. We retain incomplete runs, empty outputs and timeouts in the stated denominators. A question that was never scheduled is reported as missing coverage.
+
+\boldlead{Relative placement.}
+For a local percentage $s$ and $m$ public rows $s_j$, we compute $1+\sum_j\mathbf{1}\{s_j>s\}$ after rounding both sides to the precision on display. The denominator for this hypothetical position is $m+1$. This is a count of configurations, not institutions. No VERA-DATA row was listed on either official board at the snapshot date. The other six studies use released tables, paper results or controlled implementations. We found no corresponding public rank for the evaluated variants.
+
+\section{Public references and local controls}
+\label{sec:external}
+\subsection{DataAgentBench}
+DataAgentBench (DAB) evaluates questions across multiple data stores~\cite{dab}. Let $z_{dqj}\in\{0,1\}$ be the validator verdict for trial $j$ of question $q$ on dataset $d$. With $n_d$ questions in that dataset, the reported percentage is
+\begin{equation}
+ S=\frac{100}{12}\sum_{d=1}^{12}\frac{1}{n_d}
+       \sum_{q=1}^{n_d}\frac{1}{5}\sum_{j=1}^{5} z_{dqj}.
+ \label{eq:dab}
+\end{equation}
+A single successful attempt contributes one fifth to its question. Each dataset receives the same weight even though the task counts range from two to thirteen.
+
+\input{fig-context}
+\boldlead{Audited run.}
+The reviewed build used official hints, public-task feedback and a registered, read-only connector. It issued 520 requests through the service alias \texttt{deepseek-flash}. The per-trial cap was four requests. In practice 35 trials needed one, 220 needed two and 15 needed three. Three empty outputs for the first patents question account for all failures. The raw share $267/270=98.89\%$ differs from $(11+12/15)/12=98.33\%$. All 54 questions pass at least once. An any-of-five criterion would incorrectly erase the failures.
+
+\boldlead{Which requests changed an answer?}
+The read-only connector builds typed projections, retaining original identifiers and leaving ambiguous codes unset. Execution returns binding, type or grouping feedback. Of 270 sealed traces, 252 selected a correct first query. Thirty-two stopped there and 220 kept the query after review. A further 15 revised a rejected query once, then kept the revision. Category and function-type checks accounted for five revisions each, a repeated filter for two, and a missing column, ordering and initialization for one each.
+
+Counting unselected first attempts as zero gives 91.30\% under the original weights. The 15 revisions account for 7.03 points, with ten concentrated in one cancer dataset. The 235 keep actions did not replace a query. This decomposition conditions on the same traces. A different agent without review could change the initial proposals.
+
+\boldlead{Published systems.}
+The DAB snapshot~\cite{dabboard} (\fig{fig:context}) contains 46 general-purpose and 29 benchmark-informed entries. Our run is tuned. We compare it numerically only with the expanded list. One of 75 rows is higher, giving \textbf{2 of 76 if inserted}. The default view excludes tuned prompts and is led by AiWork.DataAgent with GPT-6.3 Astra at 91.01\%. The maintainers currently decline new tuned submissions~\cite{dabrules}. We claim no place in the default view.
+
+We verified archived grading records for the three highest published entries. DataGallery on Qwen3.8-Max used a semantic layer and a query-specific evidence bundle. Phoenix-CLI v9 used Claude Opus 5.5. Scout v2 used GLM-5.2 with planning and a workflow compiler. The respective 268, 264 and 262 passes give 99.17\%, 97.50\% and 96.67\%. All their failures occur in AG News. Our three failures in a smaller dataset cost more per miss. The records share validator digests, but the systems differ in tools, priors and compute.
+
+DUO is particularly relevant because its published entry uses DeepSeek V4.1 Flash (92.30\%). Two other author answer files score 96.25\% and 99.58\% with the same validator set~\cite{duo}. Neither was a listed score at extraction. The higher variant uses auxiliary classification information. We did not regenerate the author trajectories. A service alias does not prove equality of the model snapshot.
+
+\boldlead{Resource and transfer checks.}
+A one-request control using Phoenix query tools, without the full CLI agent, scored 65.99\% against 84.16\% for our one-request method. The raw pass counts were 179 and 211. Two stock datasets and the dependency dataset explain 29 of the 32 net gains. An exploratory analysis removing those three reduces the macro gap from 18.17 to 2.37 points. We preserve the full-set result.
+
+A different local build reached 270/270 with 518 calls, and 54/54 on one paraphrase per question. On a separate 76-check business suite that build passed 74 while the reviewed build passed 76. The latter therefore remains the primary archive, despite its 53/54 paraphrase score. This selection reflects a retrospective engineering decision. We exclude earlier programs that recognized original questions. None of these public-task studies is a zero-shot evaluation.
+
+\subsection{BIRD-SQL}
+BIRD measures execution against database contents~\cite{bird}. Our SQLite Dev 20251106 study uses all 1,534 questions in eleven databases. For question $i$, $E_i=1$ if candidate and reference execution finish within the shared 30-second limit and their unordered sets of result tuples agree. Otherwise $E_i=0$. The score is $100\sum_i E_i/1534$. Set agreement does not test multiplicity, order, or equivalence on another database instance.
+
+\boldlead{Public reference.}
+The official Overall EX table orders entries by hidden Test~\cite{birdboard}. SiriusAI-SQL from Tencent leads the machine entries at 83.62 Test, followed by AskData at 83.40 and GrainSQL at 82.95. Their Dev cells do not explicitly carry the New Dev badge. For a narrower comparison, we use the eleven cells whose tooltip identifies Dev 20251106 (\fig{fig:context}). The best is RS at 72.69. Five cells exceed our 68.71, placing it \textbf{6 of 12 if inserted}. The two RS entries have different Test scores. Keeping only the better of those two Dev rows would give 5 of 11. We compare separate submissions and retain both. We have no hidden-Test score.
+
+As a sensitivity check we counted every numeric Dev cell, including one marked Dev24. Of 134 values, 61 exceed ours. SRJ-SQL has the highest value, 84.09, without a version badge. Mixing versions illustrates the spread of published scores but cannot establish a rank.
+
+\boldlead{How the result was obtained.}
+The final selector reused stored SQL candidates from multiple pipelines. It considered physical values, date and unit evidence, and whether a proposal preserved the requested entity. This development process exposed public Dev feedback. It is a study of selection over a finite pool, not a new independent generation from the question. A physical key projection and a distinct-entity count check changed two decisions, both in the development subset. The paired improvement was two questions in both execution orders. For example, removing an identifying key can produce exactly the deduplicated projection of the prior result with fewer rows. This provides direct evidence of entity collapse. Against an earlier selector, 40 queries changed and 13 net passes were added in the initial evaluation. Nine arose in the 600-question development group and four in the remaining 934 Dev questions. Neither group is a hidden test.
+
+The same exported SQL yielded 1,055 passes initially and 1,054 on reverse evaluation and export readback. In exactly one case, the reference query finished in 25.578 seconds initially, then timed out. We take the readback value, $1{,}054/1{,}534=68.71\%$. This is 3.98 points below the leading marked Dev cell and 0.06 below the displayed Claude Opus 4.6 baseline. That second gap is approximately a single verdict. The 480 failures include 444 nonempty disagreements, 31 empty mismatches and five timeouts, four in reference execution. Accuracy declines from 677/860 on simple questions to 289/443 on moderate and 88/231 on challenging questions.
+
+\input{tab-bird}
+\boldlead{Comparing generation methods.}
+The four complete Flash runs in \tab{tab:bird} used the same frozen judge. The AskData port passed 137 questions missed by the original VERA-DATA generator and lost 81. Generation files did not always match the final database bytes. Restricting the diagnostic to six databases where all four systems saw exactly those bytes leaves 834 questions. AskData still leads by 25. The subset changes the database mix and does not replace the full score. In the full set, Formula 1 and Thrombosis Prediction account for 34 of the 52 net additional passes of the CHESS port. Pooling the later selector with these generators would double-count reused candidates.

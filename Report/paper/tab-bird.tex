@@ -1,0 +1,14 @@
+\begin{table}[!t]\centering
+\caption{\textbf{\bi{BIRD generation under one frozen judge.}{同一冻结裁判下的 BIRD 生成结果。}}
+\bi{Correct answers and EX. The right column restricts generation to byte-identical databases. Tool and token budgets differ.}{列出正确题数与 EX。右列仅含四方数据库相同的题。工具和词元预算仍有差异。}}\label{tab:bird}
+\dense
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+\bi{Flash implementation}{Flash 实现}& \bi{All 1,534}{全量 1,534} & \bi{Shared 834}{同库 834}\\\midrule
+\bi{AskData port}{AskData 迁移} & 1,007 (65.65) & 578 (69.30)\\
+\bi{CHESS, two templates}{CHESS 双模板} & 1,003 (65.38) & 566 (67.87)\\
+\rowcolor{Soft}\VD & 951 (61.99) & 553 (66.31)\\
+\bi{SchemaGate port}{SchemaGate 迁移} & 897 (58.47) & 509 (61.03)\\
+\bottomrule
+\end{tabular*}
+\end{table}

@@ -1,6 +1,8 @@
 # What the reported scores measure
 
-[Home](../README.md) · [English technical report](../Report/VERA-DATA-v0.10.0.pdf) · [中文技术报告](../Report/VERA-DATA-v0.10.0-zh.pdf) · [Run the checks](reproduction.md)
+[Home](../README.md) · [English technical report](../Report/VERA-DATA-Research-20261223.pdf) · [中文技术报告](../Report/VERA-DATA-Research-20261223-zh.pdf) · [Run the checks](reproduction.md)
+
+**23 December research revision.** See the [public reference guide](standings.md) for the full DAB and BIRD score context, [original release report](../Report/VERA-DATA-v0.10.0.pdf) and [report CSV](report-results.csv). The table below preserves the 22 December experiments, including one-call DAB and the older paired BIRD database. For BIRD, the frozen raw-generation experiment, the original shared value processing and the final selector answer three different questions.
 
 In the LakeBench study an analyst saw 711 additional relevant tables across 31,710 recommendation slots. On BIRD the baseline answered 55 more questions correctly. On ELT-Bench the extra 11 passing tables did not increase the number of complete pipelines. What counts as an improvement depends on the unit of work.
 
@@ -17,8 +19,10 @@ The [calculation](../vera_data/scores.py) checks the digest, coverage and denomi
 
 <picture>
   <source media="(max-width: 760px)" srcset="figures/benchmarks-mobile-en.svg">
-  <img src="figures/benchmarks-en.svg" alt="Eight contrasts with the particular references used in the report. BIRD favors the CHESS port.">
+  <img src="figures/benchmarks-en.svg" alt="Revised report with public context for the tuned DataAgentBench run and BIRD Dev.">
 </picture>
+
+### Earlier experiments and request controls
 
 | Task and population | Metric | Nexus | Reference | Difference | Reference conditions |
 |---|---|---:|---:|---:|---|
@@ -62,7 +66,7 @@ An earlier question-dependent program is excluded from the general comparison. N
 
 ## Reporting and submissions
 
-The [CSV](benchmark-results.csv) pairs each displayed result with its reference, population, conditions and [operation](engine.md#eight-operations). It covers the eight main comparisons in the [v0.10.0 report](../Report/VERA-DATA-v0.10.0.pdf). The version identifies the report. Experiments span multiple research builds. Differences are calculated before rounding, in percentage points for percentages and in correlation units for Pearson r.
+The [original CSV](benchmark-results.csv) pairs each earlier result with its reference, population, conditions and [operation](engine.md#eight-operations). It covers the eight main comparisons in the [v0.10.0 report](../Report/VERA-DATA-v0.10.0.pdf). The version identifies the report. Experiments span multiple research builds. Differences are calculated before rounding, in percentage points for percentages and in correlation units for Pearson r.
 
 When citing a row, keep the scope and budget with the score. For example, “On ELT-Bench++ v5, Nexus passed 83 of 202 tables (41.09%) under the local judge. Both systems completed 22 of 100 pipelines.” Reporting only the table rate would hide the pipeline outcome.
 

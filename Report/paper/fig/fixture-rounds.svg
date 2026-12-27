@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="264" viewBox="0 0 1220 264" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How fixture rounds expose a team role reversal</title><desc id="figure-desc">All assignments change. Retaining league, season and stage raises marginal TV to 100%, versus an exact expectation of 68.42% for size-matched random rounds.</desc>
+<rect x="0" y="0" width="1220" height="264" fill="#FFFFFF" stroke="none" stroke-width="1.6" rx="0"/>
+<text x="1" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">a</text>
+<text x="37" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Retained match context</text>
+<text x="549" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">TV (%)</text>
+<path d="M0 41 L552 41" fill="none" stroke="#12273E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="5" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Grouping</text>
+<text x="322" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">Groups</text>
+<text x="426" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">Joint</text>
+<text x="545" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#12273E">Marginal</text>
+<path d="M0 90 L552 90" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="5" y="116" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.8" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">None</text>
+<text x="322" y="116" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">1</text>
+<text x="426" y="116" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">0.56</text>
+<text x="545" y="116" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">0.04</text>
+<path d="M0 129 L552 129" fill="none" stroke="#CCD7E0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="5" y="155" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.8" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">League, season</text>
+<text x="322" y="155" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">88</text>
+<text x="426" y="155" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">1.46</text>
+<text x="545" y="155" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="normal" font-style="normal" text-anchor="end" fill="#12273E">0.05</text>
+<rect x="0" y="168" width="552" height="37" fill="#E0F4EE" stroke="none" stroke-width="1" rx="4"/>
+<text x="5" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.8" font-weight="bold" font-style="normal" text-anchor="start" fill="#006F69">League, season, round</text>
+<text x="322" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">3,060</text>
+<text x="426" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">100.00</text>
+<text x="545" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">100.00</text>
+<text x="5" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="17.4" font-weight="normal" font-style="normal" text-anchor="start" fill="#425871">1,425 of 1,481 team totals changed.  40,127 goals in both plans.</text>
+<text x="597" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#2857B4">b</text>
+<text x="633" y="25" font-family="Lato, Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Effect beyond group size</text>
+<path d="M597 41 L1218 41" fill="none" stroke="#12273E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="608" cy="71" r="6" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.7"/>
+<text x="624" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Random allocation (exact mean)</text>
+<path d="M932 71 L939 64 L946 71 L939 78 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="955" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="normal" font-style="normal" text-anchor="start" fill="#12273E">Actual rounds</text>
+<text x="1215" y="77" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18.5" font-weight="bold" font-style="normal" text-anchor="end" fill="#425871">Gain (pp)</text>
+<path d="M728 99 L728 213" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="728" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">0%</text>
+<path d="M818.25 99 L818.25 213" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="818.25" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">25%</text>
+<path d="M908.5 99 L908.5 213" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="908.5" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">50%</text>
+<path d="M998.75 99 L998.75 213" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="998.75" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">75%</text>
+<path d="M1089 99 L1089 213" fill="none" stroke="#CCD7E0" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+<text x="1089" y="242" font-family="Lato, Arial, Helvetica, sans-serif" font-size="18" font-weight="normal" font-style="normal" text-anchor="middle" fill="#425871">100%</text>
+<text x="599" y="128" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Joint</text>
+<path d="M728 122 L1089 122" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1079.16 122 L1089 122" fill="none" stroke="#006F69" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1079.16" cy="122" r="6" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.8"/>
+<path d="M1082.3 122 L1089.0 115.3 L1095.7 122 L1089.0 128.7 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1066.16" y="113" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#2857B4">97.27</text>
+<text x="1215" y="128" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">+2.73</text>
+<text x="599" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="start" fill="#12273E">Marginal</text>
+<path d="M728 188 L1089 188" fill="none" stroke="#CCD7E0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M975 188 L1089 188" fill="none" stroke="#006F69" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="975" cy="188" r="6" fill="#FFFFFF" stroke="#2857B4" stroke-width="2.8"/>
+<path d="M1082.3 188 L1089.0 181.3 L1095.7 188 L1089.0 194.7 Z" fill="#006F69" stroke="#006F69" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="962" y="179" font-family="Lato, Arial, Helvetica, sans-serif" font-size="19" font-weight="bold" font-style="normal" text-anchor="end" fill="#2857B4">68.42</text>
+<text x="1215" y="194" font-family="Lato, Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" font-style="normal" text-anchor="end" fill="#006F69">+31.58</text>
+</svg>

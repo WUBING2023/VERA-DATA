@@ -36,8 +36,8 @@ const studies = {
   "AutoDCWorkflow": ["Clean", "142 requests on 96 tables, including 24 zero scores. The deterministic workflow used public feedback. The reference is a published result."],
   "KGI-Bench": ["Link", "Final cumulative facts after three RDF updates to MovieKG. Both sides used three DeepSeek Flash requests. A separate text-only run scored 16.12%."],
   "LakeBench": ["Seek", "OpenData Join with 3,171 query columns, including 68 without eligible positives. The ranker used 53,160 supplied training pairs."],
-  "DataAgentBench": ["Investigate", "54 questions × 5 attempts, official hints and one DeepSeek Flash request per attempt. The 12 datasets receive equal weight. The tuned 98.33% historical run used a different budget."],
-  "BIRD": ["Query", "Dev 1106 only. Two fresh candidates per question yielded 963 correct answers out of 1,534. The reference answered 1,018 correctly. The separate 68.71% readback reused stored candidates."],
+  "DataAgentBench": ["Investigate", "267 of 270 trials passed. Pass@1 gives each of 12 datasets equal weight. This run used hints and public feedback. The highest listed system used a different model and a semantic layer."],
+  "BIRD": ["Query", "1,054 of 1,534 passed on the exported SQL. Selection reused candidates. The highest visible Dev score with the same version label is 72.69%. No hidden Test result is available."],
   "ELT-Bench": ["Build", "ELT-Bench++ v5 local evaluation. Nexus passed 83 of 202 target tables and the reference passed 72. Both completed 22 of 100 pipelines."],
   "DataPrep-Bench": ["Curate", "Mean of nine correlations across three domains and three models. The local control uses existing features. Omitting science reduces the difference to about 0.00014."]
 };
@@ -49,7 +49,45 @@ function append(parent, tag, text, className) {
   parent.append(node);
   return node;
 }
+const notes = {
+  DataAgentBench: {
+    title: "DataAgentBench", metric: "Stratified Pass@1",
+    explanation: "The expanded list includes tuned entries. Our 520-request run used public feedback and is ineligible for new submissions.",
+    url: "https://ucbepic.github.io/DataAgentBench/",
+    control: "One Flash request per attempt. Our 211 passes and the query-tool port’s 179 use equal dataset weights. The control omits the full Phoenix agent."
+  },
+  BIRD: {
+    title: "BIRD-SQL", metric: "Dev 20251106 EX",
+    explanation: "Scores show New Dev. Test labels identify two RS entries. With mixed versions, 61 of 134 Dev values are higher.",
+    url: "https://bird-bench.github.io/",
+    control: "Earlier database, two Flash calls per question, shared lookup and normalization. The CHESS templates omit the full repair loop. On the frozen judge without the shared pass, the scores are 61.99% and 65.38%."
+  }
+};
+
+for (const [name, row] of Object.entries(evidence.context)) {
+  const note = notes[name];
+  const panel = append(document.querySelector("#contexts"), "article", "");
+  append(panel, "h3", note.title);
+  append(panel, "p", note.metric + "  ·  selected scores", "note");
+  const list = append(panel, "ul", "");
+  for (const [method, score] of row.examples) {
+    const own = method === "VERA-DATA";
+    const li = append(list, "li", "", own ? "local" : "");
+    append(li, "span", own ? method + " · local" : method);
+    const track = append(li, "span", "", "track");
+    append(track, "i", "").style.width = score + "%";
+    append(li, "b", score.toFixed(2) + "%");
+  }
+  const n = row.higher + row.equal + row.lower;
+  append(panel, "strong", row.higher + " of " + n + " public scores higher");
+  append(panel, "div", "If inserted by score: " + (row.higher + 1) + " of " + (n+1), "position");
+  append(panel, "p", note.explanation, "note");
+  const anchor = append(panel, "a", "Official score list ↗", "link");
+  anchor.href = note.url;
+}
+
 const results = document.querySelector("#results");
+const nodes = new Map();
 const header = append(results, "div", "", "row labels");
 for (const title of ["Study / metric", "Operation", "Nexus", "Reference", "Gap", ""]) {
   append(header, "span", title);
@@ -57,6 +95,7 @@ for (const title of ["Study / metric", "Operation", "Nexus", "Reference", "Gap",
 for (const [name, row] of Object.entries(evidence.studies)) {
   const [operation, scope] = studies[name];
   const item = append(results, "details", "");
+  nodes.set(name, item);
   const line = append(item, "summary", "", "row");
   const label = {"BIRD": "BIRD Dev", "ELT-Bench": "ELT-Bench++ v5"}[name] || name;
   const title = append(line, "strong", label);
@@ -74,6 +113,34 @@ for (const [name, row] of Object.entries(evidence.studies)) {
   append(info, "a", operation + " research adapter ↗", "link").href =
     "https://github.com/WUBING2023/VERA-DATA/blob/main/src/nexus/bench/" + operation.toLowerCase() + ".py";
 }
+
+function selectView(arm) {
+  const control = arm === "control";
+  for (const btn of document.querySelectorAll("[data-arm]")) {
+    btn.setAttribute("aria-pressed", String(btn.dataset.arm === arm));
+  }
+  for (const name of Object.keys(evidence.controls)) {
+    const element = nodes.get(name);
+    const row = (control ? evidence.controls : evidence.studies)[name];
+    const cells = element.querySelector("summary").children;
+    cells[0].querySelector("small").textContent = row.metric;
+    cells[2].textContent = row.nexus + "%";
+    cells[3].textContent = row.comparator + "%";
+    const positive = Number(row.difference) > 0;
+    cells[4].textContent = (positive ? "+" : "") + row.difference + " pp";
+    cells[4].className = positive ? "gain" : "loss";
+    const body = element.querySelector(".info").children;
+    body[0].textContent = control ? notes[name].control : studies[name][1];
+    body[1].textContent = "Reference — " + row.reference;
+  }
+  document.querySelector("#viewnote").textContent = control
+    ? "Earlier one-call DAB and two-call BIRD runs. These ports omit parts of the original agents."
+    : "DataAgentBench and BIRD compare with the highest published value in each stated group.";
+}
+for (const btn of document.querySelectorAll("[data-arm]")) {
+  btn.addEventListener("click", () => selectView(btn.dataset.arm));
+}
+selectView("report");
 
 const {boroughs, by_pickup_then_dropoff: counts, trips, swapped_names_would_change: changed} = evidence.taxi;
 const from = document.querySelector("#from");
@@ -117,3 +184,11 @@ swap.onclick = () => {
 };
 update();
 document.querySelector("#interactive").hidden = false;
+
+// Resolve the documentation and source links in a downloaded source archive.
+if (location.protocol === "file:") {
+  const prefix = "https://github.com/WUBING2023/VERA-DATA/blob/main/";
+  for (const a of document.links) {
+    if (a.href.startsWith(prefix)) a.href = "../" + a.href.slice(prefix.length);
+  }
+}

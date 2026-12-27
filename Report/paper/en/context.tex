@@ -1,0 +1,27 @@
+\subsection{Recovering evidence from context}
+\label{sec:context}
+The previous experiment removed information. We next ask how much of it can be recovered without retaining a record identifier. Let $C$ be a permitted attribute fixed on each record under both plans. If $U$ denotes the observed label or pair, including $C$ gives
+\begin{equation}
+ d(C,U)=\sum_c \frac{n_c}{n}\,
+    \operatorname{TV}(P_0(U\mid c),P_1(U\mid c)).
+ \label{eq:context}
+\end{equation}
+The context counts $n_c$ are the same under both plans, so the identity follows by factoring $n_c/n$ out of each block of the absolute sum. Dropping $C$ can only decrease this distance or leave it unchanged. In the implementation we add integer numerators across contexts before dividing by $n$. Giving every group equal weight would answer a different question.
+
+\input{fig-fixture}
+\boldlead{Second source.}
+We used the Match and Team relations in the European Football database of BIRD Dev~\cite{birddata}. This intervention did not read questions, reference answers or predicted SQL. The 299 team identifiers are unique. All 25,979 matches retain two valid links after the home and away identifiers are exchanged. We keep the home-goal value fixed and attribute it to the team occupying the home role. The total remains 40,127 goals, but 1,425 of 1,481 totals by league, season and team change (96.22\%). Separate SQLite aggregations reproduced these counts and all six distance numerators.
+
+Without context, the home and away team distributions differ by only $10/25{,}979=0.0385\%$ in TV. Retaining league and season raises the numerator to 14. Adding the round yields 25,979 (\fig{fig:fixture}). In this file, within each round of each league-season, no team appears on both sides. The supports are disjoint. The schedule alone cannot identify which role is home.
+
+\subsection{Controlling for the size of each group}
+Small groups alone can make a discrepancy conspicuous. To isolate this effect we assign matches uniformly to existing round slots within each league-season. This preserves every ordered pair, the number of rounds and each round size. It deliberately permits impossible fixtures, since the objective is to remove scheduling information.
+
+In a block of $N$ matches, suppose disjoint categories $A,B$ occur $a,b$ times. For a round of size $k$ the probability of observing $i,j$ such matches is
+\begin{equation}
+ q_{ij}=\frac{\binom a i\binom b j\binom{N-a-b}{k-i-j}}{\binom N k}.
+ \label{eq:control}
+\end{equation}
+For marginal TV the categories are one team at home and away. For joint TV they are one ordered pair and its reverse. Summing $\sum_{ij}(i-j)_+ q_{ij}$ over labels and rounds and dividing by $n$ gives the exact mean distance by linearity of expectation. Here $x_+=\max(x,0)$. No independence across rounds is needed.
+
+The size control gives 97.27\% joint TV but only 68.42\% marginal TV. Real rounds add 2.73 and 31.58 percentage points respectively. Most of the joint separation is available under arbitrary small groups. A single team with its round retains substantially more evidence than grouping by size alone would predict. Neither comparison certifies meaning or measures errors made by an agent.

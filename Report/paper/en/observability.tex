@@ -1,0 +1,10 @@
+\subsection{What could an ideal observer distinguish?}
+Consider an observer who knows both empirical distributions. Draw a record uniformly and choose the declared or reversed plan with equal probability. The observer sees just one outcome $u$ and must identify the plan. If the outcome laws are $P_0,P_1$, choosing the more likely plan at each $u$ achieves
+\begin{equation}
+ \Pr(\text{correct})=\tfrac12\sum_u\max\{P_0(u),P_1(u)\}
+ =\frac{1+d}{2},
+ \label{eq:observer}
+\end{equation}
+where $d$ is the TV distance of these laws~\cite{tv}. With a unique record index attached to the ordered pair, observations from different records cannot cancel, and $d=d_{\rm row}$. Removing the index gives $d_{\rm joint}$. Retaining only the first field gives $d_{\rm marg}$. This calculation is conditional on two specified plans and known empirical counts. It says nothing about which plan the business intended.
+
+\boldlead{Implementation.} A sparse counter suffices. For each occupied pair $(i,j)$ we add $\max(C_{ij}-C_{ji},0)$ to a joint accumulator and update the balances of $i$ and $j$ by $+C_{ij}$ and $-C_{ij}$. Summing positive balances gives the marginal numerator. Both calculations count one side of an equal positive and negative mass, avoiding floating-point subtraction. The implementation returns aggregate counts without emitting row identifiers.

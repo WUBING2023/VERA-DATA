@@ -1,0 +1,13 @@
+% A self-contained application page. The clinical example does not change the benchmark set.
+\twocolumn[{
+\captionsetup{hypcap=false}
+\section{\bi{Linking hospital laboratory records to the correct unit stay}{医疗应用　一次住院多次入科，检验记录归给哪一次？}}
+\label{app:icu}
+\noindent\bi{A hospital data team needs one row per unit stay for a first-day research dataset. What fraction of stays have at least one documented laboratory draw during the first 24 hours, while the patient is still in the unit? In the public eICU sample, \textbf{2,284 of 2,508 eligible stays (91.07\%)} meet that definition. Assigning one answer to an entire admission gives 95.10\%.}{医院数据团队要建立一份入科首日的科研数据集，每次入住监护单元保留一行。研究人员想知道，入科后 24 小时内、且离开该单元前，有多少次入住至少留有一条检验采样记录？在 eICU 公开样本中，\textbf{2,508 次可评价的入住中有 2,284 次符合条件，占 91.07\%}。如果同一次住院共用一个判定，比例会变成 95.10\%。}\par
+\vspace{9pt}
+\centering\includegraphics[width=\textwidth]{fig/icu-stays.pdf}
+\captionof{figure}{\textbf{\bi{The unit of attribution changes the answer.}{影响检验归属的两个判断。}} \bi{(a) Schematic only. Each stay starts its own clock. The second draw occurs after exit. It would count if we ignored exit, or if the record in A could qualify B. (b) Measured counts in eICU-CRD Demo v2.0.1. Each alternative changes one rule and keeps the denominator fixed.}{左图为示意。两次入科各自计时。第二次入住的采样发生在出科之后。忽略出科时间，或把第一次的记录沿用到第二次，都会把第二次误计为有记录。右图为 eICU 公开样本实测值。两项对照各改变一个条件，分母保持不变。}}
+\label{fig:icu}
+\par\vspace{6pt}
+}]
+\input{\languagepath/icu}

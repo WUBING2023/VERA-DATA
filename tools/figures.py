@@ -11,7 +11,6 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from vera_data.scores import run  # noqa: E402
 
 FIG = ROOT / "docs/figures"
 INK, MUTED, RULE, PALE = "#102435", "#425C72", "#CADAE4", "#F0F5F8"
@@ -235,113 +234,6 @@ def architecture(small):
     c.save("architecture", small)
 
 
-PANELS = [
-    ("LakeBench", "Find tables", "3,171 queries", "P@10", "DeepJoin", "Enhanced port"),
-    ("AutoDCWorkflow", "Clean", "142 requests", "Answer F1", "Gemma 2 27B", "Paper, Table 7"),
-    ("MaDI-Bench", "Fuse", "20 tasks", "Strict fusion", "Claude Code P4", "Rescored tables"),
-    ("KGI-Bench", "Link facts", "3 RDF batches", "Final fact F1", "RDF_llm", "Port"),
-    ("DataAgentBench", "Reconcile", "54 tasks × 5", "Macro Pass@1", "Phoenix", "Query-tool port"),
-    ("BIRD", "Query", "1,534 questions", "Execution", "CHESS", "Two-template port"),
-    ("ELT-Bench", "Build tables", "202 targets", "Tables passed", "OpenHands SDK", "Resumed port"),
-    ("DataPrep-Bench", "Rank sources", "3 domains", "Pearson r", "DAS", "Internal control"),
-]
-
-
-def benchmarks(small):
-    results = run()["comparisons"]
-    c = Canvas(390 if small else 1080, 1438 if small else 833, "Eight separate benchmark comparisons",
-               "Seven percentage metrics and one correlation. Each column compares the Nexus engine "
-               "with the reference named in that column. BIRD favors the reference.")
-    if small:
-        c.left(12, 24, "VERA-DATA", 20, INK, True)
-        c.right(378, 24, "Eight comparisons", 15.6, MUTED)
-        c.line(12, 36, 378, 36)
-        c.left(12, 57, "Nexus less reference. Gaps use unrounded scores.", 13.7, MUTED)
-    else:
-        c.left(14, 31, "VERA-DATA", 24, INK, True)
-        c.line(174, 13, 174, 35, "#91A6B7", 1.3)
-        c.left(193, 31, "Eight separate benchmark comparisons", 21, INK)
-        c.right(1064, 30, "Research builds   ·   December 2026", 16.5, MUTED)
-        c.line(14, 46, 1066, 46)
-    cols = 2 if small else 4
-    w = 141 if small else 231
-    x0 = 94 if small else 142
-    size = 14 if small else 17
-    label_x = 9 if small else 14
-    for page in range(8//cols):
-        y = (74+page*333) if small else (62+page*357)
-        segment = PANELS[page*cols:(page+1)*cols]
-        start = page*cols
-        strip, color = [(MINT, TEAL), (SKY, BLUE)][int(start>=4)]
-        c.start(0, y)
-        field = "Prepare the data" if start < 4 else "Use the data"
-        c.left(label_x, 20, "Operation", size, INK, True)
-        if not small:
-            c.rect(x0, 0, 4*w-2, 28, strip, 2)
-            c.text(x0+2*w-1, 20, field, 17.7, color, True)
-            c.line(x0, 28, x0+4*w-2, 28, mix(color, WHITE, .16), 2)
-            for j, row in enumerate(segment):
-                c.text(x0+w*(j+.5), 52, row[1], 17, color, True)
-                c.line(x0+w*j+4, 61, x0+w*(j+1)-5, 61)
-        else:
-            for j,row in enumerate(segment):
-                c.rect(x0+w*j, 0, w-3, 28, strip, 2)
-                c.line(x0+w*j, 28, x0+w*(j+1)-3, 28, color, 1.5)
-                c.text(x0+w*(j+.5), 20, row[1], 15.5, color, True)
-        c.start(0, -30 if small else 0)
-        for i,t in enumerate(("Benchmark","Coverage","Measure","Reference","Evidence")):
-            c.left(label_x, 84+i*23, ("Study" if small and i==0 else t), size-1 if small else size-.7, MUTED)
-        for j, (key, _, scope, metric, control, seen) in enumerate(segment):
-            mid = x0+(j+.5)*w-1.5
-            if j:
-                c.line(x0+j*w-1.5, 66, x0+j*w-1.5, 346, "#DAE5ED", .9)
-            for i,text in enumerate((key, scope, metric, control, seen)):
-                font = (13.8 if len(text) > 14 else 14.2) if small else [18.2,16,16.4,16.3,15.1][i]
-                c.text(mid, 84+i*23, text, font, [INK, MUTED, INK, TEAL, MUTED][i], i in (0, 3))
-        c.left(label_x, 209, "Nexus", size+.6, FIRE, True)
-        c.left(label_x, 245, "Ref.", size+.6, TEAL, True)
-        c.left(label_x, 296, "Score gap", size-.3, INK, True)
-        c.left(label_x, 316, "pp" if (start+cols < 8) else "pp or Δr", size-1, MUTED)
-        for j,(key,*_) in enumerate(segment):
-            row = results[key]
-            unit_r = row["unit"] == "r"
-            mid = x0+(j+.5)*w-1.5
-            prec = 4 if unit_r else 2
-            for idx,name in enumerate(("nexus", "comparator")):
-                value = row[name]
-                fill = ("#F59483","#79CBDB")[idx]
-                strength = .09+.81*(value if unit_r else value/100)
-                c.rect(x0+w*j+2, 186+36*idx, w-7, 33, mix(WHITE,fill,strength), 3.7)
-                c.text(mid, 209+36*idx, f"{value:.{prec}f}"+("" if unit_r else "%"), 19 if small else 21,
-                       INK, value == max(row["nexus"],row["comparator"]))
-            delta = row["difference"]
-            x = x0+w*j+2
-            y0 = 320
-            # All seven percentage gaps use the same scale. Correlation has its own axis.
-            unit = "Δr" if unit_r else "pp"
-            if unit_r:
-                c.rect(x, 262, w-7, 84, "#F3F6FC", 2)
-            scale = (3400 if unit_r else 2.05)
-            for tick in (10, 20) if not unit_r else (.005,.01):
-                c.line(x, y0-scale*tick, x+w-7, y0-scale*tick, "#D9E5EE", .85, dash=True)
-            c.line(x, y0, x+w-7, y0, "#6D879E", 1.1)
-            c.rect(mid-(13 if small else 21), min(y0, y0-scale*delta), 26 if small else 42, abs(scale*delta),
-                   RED if delta>0 else CYAN)
-            lit = f"{delta:+.{prec}f}".replace("-","−")
-            c.text(mid, y0-scale*delta + (-6 if delta > 0 else 17),
-                   f"{lit} {unit}", 14 if small else 16, FIRE if delta>0 else TEAL, True)
-        c.end()
-        c.end()
-    c.line(12, c.h-47, c.w-12, c.h-47)
-    if small:
-        c.left(12, c.h-26, "pp = percentage points. Δr = difference in r.", 13.4, MUTED)
-        c.left(12, c.h-7, "Each column has its own protocol and comparator.", 13.4, MUTED)
-    else:
-        c.left(14, c.h-19, "Gap = Nexus − reference, before rounding", 16.4, INK, True)
-        c.right(1064, c.h-19, "pp = percentage points    ·    Δr = change in correlation, separate scale", 16, MUTED)
-    c.save("benchmarks", small)
-
-
 def taxi(small):
     result = json.loads((ROOT / "docs/taxi-result.json").read_text("utf-8-sig"))
     routes = result["by_pickup_then_dropoff"]
@@ -450,99 +342,10 @@ OPERATIONS = [
 ]
 
 
-def engine(small):
-    c = Canvas(390 if small else 1080, 1172 if small else 426,
-               "VERA-DATA and the Nexus governance engine",
-               "A workspace or approved client supplies a question. The scope limits the usable inputs. "
-               "The plan can combine eight methods. Checks and approval precede governed delivery.")
-    # Endpoints are illustrative. These icons do not depict measured scores.
-    sc = 1.12 if small else 1
-    c.start(*((34,14,sc) if small else (15,12)))
-    c.header("a", "Scope the request", 278)
-    c.rect(0,46,278,34,SKY,4)
-    c.text(139,68,"Workspace   /   CLI   /   MCP",16,BLUE,True)
-    c.line(139,81,139,98,MUTED,1.2,arrow=True)
-    c.rect(0,102,278,62,PALE,3)
-    c.text(139,125,"Business question",16.2,INK,True)
-    c.text(139,147,"Entity, time range and output unit",14,MUTED)
-    for j,(name,kind,col) in enumerate((("Tables","SQLite",BLUE),("Files","CSV",AQUA),("Rules","NDJSON",FIRE))):
-        x=46+92*j
-        table_icon(c,x-17,190,col,kind)
-        c.text(x,243,name,15,INK,True)
-        c.line(x,252,x,266,col,1.25)
-    c.line(46,266,230,266,MUTED,1.1)
-    c.line(139,266,139,284,MUTED,1.3,arrow=True)
-    c.rect(0,287,278,44,MINT,2)
-    c.text(139,305,"Authorized snapshot",15.8,TEAL,True)
-    c.text(139,322,"Fields, purpose and version",13.6,TEAL)
-    c.end()
-    if not small:
-        c.curve("M293,145 H310 Q317,145 317,152 V184",BLUE,1.5)
-        c.curve("M293,319 H310 Q317,319 317,312 V184",TEAL,1.5)
-        c.dot(317,184,3.8,INK)
-        c.line(320,184,335,184,MUTED,1.5,arrow=True)
-    else:
-        c.line(192,391,192,410,MUTED,1.5,arrow=True)
-    c.start(*((12,425,.93) if small else (340,12)))
-    c.header("b", "Plan with the Nexus engine", 392)
-    c.text(196,58,"Route only the operations the question needs",15,MUTED)
-    # The tapering sweeps show alternative routes, not data volumes.
-    for j,(title,detail,col) in enumerate(OPERATIONS):
-        y=86+31*j
-        c.curve(f"M7,172 C31,172 23,{y} 47,{y}",col,1.7)
-        c.curve(f"M345,{y} C368,{y} 367,214 385,214",col,1.6)
-        c.rect(47,y-12,298,24,mix(WHITE,col,.115),2)
-        c.rect(47,y-12,3.5,24,col)
-        c.left(59,y+5.3,title,15.1,col,True)
-        c.left(153,y+5.3,detail,14.5,INK)
-    c.dot(7,172,4.7,WHITE,INK,1.8)
-    c.dot(385,214,4.7,WHITE,INK,1.8)
-    c.end()
-    if not small:
-        c.line(732,226,755,226,MUTED,1.45,arrow=True)
-    else:
-        c.line(192,734,192,751,MUTED,1.5,arrow=True)
-
-    c.start(*((28,763,1.035) if small else (759,12)))
-    c.header("c","Check the proposed dataset",303)
-    # Sample, check and trace a relation. Each output column has its own inputs.
-    for col, xx in [(BLUE,16),(TEAL,130),(FIRE,243)]:
-        for i in range(3):
-            for j in range(4):
-                c.rect(xx+12*j,48+7*i,10.6,5.9,mix(WHITE,col,1 if not i else .25+.32*(j==1)))
-        c.curve(f"M{xx+18},69 C{xx+18},90 152,71 152,96",col,1.4)
-    c.rect(0,97,303,42,PALE,3)
-    c.text(151,114,"Keys, row counts and values",15.1,INK,True)
-    c.text(151,131,"Recompute with source evidence",13.5,MUTED)
-    c.curve("M152,139 V154 H72 V173",MUTED,1.2,extra='marker-end="url(#tip)"')
-    c.curve("M152,154 H230 V173",MUTED,1.2,extra='marker-end="url(#tip)"')
-    for x, label, desc,col,fill in [(0,"Unresolved","Ask or withhold",FIRE,PEACH),(156,"Verified","Preview only",TEAL,MINT)]:
-        c.rect(x,177,147,47,fill,3)
-        c.text(x+73.5,196,label,15.4,col,True)
-        c.text(x+73.5,214,desc,13.9,INK)
-    c.line(229.5,224,229.5,238,MUTED,1.3,arrow=True)
-    c.rect(0,241,303,36,SKY,3)
-    c.text(151.5,264,"Separate approval for this version",15,BLUE,True)
-    c.line(151.5,277,151.5,291,MUTED,1.4,arrow=True)
-    c.rect(0,294,303,37,TEAL,3)
-    c.text(151.5,318,"Dataset   +   lineage   +   manifest",15.2,WHITE,True)
-    c.end()
-    if small:
-        # Keep a full-width return path beneath the stack.
-        c.line(14,1120,374,1120)
-        c.text(194,1142,"Reuse confirmed definitions within their scope.",14.8,TEAL,True)
-        c.text(194,1161,"Recheck affected outputs when inputs change.",14.4,MUTED)
-    else:
-        c.curve("M911,345 V366 Q911,382 896,382 H172 Q155,382 155,366 V351",MUTED,1.4,
-                extra='stroke-dasharray="5 4" marker-end="url(#tip)"')
-        c.rect(276,369,517,28,WHITE)
-        c.text(535,387,"Reuse scoped definitions and recheck affected outputs",16,TEAL,True)
-    c.save("engine", small)
-
-
 if __name__ == "__main__":
+    from runpy import run_path
     for small in (False, True):
         architecture(small)
-        benchmarks(small)
         taxi(small)
-        engine(small)
+    # One generator for the README, paper and both narrow layouts.
+    run_path(str(ROOT / "Report/paper/figures.py"), run_name="__main__")

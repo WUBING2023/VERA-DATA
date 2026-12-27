@@ -1,0 +1,108 @@
+{
+  "bird": {
+    "initial_judge": {
+      "development": {
+        "base": {
+          "changed": 2,
+          "pairs_00_01_10_11": [
+            188,
+            2,
+            0,
+            410
+          ]
+        },
+        "r45": {
+          "changed": 25,
+          "pairs_00_01_10_11": [
+            188,
+            9,
+            0,
+            403
+          ]
+        }
+      },
+      "other_dev": {
+        "base": {
+          "changed": 0,
+          "pairs_00_01_10_11": [
+            291,
+            0,
+            0,
+            643
+          ]
+        },
+        "r45": {
+          "changed": 15,
+          "pairs_00_01_10_11": [
+            291,
+            4,
+            0,
+            639
+          ]
+        }
+      }
+    },
+    "predictions_sha256": "8c726f5e6991bb8596253674e71d59c901f72e3bbff69ea8b9e0eeff3a68fb4d",
+    "upstream": "faf754671f5b850e1b4d1ff870db37a6a2480df6"
+  },
+  "dab": {
+    "actions": {
+      "empty": 3,
+      "keep": 235,
+      "sql": 282
+    },
+    "build": "e61bfb6c1060bc7cf3faa1e941b036e299262136",
+    "first": {
+      "DEPS_DEV_V1": {
+        "ok": 10
+      },
+      "GITHUB_REPOS": {
+        "ok": 20
+      },
+      "PANCANCER_ATLAS": {
+        "category_use_code": 5,
+        "function_types": 5,
+        "ok": 5
+      },
+      "PATENTS": {
+        "abstained": 3,
+        "ok": 11,
+        "unseeded_decay": 1
+      },
+      "agnews": {
+        "ok": 20
+      },
+      "bookreview": {
+        "ok": 15
+      },
+      "crmarenapro": {
+        "ok": 63,
+        "repeated_filter": 2
+      },
+      "googlelocal": {
+        "ok": 20
+      },
+      "music_brainz_20k": {
+        "ok": 15
+      },
+      "stockindex": {
+        "ok": 15
+      },
+      "stockmarket": {
+        "ok": 23,
+        "sort_by_display_attribute": 1,
+        "unknown_column": 1
+      },
+      "yelp": {
+        "ok": 35
+      }
+    },
+    "routes": {
+      "empty": 3,
+      "first_then_kept": 220,
+      "first_without_review": 32,
+      "revised_then_kept": 15
+    },
+    "upstream": "f13e270845c63525a52a0d35536fb0cda93cdb00"
+  }
+}

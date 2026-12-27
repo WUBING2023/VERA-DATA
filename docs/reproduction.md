@@ -1,5 +1,8 @@
 # Install, check and rebuild VERA-DATA 0.10.0
 
+**Research edition, 23 December.** The [new technical report](../Report/README.md), [public reference scores](standings.md) and [role diagnostic](role-context.md) accompany this source tree. Use a clean environment with this source or its research wheel for those commands. The files under the existing GitHub release below are the earlier version.
+
+
 [Home](../README.md) · [Downloads](https://github.com/WUBING2023/VERA-DATA/releases/tag/v0.10.0) · [Quick start](quickstart.md) · [Evaluation](evaluation.md)
 
 ## Check a download
@@ -101,3 +104,8 @@ To check a fully extracted tree, pass its `Nexus` directory to `check`. Inspect 
 ## Figures and reports
 
 `python tools/figures.py` regenerates the four desktop and four mobile diagrams from the distributed examples and comparisons. A generated cover illustration is stored separately. The [LaTeX build](../Report/README.md) uses the report's own vector sources. Compare a local run at the level of values, named conditions and validated outputs. Use the published checksums for downloaded files.
+
+
+## Reproduce the 23 December research revision
+
+The released v0.10.0 files above predate the research CLI, two-month data check and new paper. Use the accompanying source tree for [the public score comparison](standings.md), [the two-month field check](taxi.md) and [the paper build](../Report/README.md). Prebuilt distribution checks apply only to the named release. The research revision keeps its own Git revision and checksums.

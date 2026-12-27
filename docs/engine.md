@@ -84,3 +84,8 @@ With a configured [dataset builder](../src/nexus/dataset_builder.py), `POST /v1/
 Offline examples need no key. For a local, Chat Completions-compatible endpoint set `NEXUS_MODEL_BASE_URL`, `NEXUS_MODEL` and `NEXUS_MODEL_API_KEY` in the host environment. The base is the service root, such as `http://127.0.0.1:8000/v1`. The client appends `/chat/completions`. Then opt in with `nexus-local ask "..." --local-model` or `nexus-local open --local-model`. Do not combine a typed measure with `--local-model`.
 
 The local planner requires a loopback host. A local relay can still forward requests elsewhere. Confirm authorization for the question, catalog and feedback before enabling it. A server integration can separately configure HTTPS through [ChatModel](../src/nexus/model.py). Research billing configuration is independent. Neither setup is needed to inspect the reported scores.
+
+
+## Measure candidate disagreements
+
+For two field roles that refer to the same dictionary, the [pair diagnostic](../src/nexus/algorithms/role_impact.py) reports which fraction of pairs a reversal would change and how much of the change remains visible after aggregation. The [two-month example](taxi.md) demonstrates a CLI check and an independent SQL implementation. A release still requires the authorized business definition, plan and recipient. The CLI operates on a projection the user can already read. It does not expand the host's grants.

@@ -1,0 +1,39 @@
+\boldlead{One row per unit stay.}
+We used the public, deidentified eICU-CRD Demo v2.0.1 from PhysioNet~\cite{eicu,eicuarticle,physionet}. These are the same laboratory records counted in the scale experiment. The \href{https://eicu.mit.edu/eicutables/patient/}{patient table} distinguishes a hospital admission from the unit stays it contains. Of 2,520 stays, 12 had a recorded duration of zero. We set them aside for review. The 2,508 remaining stays covered 2,174 admissions, of which 273 had multiple eligible stays.
+
+\boldlead{Which clock applies?}
+We linked the \href{https://eicu.mit.edu/eicutables/lab/}{laboratory table} on \texttt{patientunitstayid}. For stay $u$, let $d_u$ denote the number of minutes from unit entry to exit. Let $t$ be the draw time in minutes from that same entry. A stay qualifies if at least one of its own rows satisfies
+\[
+  0 \leq t < \min(1{,}440,d_u).
+\]
+A draw at entry qualifies. A draw exactly at exit or exactly 24 hours after entry falls outside the window. We use \texttt{labresultoffset}, the time of collection. A later revision of the result does not move a draw to another stay.
+
+\boldlead{Accounting for all lab rows.}
+The first applicable rule determines the disposition. A stay can contribute many qualifying rows.
+
+\input{icu-counts}
+
+\boldlead{Preserving the denominator.}
+We started from the stay roster. Among the 224 stays without a qualifying record, 69 had no rows anywhere in the lab table and 155 had only out-of-window rows. Starting from the lab table would silently lose the first 69 stays.
+
+\newpage
+\boldlead{Can stays share one flag?}
+After applying the correct window, we flagged every stay if any stay in the admission qualified. No lab rows were lost. Yet 101 extra stays across 97 admissions gained a flag, raising coverage by 4.03 percentage points. This rule answers an admission-level question. It cannot identify which stay had a draw.
+
+\boldlead{What if the patient leaves early?}
+Keeping the stay key but ignoring early exit adds 3,831 lab rows. The number of qualifying stays rises to 2,343 (93.42\%). Of the 59 extra stays, 30 also change under pooling. The two effects overlap.
+
+\boldlead{Verification and delivery.}
+Nexus applied a fixed join. After approval, the local API released five fields per lab row to a test recipient. An independent reader rebuilt the assignments from both compressed files. All 2,173,300 values across 434,660 rows agreed. It reproduced the three SQL counts for every eligible stay. The lineage table contained 434,660 rows. Replay reproduced the content digest.
+
+The service rejected reads before approval, self-approval, access by another recipient and a change of purpose. The script prints aggregates only and makes no model calls.
+
+\boldlead{Interpretation.}
+Gaps in source interfaces can leave a stay with no documented draw. A missing record does not establish that no test was performed. The 91.07\% measures record coverage, not clinical quality or model accuracy. We did not test a hospital deployment.
+
+\boldlead{Local requirements.}
+Check whether the lab timestamp marks collection, receipt or reporting. Without a unit identifier or reliable transfer times, flag unresolved records and report only at the admission level.
+
+\smallskip
+\noindent\smfont\textsf{\textbf{Reproduce}}\quad \texttt{python -m examples.icu\_stays DIR}\\
+Place both source files in \texttt{DIR}. See \texttt{docs/icu-stays.md}.

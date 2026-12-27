@@ -1,0 +1,31 @@
+\section{Which errors survive aggregation?}
+\label{sec:roles}
+We study a common ambiguity with a precise counterfactual. Let $X,Y$ refer to the same dictionary under two roles. Compare the declared assignment $(X,Y)$ and a reversal $(Y,X)$ without changing any source record. Both lookups remain valid. The intervention tests the power of a check under one specific error, not the prevalence of that error in production.
+
+\subsection{Three levels of observation}
+Let $C_{ij}$ count the rows with ordered pair $(i,j)$, $n=\sum_{ij}C_{ij}>0$, and $p_{ij}=C_{ij}/n$. The reversed distribution is $P^\T$. Write $p_{i+}$ and $p_{+i}$ for the two marginals. Define
+\begin{align}
+ d_{\rm row}&=1-\textstyle\sum_i p_{ii},\label{eq:row}\\
+ d_{\rm joint}&=\tfrac12\textstyle\sum_{ij}|p_{ij}-p_{ji}|,\label{eq:joint}\\
+ d_{\rm marg}&=\tfrac12\textstyle\sum_i|p_{i+}-p_{+i}|.\label{eq:marg}
+\end{align}
+The first quantity requires paired records. The other two measure total variation (TV) between distributions. They equal the largest probability difference over events observable at the chosen resolution.
+
+\boldlead{Proposition 1.}
+$0\le d_{\rm marg}\le d_{\rm joint}\le d_{\rm row}$. Applying the same deterministic grouping to both fields cannot increase any of the three quantities.
+
+\boldlead{Proof.}
+For each $i$, the absolute value of the sum of $p_{ij}-p_{ji}$ over $j$ is bounded by the sum of absolute differences. Summing over $i$ proves the first comparison. The diagonal cancels in \eqref{eq:joint}. Off the diagonal, $|p_{ij}-p_{ji}|\le p_{ij}+p_{ji}$, giving \eqref{eq:row} as an upper bound. Grouping sums entries in corresponding blocks, so the same triangle inequality applies to both TV distances. Equal labels cannot become unequal under a shared function. \hfill$\square$
+
+This is an application of TV contraction~\cite{tv}. Its operational use is to locate the loss of evidence. If two distinct labels occur equally often in both directions, $d_{\rm row}=1$ and $d_{\rm joint}=0$. An oriented three-cycle with equal counts instead has $d_{\rm joint}=1$ and $d_{\rm marg}=0$. A check at either coarser level can fail even when every pair changes. The algorithm scans the nonzero pair counts and accumulates positive directional differences and net inflow by label. Time and space are linear in the number of occupied cells. For a missing label the caller must supply an explicit category or resolve the mapping.
+
+\input{\languagepath/observability}
+\input{fig-role}
+\subsection{A fixed test on two monthly files}
+We use complete New York City yellow taxi files for January and February 2024~\cite{nyc}. The source dictionary defines pickup and drop-off by meter engagement and disengagement~\cite{taxidict}. We use the same 265-entry lookup in both directions and retain the categories EWR, N/A and Unknown. We neither filter fares nor trim records by timestamp. The measurement code and SQL cross-check were fixed on January before the next file was acquired.
+
+The reversal changes 2,803,858 of 2,964,624 January pairs and 2,851,061 of 3,007,526 February pairs. The joint distances at zone level are 22.91\% and 22.23\%. After grouping by borough and retaining one margin, only 4.25\% and 3.79\% remain visible (\fig{fig:role}). These are distances between distributions, not estimates of an error rate. The TLC definition determines which mapping to retain. The two months test temporal repeatability under the same schema.
+
+An independent DuckDB program recomputed both directions with full outer joins and reproduced all twelve integer numerators. We also ran the January file through the governed API using a fixed plan, the source definition and separate test identities. All 8,893,872 output cells agreed with an independent read of the inputs. The service rejected reads before release, self-approval, an unrelated reader and a different purpose. Frozen replay matched the delivered digest. No model was invoked in either experiment.
+
+By \eqref{eq:observer}, an ideal observer with a record index and both zones could identify the plan in 97.29\% and 97.40\% of single draws. Observing just one borough reduces these probabilities to 52.13\% and 51.90\%, close to a coin flip. These are consequences of the empirical counts, not measured model accuracies.

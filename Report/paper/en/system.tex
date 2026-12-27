@@ -1,0 +1,23 @@
+\section{System model and execution}
+\label{sec:system}
+VERA-DATA provides a workspace for inspecting candidates and a service for publishing governed versions. The Nexus engine implements both paths (\fig{fig:system}). The workspace can answer a local question without creating a releasable asset. Conversely, a host can submit an approved plan for a governed computation without invoking a language model.
+
+\subsection{Bindings and authority}
+A request specifies a purpose, an intended consumer and a target grain, the meaning of one output row. The host resolves source handles to authorized projections and fixes their versions. A field binding records its source path, role and transformation. A relationship identifies its endpoints, key components and any required scope or time interval. These records allow an auditor to distinguish a change in a business definition from a new snapshot of the same source.
+
+The planner may rank tools, bind variables and propose operators. The host checks eligibility independently. For example, an identifier unique within one site can require a second component. Aggregating repeated events to their owner before joining can prevent multiplication of measures. A planner has to specify which interpretation its operators implement. The ordinary path does not receive benchmark identifiers, answer files or judges.
+
+\subsection{Execution feedback and verification}
+For two candidate relations on a common set of source records, let $A_i$ and $B_i$ denote the sets of target identities associated with record $i$. The sets can be empty. In addition to the number of matched records, we consider
+\begin{equation}
+ D(A,B)=\{i\mid A_i\ne B_i\}.
+ \label{eq:sets}
+\end{equation}
+An empty set rules out a difference on these records only. A nonempty set identifies where to seek distinguishing evidence. The implementation retains relationship endpoints and a digest of the assignments to distinguish candidates that agree in size. Inspecting the source identities behind a discrepancy is subject to the user's read scope. A hard constraint can exclude a candidate. A difference in assignments alone cannot establish the intended business meaning.
+
+For supported projections, the validator binds expressions to an allowed schema and checks column dependencies with SQLGlot. DuckDB can execute an independently compiled projection on the frozen inputs. The comparator checks the keys, links and individual output values against the execution path. Unsupported transformations and oversized inputs receive an explicit status. A successful comparison establishes agreement between implementations of a plan. They can still share an incorrect definition.
+
+\subsection{Review, release and reuse}
+When a business role remains ambiguous, a reviewer can supply the missing fact and its scope. A verified definition can be reused when the scope and sources are compatible. A correction changes the dependencies of subsequent computations. Revalidation must cover the affected links, quantities and output grain before a successor can be released.
+
+The governed service binds a release to a recipient, purpose, version and content digest. The application checks authorization again on retrieval. The data and lineage artifacts have separate digests. A replay uses the frozen computation, whereas a refresh uses new input and may require a new decision. This distinction prevents an old release from silently acquiring a different meaning. The host remains responsible for identity, source permissions, secret handling and durable storage.
